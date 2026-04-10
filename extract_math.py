@@ -1,9 +1,10 @@
-"""Extract math content from one LaTeX source into a minimal math-only .tex file."""
+"""Extract math content from one LaTeX source into a JSON file of math expressions."""
 
 from __future__ import annotations
 
 import argparse
 import bisect
+import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -90,6 +91,7 @@ def tokenize(text: str) -> list[Token]:
     n = len(text)
     while i < n:
         ch = text[i]
+
         if ch == "\\":
             if text.startswith(r"\[", i):
                 tokens.append(Token("display_open", r"\[", i, i + 2))
@@ -128,18 +130,22 @@ def tokenize(text: str) -> list[Token]:
             tokens.append(Token("double_dollar", "$$", i, i + 2))
             i += 2
             continue
+
         if ch == "$":
             tokens.append(Token("dollar", "$", i, i + 1))
             i += 1
             continue
+
         if ch == "{":
             tokens.append(Token("brace_open", "{", i, i + 1))
             i += 1
             continue
+
         if ch == "}":
             tokens.append(Token("brace_close", "}", i, i + 1))
             i += 1
             continue
+
         if ch.isspace():
             start = i
             while i < n and text[i].isspace():
@@ -151,6 +157,7 @@ def tokenize(text: str) -> list[Token]:
         while i < n and not text[i].isspace() and text[i] not in "\\${}":
             i += 1
         tokens.append(Token("text", text[start:i], start, i))
+
     return tokens
 
 
@@ -168,6 +175,7 @@ def read_group(text: str, pos: int) -> tuple[str, int]:
     depth = 0
     start = pos + 1
     i = pos
+
     while i < len(text):
         char = text[i]
         if char == "\\":
@@ -180,6 +188,7 @@ def read_group(text: str, pos: int) -> tuple[str, int]:
             if depth == 0:
                 return text[start:i], i + 1
         i += 1
+
     raise ValueError("Unterminated group")
 
 
@@ -188,23 +197,31 @@ def find_macro_spans(text: str, tokens: list[Token]) -> list[Span]:
     for token in tokens:
         if token.kind != "command" or token.value not in CUSTOM_MACRO_ARGS:
             continue
+
         arg_map = CUSTOM_MACRO_ARGS[token.value]
         pos = token.end
+
         for arg_num in range(1, max(arg_map) + 1):
             try:
                 pos = skip_space(text, pos)
+
                 if pos < len(text) and text[pos] == "[":
                     end = text.find("]", pos + 1)
                     if end == -1:
                         break
                     pos = end + 1
                     pos = skip_space(text, pos)
+
                 content, next_pos = read_group(text, pos)
+
             except ValueError:
                 break
+
             if arg_num in arg_map:
                 spans.append(Span(pos + 1, next_pos - 1, arg_map[arg_num]))
+
             pos = next_pos
+
     spans.sort(key=lambda span: (span.start, -(span.end - span.start)))
     return spans
 
@@ -212,18 +229,21 @@ def find_macro_spans(text: str, tokens: list[Token]) -> list[Span]:
 def enclosing_context(spans: list[Span], start: int, end: int) -> str:
     label = "plain"
     best_size = None
+
     for span in spans:
         if span.start <= start and end <= span.end:
             size = span.end - span.start
             if best_size is None or size < best_size:
                 label = span.label
                 best_size = size
+
     return label
 
 
 def find_matching_token(tokens: list[Token], start_idx: int, open_kind: str, close_kind: str) -> int | None:
     depth = 1
     i = start_idx + 1
+
     while i < len(tokens):
         token = tokens[i]
         if token.kind == open_kind:
@@ -233,12 +253,14 @@ def find_matching_token(tokens: list[Token], start_idx: int, open_kind: str, clo
             if depth == 0:
                 return i
         i += 1
+
     return None
 
 
 def find_matching_env(tokens: list[Token], start_idx: int, env_name: str) -> int | None:
     depth = 1
     i = start_idx + 1
+
     while i < len(tokens):
         token = tokens[i]
         if token.kind == "begin_env" and token.value == env_name:
@@ -248,6 +270,7 @@ def find_matching_env(tokens: list[Token], start_idx: int, env_name: str) -> int
             if depth == 0:
                 return i
         i += 1
+
     return None
 
 
@@ -255,29 +278,19 @@ def extract_math_nodes(text: str, tokens: list[Token], spans: list[Span]) -> lis
     starts = line_starts(text)
     nodes: list[MathNode] = []
     i = 0
+
     while i < len(tokens):
         token = tokens[i]
-        start = end = None
-        kind = None
 
         if token.kind == "display_open":
             end_idx = find_matching_token(tokens, i, "display_open", "display_close")
             if end_idx is not None:
                 start = token.end
                 end = tokens[end_idx].start
-                kind = "display"
+                nodes.append(MathNode("display", text[start:end], start, end,
+                                      line_number(starts, start), line_number(starts, end),
+                                      enclosing_context(spans, start, end)))
                 i = end_idx + 1
-                nodes.append(
-                    MathNode(
-                        kind=kind,
-                        content=text[start:end],
-                        start=start,
-                        end=end,
-                        line_start=line_number(starts, start),
-                        line_end=line_number(starts, end),
-                        context=enclosing_context(spans, start, end),
-                    )
-                )
                 continue
 
         elif token.kind == "inline_open":
@@ -285,19 +298,10 @@ def extract_math_nodes(text: str, tokens: list[Token], spans: list[Span]) -> lis
             if end_idx is not None:
                 start = token.end
                 end = tokens[end_idx].start
-                kind = "inline"
+                nodes.append(MathNode("inline", text[start:end], start, end,
+                                      line_number(starts, start), line_number(starts, end),
+                                      enclosing_context(spans, start, end)))
                 i = end_idx + 1
-                nodes.append(
-                    MathNode(
-                        kind=kind,
-                        content=text[start:end],
-                        start=start,
-                        end=end,
-                        line_start=line_number(starts, start),
-                        line_end=line_number(starts, end),
-                        context=enclosing_context(spans, start, end),
-                    )
-                )
                 continue
 
         elif token.kind == "double_dollar":
@@ -305,19 +309,10 @@ def extract_math_nodes(text: str, tokens: list[Token], spans: list[Span]) -> lis
             if end_idx is not None:
                 start = token.end
                 end = tokens[end_idx].start
-                kind = "display"
+                nodes.append(MathNode("display", text[start:end], start, end,
+                                      line_number(starts, start), line_number(starts, end),
+                                      enclosing_context(spans, start, end)))
                 i = end_idx + 1
-                nodes.append(
-                    MathNode(
-                        kind=kind,
-                        content=text[start:end],
-                        start=start,
-                        end=end,
-                        line_start=line_number(starts, start),
-                        line_end=line_number(starts, end),
-                        context=enclosing_context(spans, start, end),
-                    )
-                )
                 continue
 
         elif token.kind == "dollar":
@@ -325,19 +320,10 @@ def extract_math_nodes(text: str, tokens: list[Token], spans: list[Span]) -> lis
             if end_idx is not None:
                 start = token.end
                 end = tokens[end_idx].start
-                kind = "inline"
+                nodes.append(MathNode("inline", text[start:end], start, end,
+                                      line_number(starts, start), line_number(starts, end),
+                                      enclosing_context(spans, start, end)))
                 i = end_idx + 1
-                nodes.append(
-                    MathNode(
-                        kind=kind,
-                        content=text[start:end],
-                        start=start,
-                        end=end,
-                        line_start=line_number(starts, start),
-                        line_end=line_number(starts, end),
-                        context=enclosing_context(spans, start, end),
-                    )
-                )
                 continue
 
         elif token.kind == "begin_env" and token.value in MATH_ENVS:
@@ -345,25 +331,19 @@ def extract_math_nodes(text: str, tokens: list[Token], spans: list[Span]) -> lis
             if end_idx is not None:
                 start = token.start
                 end = tokens[end_idx].end
-                kind = f"environment:{token.value}"
+                nodes.append(MathNode(f"environment:{token.value}", text[start:end],
+                                      start, end,
+                                      line_number(starts, start), line_number(starts, end),
+                                      enclosing_context(spans, start, end)))
                 i = end_idx + 1
-                nodes.append(
-                    MathNode(
-                        kind=kind,
-                        content=text[start:end],
-                        start=start,
-                        end=end,
-                        line_start=line_number(starts, start),
-                        line_end=line_number(starts, end),
-                        context=enclosing_context(spans, start, end),
-                    )
-                )
                 continue
 
         i += 1
+
     return nodes
 
 
+# --- Cleaning + normalization ---
 def strip_macro(text: str, macro: str, keep_arg: int | None) -> str:
     pattern = f"\\{macro}"
     out = []
@@ -403,7 +383,6 @@ def strip_macro(text: str, macro: str, keep_arg: int | None) -> str:
         i += 1
     return "".join(out)
 
-
 def unwrap_tikz_nodes(text: str) -> str:
     pattern = re.compile(
         r"\\tikz(?:\[[^\]]*\])?\s*\\node(?:\[[^\]]*\])?(?:\([^)]*\))?\{(.*?)\};",
@@ -436,14 +415,14 @@ def unwrap_inline_math(text: str) -> str:
         text = re.sub(r"\\\[(.+?)\\\]", lambda match: match.group(1).strip(), text, flags=re.DOTALL)
     return text
 
-
 def cleanup_math(text: str) -> str:
     cleaned = text
     cleaned = unwrap_tikz_nodes(cleaned)
+
     for macro, keep_arg in (
         ("colorbox", 2),
         ("textcolor", 2),
-        ("text", 1),
+        ("text", None),
         ("deflink", 2),
         ("qdeflink", 2),
         ("backtoterm", 2),
@@ -455,74 +434,132 @@ def cleanup_math(text: str) -> str:
         ("marginnote", None),
         ("hspace*", None),
         ("hspace", None),
+        ("begin", None),
+        ("end", None),
+        ("Arrow", None),
+        ("quad", None),
+        ("Longleftrightarrow", None),
+        ("Rightarrow", None),
     ):
         cleaned = strip_macro(cleaned, macro, keep_arg)
 
     cleaned = unwrap_inline_math(cleaned)
-    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+
+    # --- NEW FIXES ---
+
+    # # 1. Remove ALL newlines
+    # cleaned = re.sub(r"\n+", " ", cleaned)
+    
+    # Remove \\[...]
+    cleaned = re.sub(r"\s*\\\\\[[^\]]*\]\s*", "\n", cleaned)
+
+    # Remove LaTeX line break ONLY when it's before a newline
+    cleaned = re.sub(r"\\\\\s*\n", "\n", cleaned)
+
+    # 2. Collapse multiple backslashes into ONE
+    cleaned = re.sub(r"\\{2,}", r"\\", cleaned)
+
+    # 3. Remove trailing LaTeX line break at end of expression
+    cleaned = re.sub(r"\\\\\s*$", "", cleaned)
+
+    # 4. Normalize whitespace
+    cleaned = re.sub(r"\n{2,}", "\n", cleaned)
     cleaned = re.sub(r"[ \t]+", " ", cleaned)
+
     return cleaned.strip()
 
 
-def emit_tex(nodes: list[MathNode], source_path: Path, output_path: Path) -> None:
-    lines = [
-        r"\documentclass{article}",
-        r"\usepackage{amsmath,amssymb}",
-        "",
-        r"\begin{document}",
-        "",
-        f"% Extracted from {source_path.name}",
-        "",
-    ]
+def normalize_for_sympy(expr: str) -> str:
+    expr = expr.replace(r"\sin^{-1}", "asin")
+    expr = expr.replace(r"\cos^{-1}", "acos")
+    expr = expr.replace(r"\tan^{-1}", "atan")
+    return expr
 
-    for index, node in enumerate(nodes, start=1):
+
+# --- JSON output ---
+
+def split_equations(expr: str) -> list[str]:
+    """
+    Split LaTeX derivation into separate equations.
+
+    Rule:
+    - Split on newline ONLY if next line does NOT start with '=' or '&='
+    """
+
+    lines = [l.strip() for l in expr.split("\n") if l.strip()]
+    if not lines:
+        return []
+
+    equations = []
+    current = lines[0]
+
+    for next_line in lines[1:]:
+        if next_line.startswith("=") or next_line.startswith("&="):
+            # continuation of same equation
+            current += " " + next_line
+        else:
+            # new equation
+            equations.append(current)
+            current = next_line
+
+    equations.append(current)
+    return equations
+
+def emit_json(nodes: list[MathNode], source_path: Path, output_path: Path) -> None:
+    data = []
+
+    all_equations = []
+
+    for idx, node in enumerate(nodes, start=1):
         cleaned = cleanup_math(node.content)
         if not cleaned:
             continue
-        lines.append(
-            f"% item={index} kind={node.kind} context={node.context} "
-            f"lines={node.line_start}-{node.line_end}"
-        )
-        if node.kind in {"environment:equation", "environment:equation*", "environment:align", "environment:align*", "environment:gather", "environment:gather*", "environment:multline", "environment:multline*"}:
-            lines.append(cleaned)
-        else:
-            lines.append(r"\[")
-            lines.append(cleaned)
-            lines.append(r"\]")
-        lines.append("")
 
-    lines.extend([r"\end{document}", ""])
+        normalized = normalize_for_sympy(cleaned)
+        equations = split_equations(normalized)
+
+        data.append({
+            "id": idx,
+            "original_latex": node.content,
+            "latex": cleaned,
+            "normalized": normalized,
+            "equations": equations
+        })
+
+        all_equations.extend(equations)
+
+    output = {
+        "source_file": source_path.name,
+        "total_expressions": len(data),
+        "expressions": data,
+        "equations": all_equations
+    }
+
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text("\n".join(lines), encoding="utf-8")
+    output_path.write_text(json.dumps(output, indent=2), encoding="utf-8")
 
+
+# --- Main ---
 
 def main() -> int:
-    parser = argparse.ArgumentParser(
-        description="Extract math content from one LaTeX file into extracted_file/<name>_mathonly.tex"
-    )
-    parser.add_argument("input_file", help="Path to one .tex file")
-    parser.add_argument(
-        "--output-dir",
-        default="extracted_file",
-        help="Directory for generated files (default: extracted_file)",
-    )
+    parser = argparse.ArgumentParser(description="Extract math into JSON")
+    parser.add_argument("input_file")
+    parser.add_argument("--output-dir", default="extracted_file")
     args = parser.parse_args()
 
-    input_path = Path(args.input_file).expanduser().resolve()
-    if not input_path.is_file():
-        raise SystemExit(f"Input file not found: {input_path}")
+    input_path = Path(args.input_file).resolve()
+    text = input_path.read_text(encoding="utf-8")
 
-    raw_text = input_path.read_text(encoding="utf-8")
-    preprocessed = strip_comments(normalize_line_endings(raw_text))
-    tokens = tokenize(preprocessed)
-    spans = find_macro_spans(preprocessed, tokens)
-    nodes = extract_math_nodes(preprocessed, tokens, spans)
+    text = strip_comments(normalize_line_endings(text))
+    tokens = tokenize(text)
+    spans = find_macro_spans(text, tokens)
+    nodes = extract_math_nodes(text, tokens, spans)
 
-    output_dir = Path(args.output_dir)
-    if not output_dir.is_absolute():
-        output_dir = (Path.cwd() / output_dir).resolve()
-    output_path = output_dir / f"{input_path.stem}_mathonly.tex"
-    emit_tex(nodes, input_path, output_path)
+    output_dir = Path(args.output_dir).resolve()
+    output_path = output_dir / f"{input_path.stem}_mathonly.json"
+
+    emit_json(nodes, input_path, output_path)
+
     print(f"Wrote {output_path}")
     return 0
 

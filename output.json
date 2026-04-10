@@ -1,0 +1,67 @@
+{
+    "step_1": {
+        "original_latex": "\\\\int \\\\frac{4\\\\sin^2\\\\theta}{8\\\\cos^3\\\\theta}\\\\, 2\\\\cos\\\\theta \\\\, d\\\\theta\\n",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\int \\\\frac{4\\\\sin^2\\\\theta}{8\\\\cos^3\\\\theta}\\\\, 2\\\\cos\\\\theta \\\\, d\\\\theta\\n\n^"
+    },
+    "step_2": {
+        "original_latex": "\\\\int \\\\frac{4\\\\sin^2\\\\theta}{8\\\\cos^3\\\\theta}, 2\\\\cos\\\\theta, d\\\\theta\\n",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\int \\\\frac{4\\\\sin^2\\\\theta}{8\\\\cos^3\\\\theta}, 2\\\\cos\\\\theta, d\\\\theta\\n\n^"
+    },
+    "step_3": {
+        "original_latex": "\\\\int \\\\frac{4\\\\sin^2\\\\theta}{8\\\\cos^3\\\\theta}\\\\, 2\\\\cos\\\\theta \\\\, d\\\\theta",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\int \\\\frac{4\\\\sin^2\\\\theta}{8\\\\cos^3\\\\theta}\\\\, 2\\\\cos\\\\theta \\\\, d\\\\theta\n^"
+    },
+    "step_4": {
+        "original_latex": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta",
+        "sympy_expression": [
+            "Integral(((4*sin(theta)**2)/((8*cos(theta)**3)))*(2*cos(theta)), theta)"
+        ]
+    },
+    "step_5": {
+        "original_latex": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\\n",
+        "sympy_expression": [
+            "n*Integral(((4*sin(theta)**2)/((8*cos(theta)**3)))*(2*cos(theta)), theta)"
+        ]
+    },
+    "step_6": {
+        "original_latex": "\\\\left(\\\\sqrt{4\\\\cos^2\\\\theta}\\\\right)",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\left(\\\\sqrt{4\\\\cos^2\\\\theta}\\\\right)\n^"
+    },
+    "step_7": {
+        "original_latex": "\\left(\\sqrt{4\\cos^2\\theta}\\right)",
+        "sympy_expression": [
+            "sqrt(4*cos(theta)**2)"
+        ]
+    },
+    "step_8": {
+        "original_latex": "\\\\left(\\\\sqrt{4\\\\cos^2\\\\theta}\\\\right) ^3",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\left(\\\\sqrt{4\\\\cos^2\\\\theta}\\\\right) ^3\n^"
+    },
+    "step_9": {
+        "original_latex": "\\\\sqrt{4\\\\cos^2\\\\theta} ^3",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\sqrt{4\\\\cos^2\\\\theta} ^3\n^"
+    },
+    "step_10": {
+        "original_latex": "\\\\sqrt{4\\\\cos^2\\\\theta}^3",
+        "sympy_expression": null,
+        "error": "I don't understand this\n\\\\sqrt{4\\\\cos^2\\\\theta}^3\n^"
+    },
+    "step_11": {
+        "original_latex": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3",
+        "sympy_expression": [
+            "(sqrt(4*cos(theta)**2))**3"
+        ]
+    },
+    "step_12": {
+        "original_latex": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3\\n",
+        "sympy_expression": [
+            "n*(sqrt(4*cos(theta)**2))**3"
+        ]
+    }
+}

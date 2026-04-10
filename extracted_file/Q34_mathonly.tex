@@ -1,0 +1,254 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+
+\begin{document}
+
+% Extracted from Q34.tex
+
+% item=1 kind=display context=plain lines=93-95
+\[
+\int \frac{x^2}{(4-x^2)^{3/2}}\, dx.
+\]
+
+% item=2 kind=display context=solutionStep:body lines=126-132
+\[
+\begin{aligned}
+ (4-x^2)^{\frac{3}{2}}
+ &= (4-x^2)^{\frac{1}{2}\cdot 3}
+ \quad Rewrite \frac{3}{2}=\frac{1}{2}\cdot 3
+ \end{aligned}
+\]
+
+% item=3 kind=display context=solutionStep:body lines=136-143
+\[
+\begin{WithArrows}
+ (4-x^2)^{\frac{1}{2}\cdot 3}
+ &= \left((4-x^2)^{\frac{1}{2}}\right)^3
+ \Arrow{Use a^{bc}=(a^b)^c}\\[1ex]
+ &= \left(\sqrt{4-x^2}\right)^3
+ \end{WithArrows}
+\]
+
+% item=4 kind=environment:aligned context=solutionStep:body lines=163-167
+\[
+\begin{aligned}[t]
+ 4 -x^2 &= 2^2 -x^2\\
+ a &= 2 \\
+ x &= a\sin\theta = 2\sin\theta \end{aligned}
+\]
+
+% item=5 kind=environment:aligned context=solutionStep:body lines=175-178
+\[
+\begin{aligned}[t]
+ x &= 2\sin\theta \\
+ x^2 &= (2\sin\theta)^2
+ \end{aligned}
+\]
+
+% item=6 kind=environment:aligned context=solutionStep:body lines=183-187
+\[
+\begin{aligned}[t]
+ a &= 2 \\
+ b &= \sin\theta \\
+ (2\sin\theta)^{ 2 } &= 2^{ 2 }(\sin\theta)^{ 2 }
+ \end{aligned}
+\]
+
+% item=7 kind=environment:aligned context=solutionStep:body lines=193-197
+\[
+\begin{aligned}[t]
+ 2^2 &= 4\\
+ (\sin\theta)^2 &= \sin^2\theta \quad ( notation : shorthand) \\
+ 2^2(\sin\theta)^2 &= 4\sin^2\theta
+ \end{aligned}
+\]
+
+% item=8 kind=environment:aligned context=solutionStep:body lines=205-207
+\[
+\begin{aligned}[t]
+ 4- x^2 = 4- 4\sin^2\theta \end{aligned}
+\]
+
+% item=9 kind=environment:aligned context=solutionStep:body lines=250-255
+\[
+\begin{aligned}[t]
+ a &= 4 \\
+ b &= \cos^2\theta \\
+ \sqrt{4\cos^2\theta} &=\sqrt4\,\sqrt{\cos^2\theta}
+ \quad ( rule : (ab)^{1/2}=a^{1/2}b^{1/2} ) \end{aligned}
+\]
+
+% item=10 kind=environment:aligned context=solutionStep:body lines=286-290
+\[
+\begin{aligned}[t]
+ \left(\sqrt{4\cos^2\theta}\right) ^3 &= (2|\cos\theta|) ^3 \\
+ &= 2^3 |\cos\theta|^3 \\
+ &= 8 |\cos\theta|^3
+ \end{aligned}
+\]
+
+% item=11 kind=environment:aligned context=solutionStep:body lines=296-301
+\[
+\begin{aligned}[t]
+ 0 \le \theta \le \frac{\pi}{2} &\Rightarrow \cos\theta \ge 0\\
+ |\cos\theta| &= \cos\theta since \cos\theta \ge 0 \\
+ 8|\cos\theta|^3 &= 8\cos^3\theta\\
+ (4-x^2)^{\frac{3}{2}} &= 8\cos^3\theta
+ \end{aligned}
+\]
+
+% item=12 kind=environment:aligned context=solutionStep:body lines=325-329
+\[
+\begin{aligned}[t]
+ \frac{dx}{d\theta} &= 2\cos\theta\\
+ d\theta \left(\frac{dx}{d\theta}\right) &= (2\cos\theta) d\theta \\
+ dx &= 2\cos\theta\, d\theta
+ \end{aligned}
+\]
+
+% item=13 kind=environment:aligned context=solutionStep:body lines=337-341
+\[
+\begin{aligned}[t]
+ x^2 &= 4\sin^2\theta\\
+ (4-x^2)^{\frac{3}{2}} &= 8\cos^3\theta\\
+ dx &= 2\cos\theta\, d\theta
+ \end{aligned}
+\]
+
+% item=14 kind=environment:aligned context=solutionStep:body lines=346-350
+\[
+\begin{aligned}[t]
+ \int \frac{x^2}{(4-x^2)^{\frac{3}{2}}}\,dx
+ &= \int \frac{ 4\sin^2\theta }{ 8\cos^3\theta }\,
+ (2\cos\theta\, d\theta) \end{aligned}
+\]
+
+% item=15 kind=environment:aligned context=solutionStep:body lines=358-362
+\[
+\begin{aligned}[t]
+ \int \frac{4\sin^2\theta}{8\cos^3\theta}\, 2\cos\theta \, d\theta
+ &= \int \frac{4\cdot 2 \sin^2\theta \cos\theta }{8\cos^3\theta}\, d\theta\\
+ &= \int \frac{ 8 \sin^2\theta\cos\theta}{8\cos^3\theta}\, d\theta
+ \end{aligned}
+\]
+
+% item=16 kind=environment:aligned context=solutionStep:body lines=367-370
+\[
+\begin{aligned}[t]
+ \int \frac{ 8 \sin^2\theta\cos\theta}{ 8 \cos^3\theta}\, d\theta
+ &= \int \frac{\sin^2\theta\cos\theta}{\cos^3\theta}\, d\theta
+ \end{aligned}
+\]
+
+% item=17 kind=environment:aligned context=solutionStep:body lines=375-380
+\[
+\begin{aligned}[t]
+ \cos^3\theta &= \cos^2\theta\cos\theta\\
+ \int \frac{\sin^2\theta\cos\theta}{ \cos^3\theta }\, d\theta
+ &= \int \frac{\sin^2\theta\cos\theta}{ \cos^2\theta\cos\theta }\, d\theta\\
+ &= \int \frac{\sin^2\theta}{\cos^2\theta}\, d\theta
+ \end{aligned}
+\]
+
+% item=18 kind=environment:aligned context=solutionStep:body lines=389-394
+\[
+\begin{aligned}[t]
+ \tan\theta &= \frac{\sin\theta}{\cos\theta}\\
+ \tan^2\theta &= \frac{\sin^2\theta}{\cos^2\theta}\\
+ \int \frac{\sin^2\theta}{\cos^2\theta}\, d\theta 
+ &= \int \tan^2\theta\, d\theta
+ \end{aligned}
+\]
+
+% item=19 kind=environment:aligned context=solutionStep:body lines=402-407
+\[
+\begin{aligned}[t]
+ \tan^2\theta &= \sec^2\theta - 1\\
+ \int \tan^2\theta\, d\theta
+ &= \int (\sec^2\theta-1)\, d\theta\\
+ &= \int \sec^2\theta\, d\theta - \int 1\, d\theta
+ \end{aligned}
+\]
+
+% item=20 kind=environment:aligned context=solutionStep:body lines=412-416
+\[
+\begin{aligned}[t]
+ \int \sec^2\theta\, d\theta &= \tan\theta\\
+ \int 1\, d\theta &= \theta\\
+ \int \tan^2\theta\, d\theta &= \tan\theta-\theta + C
+ \end{aligned}
+\]
+
+% item=21 kind=environment:aligned context=solutionStep:body lines=424-429
+\[
+\begin{aligned}[t]
+ x &= 2\sin\theta\\
+ \frac{1}{2} x &= \frac{1}{2} 2\sin\theta \\
+ \frac{x}{2} &= \sin\theta \\
+ \theta &= \sin^{-1} \!\left(\frac{x}{2}\right)
+ \end{aligned}
+\]
+
+% item=22 kind=environment:aligned context=solutionStep:body lines=434-441
+\[
+\begin{aligned}[t]
+ \sin\theta &= \frac{x}{2}\\
+ opposite &= x ,\quad hypotenuse =2\\
+ adjacent ^2 &= 2^2-x^2 = 4-x^2\\
+ adjacent &= \sqrt{4-x^2} \\
+ \tan\theta &= \frac{ opposite }{ adjacent }
+ = \frac{x}{\sqrt{4-x^2}}
+ \end{aligned}
+\]
+
+% item=23 kind=environment:aligned context=solutionStep:body lines=449-455
+\[
+\begin{aligned}[t]
+ \int \frac{x^2}{(4-x^2)^{\frac{3}{2}}}\,dx
+ &= \tan\theta-\theta + C\\
+ &= \frac{x}{\sqrt{4-x^2}} - \sin^{-1}\!\left(\frac{x}{2}\right) + C
+ \end{aligned}
+\]
+
+% item=24 kind=environment:aligned context=solutionStep:body lines=460-462
+\[
+\begin{aligned}[t]
+ The correct option is b .
+ \end{aligned}
+\]
+
+% item=25 kind=display context=plain lines=473-477
+\[
+\sqrt{a^2-x^2}: x=a\sin\theta,\qquad
+ \sqrt{a^2+x^2}: x=a\tan\theta,\qquad
+ \sqrt{x^2-a^2}: x=a\sec\theta.
+\]
+
+% item=26 kind=display context=plain lines=484-486
+\[
+a^{m/n}=\sqrt[n]{a^m}=\left(a^{1/n}\right)^m.
+\]
+
+% item=27 kind=display context=plain lines=488-490
+\[
+(4-x^2)^{3/2}=\left((4-x^2)^{1/2}\right)^3=\left(\sqrt{4-x^2}\right)^3.
+\]
+
+% item=28 kind=display context=plain lines=496-500
+\[
+\sin^2\theta+\cos^2\theta=1
+ \quad\Longleftrightarrow\quad
+ 1-\sin^2\theta=\cos^2\theta.
+\]
+
+% item=29 kind=display context=plain lines=504-506
+\[
+\sqrt{ab}=(ab)^{1/2}=a^{1/2}b^{1/2}=\sqrt a\sqrt b.
+\]
+
+% item=30 kind=display context=plain lines=511-513
+\[
+\theta=\sin^{-1}\!\left(\frac{x}{2}\right).
+\]
+
+\end{document}

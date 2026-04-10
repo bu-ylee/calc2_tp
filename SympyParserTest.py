@@ -1,7 +1,7 @@
 import json, os
 from sympy.parsing.latex import parse_latex
 
-def latexToSympy(latex_str, output_file=r"C:\Users\tobia\OneDrive\Desktop\CSCI 480 Internship\Parser\output.json"):
+def latexToSympy(latex_str, output_file=r"C:\Users\tobia\OneDrive\Documents\GitHub\Solution-Validation-Pipeline\output.json"):
     if not os.path.exists(output_file):
         with open(output_file, "w") as f:
             json.dump({}, f)
@@ -44,4 +44,4 @@ def latexToSympy(latex_str, output_file=r"C:\Users\tobia\OneDrive\Desktop\CSCI 4
 
     return data
 
-latexToSympy(r" \int \frac{x^2}{(4-x^2)^{\frac{3}{2}}}\,dx = \tan\theta-\theta + C = {\frac{x}{\sqrt{4-x^2}}} - {\sin^{-1}\!\left(\frac{x}{2}\right)} + C")
+latexToSympy(r"\left(\sqrt{4\cos^2\theta}\right) ^3\n")
