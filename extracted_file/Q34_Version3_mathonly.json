@@ -1,0 +1,1246 @@
+{
+  "source_file": "Q34_Version3.tex",
+  "total_expressions": 81,
+  "expressions": [
+    {
+      "id": 1,
+      "original_latex": "\n    \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\, dx.\n    ",
+      "latex": "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\, dx.",
+      "normalized": "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\, dx.",
+      "equations": [
+        "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\, dx."
+      ]
+    },
+    {
+      "id": 2,
+      "original_latex": "\n        \\frac{x^2}{(4-x^2)^\\frac{3}{2}},\n        ",
+      "latex": "\\frac{x^2}{(4-x^2)^\\frac{3}{2}},",
+      "normalized": "\\frac{x^2}{(4-x^2)^\\frac{3}{2}},",
+      "equations": [
+        "\\frac{x^2}{(4-x^2)^\\frac{3}{2}},"
+      ]
+    },
+    {
+      "id": 3,
+      "original_latex": "\n        (4-x^2)^{\\frac{3}{2}}.\n        ",
+      "latex": "(4-x^2)^{\\frac{3}{2}}.",
+      "normalized": "(4-x^2)^{\\frac{3}{2}}.",
+      "equations": [
+        "(4-x^2)^{\\frac{3}{2}}."
+      ]
+    },
+    {
+      "id": 4,
+      "original_latex": "\n        (4-x^2)^{\\frac{3}{2}}\n        ",
+      "latex": "(4-x^2)^{\\frac{3}{2}}",
+      "normalized": "(4-x^2)^{\\frac{3}{2}}",
+      "equations": [
+        "(4-x^2)^{\\frac{3}{2}}"
+      ]
+    },
+    {
+      "id": 5,
+      "original_latex": "\n        a^{\\frac{m}{n}}=\\sqrt[n]{a^m}=\\left(\\sqrt[n]{a}\\right)^m,\\qquad \\deflink{square-root}{\\sqrt{a}}=a^{\\frac{1}{2}}.\n        ",
+      "latex": "a^{\\frac{m}{n}}=\\sqrt[n]{a^m}=\\left(\\sqrt[n]{a}\\right)^m,\\qquad \\sqrt{a} =a^{\\frac{1}{2}}.",
+      "normalized": "a^{\\frac{m}{n}}=\\sqrt[n]{a^m}=\\left(\\sqrt[n]{a}\\right)^m,\\qquad \\sqrt{a} =a^{\\frac{1}{2}}.",
+      "equations": [
+        "a^{\\frac{m}{n}}=\\sqrt[n]{a^m}=\\left(\\sqrt[n]{a}\\right)^m,\\qquad \\sqrt{a} =a^{\\frac{1}{2}}."
+      ]
+    },
+    {
+      "id": 6,
+      "original_latex": "\n        \\hspace*{-3em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Rewrite } \\frac{3}{2}=\\frac{1}{2}\\cdot 3\n        &\n        (4-x^2)^{\\tikz[remember picture,baseline=(expA.base)] \\node[fill=yellow,inner sep=1pt](expA){$\\frac{3}{2}$};}\n        = (4-x^2)^{\\tikz[remember picture,baseline=(expB.base)] \\node[fill=yellow,inner sep=1pt](expB){$\\frac{1}{2}\\cdot 3$};}\n        \\\\[2.2ex]\n        \\text{Use } a^{bc}=(a^b)^c\n        &\n        (4-x^2)^{\\tikz[remember picture,baseline=(expC.base)] \\node[fill=yellow,inner sep=1pt](expC){$\\frac{1}{2}\\cdot 3$};}\n        =\n        \\left((4-x^2)^{\\tikz[remember picture,baseline=(expD.base)] \\node[fill=yellow,inner sep=1pt](expD){$\\frac{1}{2}$};}\\right)^3\n        \\\\[2.2ex]\n        \\text{Rewrite } (4-x^2)^{\\frac{1}{2}} \\text{ as a \\qdeflink{square-root}{square root}}\n        &\n        \\left((4-x^2)^{\\tikz[remember picture,baseline=(expE.base)] \\node[fill=yellow,inner sep=1pt](expE){$\\frac{1}{2}$};}\\right)^3\n        =\n        \\left(\\tikz[remember picture,baseline=(expF.base)] \\node[fill=yellow,inner sep=1pt](expF){$\\sqrt{4-x^2}$};\\right)^3\n        \\end{array}\n        ",
+      "latex": "\\frac{3}{2}=\\frac{1}{2}\\cdot 3\n &\n (4-x^2)^{\\frac{3}{2}}\n = (4-x^2)^{\\frac{1}{2}\\cdot 3}\na^{bc}=(a^b)^c\n &\n (4-x^2)^{\\frac{1}{2}\\cdot 3}\n =\n \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n(4-x^2)^{\\frac{1}{2}} &\n \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n =\n \\left(\\sqrt{4-x^2}\\right)^3",
+      "normalized": "\\frac{3}{2}=\\frac{1}{2}\\cdot 3\n &\n (4-x^2)^{\\frac{3}{2}}\n = (4-x^2)^{\\frac{1}{2}\\cdot 3}\na^{bc}=(a^b)^c\n &\n (4-x^2)^{\\frac{1}{2}\\cdot 3}\n =\n \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n(4-x^2)^{\\frac{1}{2}} &\n \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n =\n \\left(\\sqrt{4-x^2}\\right)^3",
+      "equations": [
+        "\\frac{3}{2}=\\frac{1}{2}\\cdot 3",
+        "&",
+        "(4-x^2)^{\\frac{3}{2}} = (4-x^2)^{\\frac{1}{2}\\cdot 3}",
+        "a^{bc}=(a^b)^c",
+        "&",
+        "(4-x^2)^{\\frac{1}{2}\\cdot 3} =",
+        "\\left((4-x^2)^{\\frac{1}{2}}\\right)^3",
+        "(4-x^2)^{\\frac{1}{2}} &",
+        "\\left((4-x^2)^{\\frac{1}{2}}\\right)^3 =",
+        "\\left(\\sqrt{4-x^2}\\right)^3"
+      ]
+    },
+    {
+      "id": 7,
+      "original_latex": "\n        \\sqrt{4-x^2},\n        ",
+      "latex": "\\sqrt{4-x^2},",
+      "normalized": "\\sqrt{4-x^2},",
+      "equations": [
+        "\\sqrt{4-x^2},"
+      ]
+    },
+    {
+      "id": 8,
+      "original_latex": "\n        \\sqrt{a^2-x^2}.\n        ",
+      "latex": "\\sqrt{a^2-x^2}.",
+      "normalized": "\\sqrt{a^2-x^2}.",
+      "equations": [
+        "\\sqrt{a^2-x^2}."
+      ]
+    },
+    {
+      "id": 9,
+      "original_latex": "\n        \\sqrt{a^2-x^2},\n        ",
+      "latex": "\\sqrt{a^2-x^2},",
+      "normalized": "\\sqrt{a^2-x^2},",
+      "equations": [
+        "\\sqrt{a^2-x^2},"
+      ]
+    },
+    {
+      "id": 10,
+      "original_latex": "\n        x=a\\sin\\theta.\n        ",
+      "latex": "x=a\\sin\\theta.",
+      "normalized": "x=a\\sin\\theta.",
+      "equations": [
+        "x=a\\sin\\theta."
+      ]
+    },
+    {
+      "id": 11,
+      "original_latex": "\n        \\begin{aligned}\n        \\text{Substitute } x=a\\sin\\theta\n        \\qquad &\n        \\sqrt{a^2-\\tikz[remember picture,baseline=(subX.base)] \\node[fill=yellow,inner sep=1pt](subX){$x$};^2}\n        =\n        \\sqrt{a^2-(\\tikz[remember picture,baseline=(subASin.base)] \\node[fill=yellow,inner sep=1pt](subASin){$a\\sin\\theta$};)^2}\n        \\end{aligned}\n        ",
+      "latex": "x=a\\sin\\theta\n \\qquad &\n \\sqrt{a^2-x^2}\n =\n \\sqrt{a^2-(a\\sin\\theta)^2}",
+      "normalized": "x=a\\sin\\theta\n \\qquad &\n \\sqrt{a^2-x^2}\n =\n \\sqrt{a^2-(a\\sin\\theta)^2}",
+      "equations": [
+        "x=a\\sin\\theta",
+        "\\qquad &",
+        "\\sqrt{a^2-x^2} =",
+        "\\sqrt{a^2-(a\\sin\\theta)^2}"
+      ]
+    },
+    {
+      "id": 12,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Use \\deflink{prod-power}{Power of a Product Rule},}\n        &\n        (a\\colorbox{yellow}{$b$})^2=a^2\\colorbox{yellow}{$b$}^2\n        \\\\[1.2ex]\n        \\text{Substitute } b=\\sin\\theta,\n        &\n        (a\\colorbox{yellow}{$\\sin\\theta$})^2=a^2(\\colorbox{yellow}{$\\sin\\theta$})^2\n        \\\\[1.2ex]\n        &\n        \\hspace{-4.5em}\n        \\sqrt{a^2-\\colorbox{yellow}{$(a\\sin\\theta)^2$}}\n        = \\sqrt{a^2-\\colorbox{yellow}{$a^2(\\sin\\theta)^2$}}\n        \\end{array}\n        ",
+      "latex": "&\n (a b )^2=a^2 b ^2\nb=\\sin\\theta,\n &\n (a \\sin\\theta )^2=a^2( \\sin\\theta )^2\n&\n \\sqrt{a^2- (a\\sin\\theta)^2 }\n = \\sqrt{a^2- a^2(\\sin\\theta)^2 }",
+      "normalized": "&\n (a b )^2=a^2 b ^2\nb=\\sin\\theta,\n &\n (a \\sin\\theta )^2=a^2( \\sin\\theta )^2\n&\n \\sqrt{a^2- (a\\sin\\theta)^2 }\n = \\sqrt{a^2- a^2(\\sin\\theta)^2 }",
+      "equations": [
+        "&",
+        "(a b )^2=a^2 b ^2",
+        "b=\\sin\\theta,",
+        "&",
+        "(a \\sin\\theta )^2=a^2( \\sin\\theta )^2",
+        "&",
+        "\\sqrt{a^2- (a\\sin\\theta)^2 } = \\sqrt{a^2- a^2(\\sin\\theta)^2 }"
+      ]
+    },
+    {
+      "id": 13,
+      "original_latex": "\\begin{aligned}[t]\n        \\text{For pattern } \\sqrt{a^2-x^2}, \\text{ let } x &= a\\sin\\theta\\\\\n        \\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}\n        \\end{aligned}",
+      "latex": "\\sqrt{a^2-x^2}, x &= a\\sin\\theta\n \\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}",
+      "normalized": "\\sqrt{a^2-x^2}, x &= a\\sin\\theta\n \\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}",
+      "equations": [
+        "\\sqrt{a^2-x^2}, x &= a\\sin\\theta",
+        "\\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}"
+      ]
+    },
+    {
+      "id": 14,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{0.4em}}l@{\\hspace{1.25em}}r@{\\hspace{0.35em}}c@{\\hspace{0.35em}}l@{}}\n        \\text{Rewrite } 4=2\\cdot 2=\n        &\n        2^2\n        &\n        \\sqrt{\\tikz[remember picture,baseline=(step3A.base)] \\node[fill=yellow,inner sep=1pt](step3A){$4$};-x^2}\n        &\n        =\n        &\n        \\sqrt{\\tikz[remember picture,baseline=(step3B.base)] \\node[fill=yellow,inner sep=1pt](step3B){$2^2$};-x^2}\n        \\\\[1.2ex]\n        &\n        \\text{Let}\n        &\n        \\sqrt{2^2-x^2}\n        &\n        =\n        &\n        \\sqrt{a^2-x^2}\n        \\\\[1.2ex]\n        &\n        &\n        a\n        &\n        =\n        &\n        \\colorbox{yellow}{$2$}\n        \\\\[1.2ex]\n        &\n        &\n        x\n        &\n        =\n        &\n        \\colorbox{yellow}{$a$}\\sin\\theta = \\colorbox{yellow}{$2$}\\sin\\theta\n        \\end{array}\n        ",
+      "latex": "4=2\\cdot 2=\n &\n 2^2\n &\n \\sqrt{4-x^2}\n &\n =\n &\n \\sqrt{2^2-x^2}\n&\n &\n \\sqrt{2^2-x^2}\n &\n =\n &\n \\sqrt{a^2-x^2}\n&\n &\n a\n &\n =\n &\n 2\n&\n &\n x\n &\n =\n &\n a \\sin\\theta = 2 \\sin\\theta",
+      "normalized": "4=2\\cdot 2=\n &\n 2^2\n &\n \\sqrt{4-x^2}\n &\n =\n &\n \\sqrt{2^2-x^2}\n&\n &\n \\sqrt{2^2-x^2}\n &\n =\n &\n \\sqrt{a^2-x^2}\n&\n &\n a\n &\n =\n &\n 2\n&\n &\n x\n &\n =\n &\n a \\sin\\theta = 2 \\sin\\theta",
+      "equations": [
+        "4=2\\cdot 2=",
+        "&",
+        "2^2",
+        "&",
+        "\\sqrt{4-x^2}",
+        "& =",
+        "&",
+        "\\sqrt{2^2-x^2}",
+        "&",
+        "&",
+        "\\sqrt{2^2-x^2}",
+        "& =",
+        "&",
+        "\\sqrt{a^2-x^2}",
+        "&",
+        "&",
+        "a",
+        "& =",
+        "&",
+        "2",
+        "&",
+        "&",
+        "x",
+        "& =",
+        "&",
+        "a \\sin\\theta = 2 \\sin\\theta"
+      ]
+    },
+    {
+      "id": 15,
+      "original_latex": "\\begin{aligned}[t]\n        \\sqrt{a^2-x^2}\n        &= \\sqrt{a^2-a^2(\\sin\\theta)^2}\\\\\n        \\sqrt{2^2-x^2}\n        &= \\sqrt{2^2-2^2(\\sin\\theta)^2}\n        \\end{aligned}",
+      "latex": "\\sqrt{a^2-x^2}\n &= \\sqrt{a^2-a^2(\\sin\\theta)^2}\n \\sqrt{2^2-x^2}\n &= \\sqrt{2^2-2^2(\\sin\\theta)^2}",
+      "normalized": "\\sqrt{a^2-x^2}\n &= \\sqrt{a^2-a^2(\\sin\\theta)^2}\n \\sqrt{2^2-x^2}\n &= \\sqrt{2^2-2^2(\\sin\\theta)^2}",
+      "equations": [
+        "\\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}",
+        "\\sqrt{2^2-x^2} &= \\sqrt{2^2-2^2(\\sin\\theta)^2}"
+      ]
+    },
+    {
+      "id": 16,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Replace } 2^2=4\n        &\n        \\sqrt{\\colorbox{yellow}{$2^2$}-\\colorbox{yellow}{$2^2$}(\\sin\\theta)^2}\n        = \\sqrt{\\colorbox{yellow}{$4$}-\\colorbox{yellow}{$4$}(\\sin\\theta)^2}\n        \\end{array}\n        ",
+      "latex": "2^2=4\n &\n \\sqrt{ 2^2 - 2^2 (\\sin\\theta)^2}\n = \\sqrt{ 4 - 4 (\\sin\\theta)^2}",
+      "normalized": "2^2=4\n &\n \\sqrt{ 2^2 - 2^2 (\\sin\\theta)^2}\n = \\sqrt{ 4 - 4 (\\sin\\theta)^2}",
+      "equations": [
+        "2^2=4",
+        "&",
+        "\\sqrt{ 2^2 - 2^2 (\\sin\\theta)^2} = \\sqrt{ 4 - 4 (\\sin\\theta)^2}"
+      ]
+    },
+    {
+      "id": 17,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Rewrite } 4=4\\cdot 1\n        &\n        \\colorbox{yellow}{$4$}-4(\\sin\\theta)^2\n        = \\colorbox{yellow}{$4(1)$}-4((\\sin\\theta)^2)\n        \\\\[1.2ex]\n        \\text{Factor out } 4\n        &\n        \\colorbox{yellow}{$4$}-\\colorbox{yellow}{$4$}(\\sin\\theta)^2\n        = \\colorbox{yellow}{$4$}(1-(\\sin\\theta)^2)\n        \\end{array}\n        ",
+      "latex": "4=4\\cdot 1\n &\n 4 -4(\\sin\\theta)^2\n = 4(1) -4((\\sin\\theta)^2)\n4\n &\n 4 - 4 (\\sin\\theta)^2\n = 4 (1-(\\sin\\theta)^2)",
+      "normalized": "4=4\\cdot 1\n &\n 4 -4(\\sin\\theta)^2\n = 4(1) -4((\\sin\\theta)^2)\n4\n &\n 4 - 4 (\\sin\\theta)^2\n = 4 (1-(\\sin\\theta)^2)",
+      "equations": [
+        "4=4\\cdot 1",
+        "&",
+        "4 -4(\\sin\\theta)^2 = 4(1) -4((\\sin\\theta)^2)",
+        "4",
+        "&",
+        "4 - 4 (\\sin\\theta)^2 = 4 (1-(\\sin\\theta)^2)"
+      ]
+    },
+    {
+      "id": 18,
+      "original_latex": "\n        \\hspace*{-4.5em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}r@{\\hspace{0.35em}}c@{\\hspace{0.35em}}l@{}}\n        \\text{By } (\\sin\\theta)^2=\\sin^2\\theta\\text{,}\n        &\n        4(1-\\colorbox{yellow}{$(\\sin\\theta)^2$})\n        &\n        =\n        &\n        4(1-\\colorbox{yellow}{$\\sin^2\\theta$})\n        \\\\[1.2ex]\n        \\text{By \\qdeflink{pyth-id}{Pythagorean identity},}\n        &\n        1-\\sin^2\\theta\n        &\n        =\n        &\n        \\cos^2\\theta\n        \\\\[1.2ex]\n        \\text{Substitute the Pythagorean identity,}\n        &\n        4(\\colorbox{yellow}{$1-\\sin^2\\theta$})\n        &\n        =\n        &\n        4(\\colorbox{yellow}{$\\cos^2\\theta$})\n        \\end{array}\n        ",
+      "latex": "(\\sin\\theta)^2=\\sin^2\\theta&\n 4(1- (\\sin\\theta)^2 )\n &\n =\n &\n 4(1- \\sin^2\\theta )\n&\n 1-\\sin^2\\theta\n &\n =\n &\n \\cos^2\\theta\n&\n 4( 1-\\sin^2\\theta )\n &\n =\n &\n 4( \\cos^2\\theta )",
+      "normalized": "(\\sin\\theta)^2=\\sin^2\\theta&\n 4(1- (\\sin\\theta)^2 )\n &\n =\n &\n 4(1- \\sin^2\\theta )\n&\n 1-\\sin^2\\theta\n &\n =\n &\n \\cos^2\\theta\n&\n 4( 1-\\sin^2\\theta )\n &\n =\n &\n 4( \\cos^2\\theta )",
+      "equations": [
+        "(\\sin\\theta)^2=\\sin^2\\theta&",
+        "4(1- (\\sin\\theta)^2 )",
+        "& =",
+        "&",
+        "4(1- \\sin^2\\theta )",
+        "&",
+        "1-\\sin^2\\theta",
+        "& =",
+        "&",
+        "\\cos^2\\theta",
+        "&",
+        "4( 1-\\sin^2\\theta )",
+        "& =",
+        "&",
+        "4( \\cos^2\\theta )"
+      ]
+    },
+    {
+      "id": 19,
+      "original_latex": "\\begin{aligned}[t]\n        \\sqrt{4-x^2}\n        &= \\sqrt{2^2-x^2}\\quad \\text{from \\hyperref[a-1:3.1]{Step 3.1}}\\\\\n        &= \\sqrt{2^2-2^2(\\sin\\theta)^2}\\quad \\text{from \\hyperref[a-1:3.2]{Step 3.2}}\\\\\n        &= \\sqrt{4(1-\\sin^2\\theta)}\\quad \\text{from \\hyperref[a-1:4.1]{Step 4.1} and \\hyperref[a-1:4.2]{Step 4.2}}\\\\\n        &= \\sqrt{4\\cos^2\\theta}\\quad \\text{from \\hyperref[a-1:4.3]{Step 4.3}}\n        \\end{aligned}",
+      "latex": "\\sqrt{4-x^2}\n &= \\sqrt{2^2-x^2}\n &= \\sqrt{2^2-2^2(\\sin\\theta)^2}\n &= \\sqrt{4(1-\\sin^2\\theta)}\n &= \\sqrt{4\\cos^2\\theta}",
+      "normalized": "\\sqrt{4-x^2}\n &= \\sqrt{2^2-x^2}\n &= \\sqrt{2^2-2^2(\\sin\\theta)^2}\n &= \\sqrt{4(1-\\sin^2\\theta)}\n &= \\sqrt{4\\cos^2\\theta}",
+      "equations": [
+        "\\sqrt{4-x^2} &= \\sqrt{2^2-x^2} &= \\sqrt{2^2-2^2(\\sin\\theta)^2} &= \\sqrt{4(1-\\sin^2\\theta)} &= \\sqrt{4\\cos^2\\theta}"
+      ]
+    },
+    {
+      "id": 20,
+      "original_latex": "\n        \\hspace*{-2.5em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{From \\hyperref[a-1:1.3]{Step 1.3},}\n        &\n        (4-x^2)^{\\frac{3}{2}}=\\left(\\sqrt{4-x^2}\\right)^3\n        \\\\[1.5ex]\n        \\text{Substitute } \\sqrt{4-x^2}=\\sqrt{4\\cos^2\\theta}\n        &\n        \\left(\\sqrt{\\tikz[remember picture,baseline=(step5A.base)] \\node[fill=yellow,inner sep=1pt](step5A){$4-x^2$};}\\right)^3\n        =\n        \\left(\\sqrt{\\tikz[remember picture,baseline=(step5B.base)] \\node[fill=yellow,inner sep=1pt](step5B){$4\\cos^2\\theta$};}\\right)^3\n        \\end{array}\n        ",
+      "latex": "&\n (4-x^2)^{\\frac{3}{2}}=\\left(\\sqrt{4-x^2}\\right)^3\n\\sqrt{4-x^2}=\\sqrt{4\\cos^2\\theta}\n &\n \\left(\\sqrt{4-x^2}\\right)^3\n =\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^3",
+      "normalized": "&\n (4-x^2)^{\\frac{3}{2}}=\\left(\\sqrt{4-x^2}\\right)^3\n\\sqrt{4-x^2}=\\sqrt{4\\cos^2\\theta}\n &\n \\left(\\sqrt{4-x^2}\\right)^3\n =\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^3",
+      "equations": [
+        "&",
+        "(4-x^2)^{\\frac{3}{2}}=\\left(\\sqrt{4-x^2}\\right)^3",
+        "\\sqrt{4-x^2}=\\sqrt{4\\cos^2\\theta}",
+        "&",
+        "\\left(\\sqrt{4-x^2}\\right)^3 =",
+        "\\left(\\sqrt{4\\cos^2\\theta}\\right)^3"
+      ]
+    },
+    {
+      "id": 21,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Since }\\text{\\hyperlink{def:sqrt-rule}{\\textcolor{blue}{\\(\\sqrt{ab}=\\sqrt{a}\\sqrt{b}\\)}}}\\text{,}\n        &\n        \\sqrt{\\tikz[remember picture,baseline=(step52A.base)] \\node[fill=yellow,inner sep=1pt](step52A){$4$};\\,\\cos^2\\theta}\n        =\n        \\tikz[remember picture,baseline=(step52B.base)] \\node[fill=yellow,inner sep=1pt](step52B){$\\sqrt4$};\\,\\sqrt{\\cos^2\\theta}\n        \\\\[2.0ex]\n        \\text{$\\sqrt4=2$}\n        &\n        \\tikz[remember picture,baseline=(step52C.base)] \\node[fill=yellow,inner sep=1pt](step52C){$\\sqrt4$};\\,\\sqrt{\\cos^2\\theta}\n        =\n        \\tikz[remember picture,baseline=(step52D.base)] \\node[fill=yellow,inner sep=1pt](step52D){$2$};\\,\\sqrt{\\cos^2\\theta}\n        \\end{array}\n        ",
+      "latex": "&\n \\sqrt{4\\,\\cos^2\\theta}\n =\n \\sqrt4\\,\\sqrt{\\cos^2\\theta}\n&\n \\sqrt4\\,\\sqrt{\\cos^2\\theta}\n =\n 2\\,\\sqrt{\\cos^2\\theta}",
+      "normalized": "&\n \\sqrt{4\\,\\cos^2\\theta}\n =\n \\sqrt4\\,\\sqrt{\\cos^2\\theta}\n&\n \\sqrt4\\,\\sqrt{\\cos^2\\theta}\n =\n 2\\,\\sqrt{\\cos^2\\theta}",
+      "equations": [
+        "&",
+        "\\sqrt{4\\,\\cos^2\\theta} =",
+        "\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
+        "&",
+        "\\sqrt4\\,\\sqrt{\\cos^2\\theta} =",
+        "2\\,\\sqrt{\\cos^2\\theta}"
+      ]
+    },
+    {
+      "id": 22,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Use } \\sqrt{u^2}=|u|\n        &\n        \\sqrt{\\cos^2\\theta}=|\\cos\\theta|\n        \\\\[1.2ex]\n        \\text{Multiply both sides by } 2\n        &\n        \\colorbox{yellow}{$2$}\\sqrt{\\cos^2\\theta}\n        =\n        \\colorbox{yellow}{$2$}|\\cos\\theta|\n        \\end{array}\n        ",
+      "latex": "\\sqrt{u^2}=|u|\n &\n \\sqrt{\\cos^2\\theta}=|\\cos\\theta|\n2\n &\n 2 \\sqrt{\\cos^2\\theta}\n =\n 2 |\\cos\\theta|",
+      "normalized": "\\sqrt{u^2}=|u|\n &\n \\sqrt{\\cos^2\\theta}=|\\cos\\theta|\n2\n &\n 2 \\sqrt{\\cos^2\\theta}\n =\n 2 |\\cos\\theta|",
+      "equations": [
+        "\\sqrt{u^2}=|u|",
+        "&",
+        "\\sqrt{\\cos^2\\theta}=|\\cos\\theta|",
+        "2",
+        "&",
+        "2 \\sqrt{\\cos^2\\theta} =",
+        "2 |\\cos\\theta|"
+      ]
+    },
+    {
+      "id": 23,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Cube both sides}\n        &\n        \\left(\\sqrt{4\\cos^2\\theta}\\right)^{\\colorbox{yellow}{$3$}}\n        =\n        (2|\\cos\\theta|)^{\\colorbox{yellow}{$3$}}\n        \\\\[1.2ex]\n        \\text{Use } (ab)^3=a^3b^3\n        &\n        (2|\\cos\\theta|)^3\n        =\n        \\colorbox{yellow}{$2^3$}|\\cos\\theta|^3\n        \\\\[1.2ex]\n        \\text{Simplify } 2^3\n        &\n        \\left(\\sqrt{4\\cos^2\\theta}\\right)^3\n        =\n        \\colorbox{yellow}{$8$}|\\cos\\theta|^3\n        \\end{array}\n        ",
+      "latex": "&\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^{ 3 }\n =\n (2|\\cos\\theta|)^{ 3 }\n(ab)^3=a^3b^3\n &\n (2|\\cos\\theta|)^3\n =\n 2^3 |\\cos\\theta|^3\n2^3\n &\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^3\n =\n 8 |\\cos\\theta|^3",
+      "normalized": "&\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^{ 3 }\n =\n (2|\\cos\\theta|)^{ 3 }\n(ab)^3=a^3b^3\n &\n (2|\\cos\\theta|)^3\n =\n 2^3 |\\cos\\theta|^3\n2^3\n &\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^3\n =\n 8 |\\cos\\theta|^3",
+      "equations": [
+        "&",
+        "\\left(\\sqrt{4\\cos^2\\theta}\\right)^{ 3 } =",
+        "(2|\\cos\\theta|)^{ 3 }",
+        "(ab)^3=a^3b^3",
+        "&",
+        "(2|\\cos\\theta|)^3 =",
+        "2^3 |\\cos\\theta|^3",
+        "2^3",
+        "&",
+        "\\left(\\sqrt{4\\cos^2\\theta}\\right)^3 =",
+        "8 |\\cos\\theta|^3"
+      ]
+    },
+    {
+      "id": 24,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{For } x=2\\sin\\theta\\text{, we take }\n        0\\le \\theta\\le \\frac{\\pi}{2}\n        &\n        \\cos\\theta\\ge 0\n        \\\\[1.2ex]\n        \\text{So } |\\cos\\theta|=\\cos\\theta\n        &\n        8|\\cos\\theta|^3=8\\cos^3\\theta\n        \\end{array}\n        ",
+      "latex": "x=2\\sin\\theta0\\le \\theta\\le \\frac{\\pi}{2}\n &\n \\cos\\theta\\ge 0\n|\\cos\\theta|=\\cos\\theta\n &\n 8|\\cos\\theta|^3=8\\cos^3\\theta",
+      "normalized": "x=2\\sin\\theta0\\le \\theta\\le \\frac{\\pi}{2}\n &\n \\cos\\theta\\ge 0\n|\\cos\\theta|=\\cos\\theta\n &\n 8|\\cos\\theta|^3=8\\cos^3\\theta",
+      "equations": [
+        "x=2\\sin\\theta0\\le \\theta\\le \\frac{\\pi}{2}",
+        "&",
+        "\\cos\\theta\\ge 0",
+        "|\\cos\\theta|=\\cos\\theta",
+        "&",
+        "8|\\cos\\theta|^3=8\\cos^3\\theta"
+      ]
+    },
+    {
+      "id": 25,
+      "original_latex": "\n        \\begin{aligned}[t]\n        \\sqrt{4\\cos^2\\theta}\n        &= 2\\sqrt{\\cos^2\\theta}\\quad \\text{from \\hyperref[a-1:5.2]{Step 5.2}}\\\\\n        2\\sqrt{\\cos^2\\theta}\n        &= 2|\\cos\\theta|\\quad \\text{from \\hyperref[a-1:5.3]{Step 5.3}}\\\\\n        \\left(\\sqrt{4\\cos^2\\theta}\\right)^3\n        &= 8|\\cos\\theta|^3\\quad \\text{from \\hyperref[a-1:5.4]{Step 5.4}}\\\\\n        (4-x^2)^{\\frac{3}{2}}\n        &= 8\\cos^3\\theta\\quad \\text{from \\hyperref[a-1:5.6]{Step 5.6}}\n        \\end{aligned}\n        ",
+      "latex": "\\sqrt{4\\cos^2\\theta}\n &= 2\\sqrt{\\cos^2\\theta}\n 2\\sqrt{\\cos^2\\theta}\n &= 2|\\cos\\theta|\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^3\n &= 8|\\cos\\theta|^3\n (4-x^2)^{\\frac{3}{2}}\n &= 8\\cos^3\\theta",
+      "normalized": "\\sqrt{4\\cos^2\\theta}\n &= 2\\sqrt{\\cos^2\\theta}\n 2\\sqrt{\\cos^2\\theta}\n &= 2|\\cos\\theta|\n \\left(\\sqrt{4\\cos^2\\theta}\\right)^3\n &= 8|\\cos\\theta|^3\n (4-x^2)^{\\frac{3}{2}}\n &= 8\\cos^3\\theta",
+      "equations": [
+        "\\sqrt{4\\cos^2\\theta} &= 2\\sqrt{\\cos^2\\theta}",
+        "2\\sqrt{\\cos^2\\theta} &= 2|\\cos\\theta|",
+        "\\left(\\sqrt{4\\cos^2\\theta}\\right)^3 &= 8|\\cos\\theta|^3",
+        "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta"
+      ]
+    },
+    {
+      "id": 26,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Start with the substitution}\n        &\n        x=2\\sin\\theta\\quad \\text{from \\hyperref[a-1:3.1]{Step 3.1}}\n        \\\\[1.2ex]\n        \\text{Square both sides}\n        &\n        x^2=(2\\sin\\theta)^2\n        \\end{array}\n        ",
+      "latex": "&\n x=2\\sin\\theta\n&\n x^2=(2\\sin\\theta)^2",
+      "normalized": "&\n x=2\\sin\\theta\n&\n x^2=(2\\sin\\theta)^2",
+      "equations": [
+        "&",
+        "x=2\\sin\\theta",
+        "&",
+        "x^2=(2\\sin\\theta)^2"
+      ]
+    },
+    {
+      "id": 27,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Let } a=2,\\; b=\\sin\\theta\n        &\n        (ab)^2=a^2b^2\n        \\\\[1.2ex]\n        \\text{Substitute into the rule}\n        &\n        (2\\sin\\theta)^{\\colorbox{yellow}{$2$}}\n        =\n        2^{\\colorbox{yellow}{$2$}}(\\sin\\theta)^{\\colorbox{yellow}{$2$}}\n        \\end{array}\n        ",
+      "latex": "a=2,\\; b=\\sin\\theta\n &\n (ab)^2=a^2b^2\n&\n (2\\sin\\theta)^{ 2 }\n =\n 2^{ 2 }(\\sin\\theta)^{ 2 }",
+      "normalized": "a=2,\\; b=\\sin\\theta\n &\n (ab)^2=a^2b^2\n&\n (2\\sin\\theta)^{ 2 }\n =\n 2^{ 2 }(\\sin\\theta)^{ 2 }",
+      "equations": [
+        "a=2,\\; b=\\sin\\theta",
+        "&",
+        "(ab)^2=a^2b^2",
+        "&",
+        "(2\\sin\\theta)^{ 2 } =",
+        "2^{ 2 }(\\sin\\theta)^{ 2 }"
+      ]
+    },
+    {
+      "id": 28,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Compute } 2^2\n        &\n        2^2=4\n        \\\\[1.2ex]\n        \\text{By \\qdeflink{notation}{square of trigonometric functions}}\n        &\n        (\\sin\\theta)^2=\\sin^2\\theta\n        \\\\[1.2ex]\n        \\text{Substitute}\n        &\n        2^2(\\sin\\theta)^2=4\\sin^2\\theta\n        \\\\[1.2ex]\n        \\text{Therefore}\n        &\n        x^2=4\\sin^2\\theta\n        \\end{array}\n        ",
+      "latex": "2^2\n &\n 2^2=4\n&\n (\\sin\\theta)^2=\\sin^2\\theta\n&\n 2^2(\\sin\\theta)^2=4\\sin^2\\theta\n&\n x^2=4\\sin^2\\theta",
+      "normalized": "2^2\n &\n 2^2=4\n&\n (\\sin\\theta)^2=\\sin^2\\theta\n&\n 2^2(\\sin\\theta)^2=4\\sin^2\\theta\n&\n x^2=4\\sin^2\\theta",
+      "equations": [
+        "2^2",
+        "&",
+        "2^2=4",
+        "&",
+        "(\\sin\\theta)^2=\\sin^2\\theta",
+        "&",
+        "2^2(\\sin\\theta)^2=4\\sin^2\\theta",
+        "&",
+        "x^2=4\\sin^2\\theta"
+      ]
+    },
+    {
+      "id": 29,
+      "original_latex": "\n        \\hspace*{-4em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Start with the substitution}\n        &\n        x=2\\sin\\theta\\quad \\text{from \\hyperref[a-1:3.1]{Step 3.1}}\n        \\\\[1.2ex]\n        \\text{Differentiate both sides with respect to } \\theta\n        &\n        \\frac{dx}{d\\theta}=\\frac{d}{d\\theta}(2\\sin\\theta)\n        \\\\[1.2ex]\n        \\text{Use the \\qdeflink{const-mult}{constant multiple rule}}\n        &\n        \\frac{dx}{d\\theta}\n        =\n        \\colorbox{yellow}{$2$}\\frac{d}{d\\theta}(\\sin\\theta)\n        \\\\[1.2ex]\n        \\text{Since } \\frac{d}{d\\theta}(\\sin\\theta)=\\cos\\theta\n        &\n        \\frac{dx}{d\\theta}\n        =\n        \\colorbox{yellow}{$2$}\\cos\\theta\n        \\end{array}\n        ",
+      "latex": "&\n x=2\\sin\\theta\n\\theta\n &\n \\frac{dx}{d\\theta}=\\frac{d}{d\\theta}(2\\sin\\theta)\n&\n \\frac{dx}{d\\theta}\n =\n 2 \\frac{d}{d\\theta}(\\sin\\theta)\n\\frac{d}{d\\theta}(\\sin\\theta)=\\cos\\theta\n &\n \\frac{dx}{d\\theta}\n =\n 2 \\cos\\theta",
+      "normalized": "&\n x=2\\sin\\theta\n\\theta\n &\n \\frac{dx}{d\\theta}=\\frac{d}{d\\theta}(2\\sin\\theta)\n&\n \\frac{dx}{d\\theta}\n =\n 2 \\frac{d}{d\\theta}(\\sin\\theta)\n\\frac{d}{d\\theta}(\\sin\\theta)=\\cos\\theta\n &\n \\frac{dx}{d\\theta}\n =\n 2 \\cos\\theta",
+      "equations": [
+        "&",
+        "x=2\\sin\\theta",
+        "\\theta",
+        "&",
+        "\\frac{dx}{d\\theta}=\\frac{d}{d\\theta}(2\\sin\\theta)",
+        "&",
+        "\\frac{dx}{d\\theta} =",
+        "2 \\frac{d}{d\\theta}(\\sin\\theta)",
+        "\\frac{d}{d\\theta}(\\sin\\theta)=\\cos\\theta",
+        "&",
+        "\\frac{dx}{d\\theta} =",
+        "2 \\cos\\theta"
+      ]
+    },
+    {
+      "id": 30,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Start with }\n        &\n        \\frac{dx}{d\\theta}=2\\cos\\theta\n        \\\\[1.2ex]\n        \\text{Multiply both sides by } d\\theta\n        &\n        \\colorbox{yellow}{$d\\theta$}\\left(\\frac{dx}{d\\theta}\\right)\n        =\n        (2\\cos\\theta)\\colorbox{yellow}{$d\\theta$}\n        \\\\[1.2ex]\n        \\text{So}\n        &\n        dx=2\\cos\\theta\\, d\\theta\n        \\end{array}\n        ",
+      "latex": "&\n \\frac{dx}{d\\theta}=2\\cos\\theta\nd\\theta\n &\n d\\theta \\left(\\frac{dx}{d\\theta}\\right)\n =\n (2\\cos\\theta) d\\theta\n&\n dx=2\\cos\\theta\\, d\\theta",
+      "normalized": "&\n \\frac{dx}{d\\theta}=2\\cos\\theta\nd\\theta\n &\n d\\theta \\left(\\frac{dx}{d\\theta}\\right)\n =\n (2\\cos\\theta) d\\theta\n&\n dx=2\\cos\\theta\\, d\\theta",
+      "equations": [
+        "&",
+        "\\frac{dx}{d\\theta}=2\\cos\\theta",
+        "d\\theta",
+        "&",
+        "d\\theta \\left(\\frac{dx}{d\\theta}\\right) =",
+        "(2\\cos\\theta) d\\theta",
+        "&",
+        "dx=2\\cos\\theta\\, d\\theta"
+      ]
+    },
+    {
+      "id": 31,
+      "original_latex": "\n        \\begin{aligned}[t]\n            x^2 &= 4\\sin^2\\theta \\quad \\text{from \\hyperref[a-1:6]{Step 6}}\\\\\n            (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta \\quad \\text{from \\hyperref[a-1:1]{Step 1} to \\hyperref[a-1:5]{Step 5}}\\\\\n            dx &= 2\\cos\\theta\\, d\\theta \\quad \\text{from \\hyperref[a-1:7]{Step 7}}\n        \\end{aligned}\n        ",
+      "latex": "x^2 &= 4\\sin^2\\theta \n (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta \n dx &= 2\\cos\\theta\\, d\\theta",
+      "normalized": "x^2 &= 4\\sin^2\\theta \n (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta \n dx &= 2\\cos\\theta\\, d\\theta",
+      "equations": [
+        "x^2 &= 4\\sin^2\\theta",
+        "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
+        "dx &= 2\\cos\\theta\\, d\\theta"
+      ]
+    },
+    {
+      "id": 32,
+      "original_latex": "\n        \\hspace*{-12em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Start with the original integral}\n        &\n        \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n        \\\\[1.2ex]\n        \\text{Substitute the expressions from \\hyperref[a-1:8.1]{Step 8.1}}\n        &\n        \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n        =\n        \\displaystyle\\int\n        \\frac{\\colorbox{yellow}{$4\\sin^2\\theta$}}{\\colorbox{yellow}{$8\\cos^3\\theta$}}\\,\n        \\colorbox{yellow}{$(2\\cos\\theta\\, d\\theta)$}\n        \\end{array}\n        ",
+      "latex": "&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n =\n \\displaystyle\\int\n \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,\n (2\\cos\\theta\\, d\\theta)",
+      "normalized": "&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n =\n \\displaystyle\\int\n \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,\n (2\\cos\\theta\\, d\\theta)",
+      "equations": [
+        "&",
+        "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx",
+        "&",
+        "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx =",
+        "\\displaystyle\\int",
+        "\\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
+        "(2\\cos\\theta\\, d\\theta)"
+      ]
+    },
+    {
+      "id": 33,
+      "original_latex": "\n        \\hspace*{-5em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{}\n        &\n        \\displaystyle\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\,\\colorbox{yellow}{$2\\cos\\theta$}\\, d\\theta\n        =\n        \\displaystyle\\int \\frac{4\\cdot\\colorbox{yellow}{$2$}\\sin^2\\theta\\colorbox{yellow}{$\\cos\\theta$}}{8\\cos^3\\theta}\\, d\\theta\n        \\\\[1.2ex]\n        \\text{Simplify } 4\\cdot 2\n        &\n        \\displaystyle\\int \\frac{4\\cdot2\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta\n        =\n        \\displaystyle\\int \\frac{\\colorbox{yellow}{$8$}\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta\n        \\end{array}\n        ",
+      "latex": "&\n \\displaystyle\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\n =\n \\displaystyle\\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta\n4\\cdot 2\n &\n \\displaystyle\\int \\frac{4\\cdot2\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta\n =\n \\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+      "normalized": "&\n \\displaystyle\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\n =\n \\displaystyle\\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta\n4\\cdot 2\n &\n \\displaystyle\\int \\frac{4\\cdot2\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta\n =\n \\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+      "equations": [
+        "&",
+        "\\displaystyle\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta =",
+        "\\displaystyle\\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta",
+        "4\\cdot 2",
+        "&",
+        "\\displaystyle\\int \\frac{4\\cdot2\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta =",
+        "\\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta"
+      ]
+    },
+    {
+      "id": 34,
+      "original_latex": "\n        \\hspace*{-5em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Cancel the common factor } 8\n        &\n        \\displaystyle\\int \\frac{\\colorbox{yellow}{$8$}\\sin^2\\theta\\cos\\theta}{\\colorbox{yellow}{$8$}\\cos^3\\theta}\\, d\\theta\n        =\n        \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta\n        \\end{array}\n        ",
+      "latex": "8\n &\n \\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta\n =\n \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+      "normalized": "8\n &\n \\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta\n =\n \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+      "equations": [
+        "8",
+        "&",
+        "\\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta =",
+        "\\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta"
+      ]
+    },
+    {
+      "id": 35,
+      "original_latex": "\n        \\hspace*{-5em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Rewrite } \\cos^3\\theta\n        &\n        \\cos^3\\theta=\\cos^2\\theta\\cos\\theta\n        \\\\[1.2ex]\n        \\text{Substitute into the denominator}\n        &\n        \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\colorbox{yellow}{$\\cos^3\\theta$}}\\, d\\theta\n        =\n        \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\colorbox{yellow}{$\\cos^2\\theta\\cos\\theta$}}\\, d\\theta\n        \\\\[1.2ex]\n        \\text{Cancel } \\cos\\theta\n        &\n        \\displaystyle\\int \\frac{\\sin^2\\theta\\colorbox{yellow}{$\\cos\\theta$}}{\\cos^2\\theta\\colorbox{yellow}{$\\cos\\theta$}}\\, d\\theta\n        =\n        \\displaystyle\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta\n        \\end{array}\n        ",
+      "latex": "\\cos^3\\theta\n &\n \\cos^3\\theta=\\cos^2\\theta\\cos\\theta\n&\n \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta\n =\n \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta\n\\cos\\theta\n &\n \\displaystyle\\int \\frac{\\sin^2\\theta \\cos\\theta }{\\cos^2\\theta \\cos\\theta }\\, d\\theta\n =\n \\displaystyle\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+      "normalized": "\\cos^3\\theta\n &\n \\cos^3\\theta=\\cos^2\\theta\\cos\\theta\n&\n \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta\n =\n \\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta\n\\cos\\theta\n &\n \\displaystyle\\int \\frac{\\sin^2\\theta \\cos\\theta }{\\cos^2\\theta \\cos\\theta }\\, d\\theta\n =\n \\displaystyle\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+      "equations": [
+        "\\cos^3\\theta",
+        "&",
+        "\\cos^3\\theta=\\cos^2\\theta\\cos\\theta",
+        "&",
+        "\\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta =",
+        "\\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta",
+        "\\cos\\theta",
+        "&",
+        "\\displaystyle\\int \\frac{\\sin^2\\theta \\cos\\theta }{\\cos^2\\theta \\cos\\theta }\\, d\\theta =",
+        "\\displaystyle\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta"
+      ]
+    },
+    {
+      "id": 36,
+      "original_latex": "\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{By definition of tangent,}\n        &\n        \\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\n        \\\\[1.2ex]\n        \\text{Square both sides}\n        &\n        \\tan^2\\theta=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\n        \\\\[1.2ex]\n        \\text{Rewrite the integrand}\n        &\n        \\displaystyle\\int \\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta\n        =\n        \\displaystyle\\int \\tan^2\\theta\\, d\\theta\n        \\end{array}\n        ",
+      "latex": "&\n \\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\n&\n \\tan^2\\theta=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\n&\n \\displaystyle\\int \\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta\n =\n \\displaystyle\\int \\tan^2\\theta\\, d\\theta",
+      "normalized": "&\n \\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\n&\n \\tan^2\\theta=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\n&\n \\displaystyle\\int \\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta\n =\n \\displaystyle\\int \\tan^2\\theta\\, d\\theta",
+      "equations": [
+        "&",
+        "\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}",
+        "&",
+        "\\tan^2\\theta=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}",
+        "&",
+        "\\displaystyle\\int \\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta =",
+        "\\displaystyle\\int \\tan^2\\theta\\, d\\theta"
+      ]
+    },
+    {
+      "id": 37,
+      "original_latex": "\n        \\hspace*{-7em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Use the \\qdeflink{pyth-id}{trigonometry identity}}\n        &\n        \\tan^2\\theta=\\sec^2\\theta-1\n        \\\\[1.2ex]\n        \\text{Substitute into the integral}\n        &\n        \\displaystyle\\int \\colorbox{yellow}{$\\tan^2\\theta$}\\, d\\theta\n        =\n        \\displaystyle\\int \\colorbox{yellow}{$(\\sec^2\\theta-1)$}\\, d\\theta\n        \\\\[1.2ex]\n        \\text{By \\qdeflink{add-int}{additive property of integrals}}\n        &\n        \\displaystyle\\int (\\sec^2\\theta-1)\\, d\\theta\n        =\n        \\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta\n        \\end{array}\n        ",
+      "latex": "&\n \\tan^2\\theta=\\sec^2\\theta-1\n&\n \\displaystyle\\int \\tan^2\\theta \\, d\\theta\n =\n \\displaystyle\\int (\\sec^2\\theta-1) \\, d\\theta\n&\n \\displaystyle\\int (\\sec^2\\theta-1)\\, d\\theta\n =\n \\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta",
+      "normalized": "&\n \\tan^2\\theta=\\sec^2\\theta-1\n&\n \\displaystyle\\int \\tan^2\\theta \\, d\\theta\n =\n \\displaystyle\\int (\\sec^2\\theta-1) \\, d\\theta\n&\n \\displaystyle\\int (\\sec^2\\theta-1)\\, d\\theta\n =\n \\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta",
+      "equations": [
+        "&",
+        "\\tan^2\\theta=\\sec^2\\theta-1",
+        "&",
+        "\\displaystyle\\int \\tan^2\\theta \\, d\\theta =",
+        "\\displaystyle\\int (\\sec^2\\theta-1) \\, d\\theta",
+        "&",
+        "\\displaystyle\\int (\\sec^2\\theta-1)\\, d\\theta =",
+        "\\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta"
+      ]
+    },
+    {
+      "id": 38,
+      "original_latex": "\n        \\hspace*{-3em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Integrate } \\sec^2\\theta\n        &\n        \\displaystyle\\int \\sec^2\\theta\\, d\\theta=\\tan\\theta\n        \\\\[1.2ex]\n        \\text{Integrate } 1\n        &\n        \\displaystyle\\int 1\\, d\\theta=\\theta\n        \\\\[1.2ex]\n        \\text{Combine the result}\n        &\n        \\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta\n        =\n        \\tan\\theta-\\theta+C\n        \\\\[1.2ex]\n        \\text{Therefore}\n        &\n        \\displaystyle\\int \\tan^2\\theta\\, d\\theta=\\tan\\theta-\\theta+C\n        \\end{array}\n        ",
+      "latex": "\\sec^2\\theta\n &\n \\displaystyle\\int \\sec^2\\theta\\, d\\theta=\\tan\\theta\n1\n &\n \\displaystyle\\int 1\\, d\\theta=\\theta\n&\n \\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta\n =\n \\tan\\theta-\\theta+C\n&\n \\displaystyle\\int \\tan^2\\theta\\, d\\theta=\\tan\\theta-\\theta+C",
+      "normalized": "\\sec^2\\theta\n &\n \\displaystyle\\int \\sec^2\\theta\\, d\\theta=\\tan\\theta\n1\n &\n \\displaystyle\\int 1\\, d\\theta=\\theta\n&\n \\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta\n =\n \\tan\\theta-\\theta+C\n&\n \\displaystyle\\int \\tan^2\\theta\\, d\\theta=\\tan\\theta-\\theta+C",
+      "equations": [
+        "\\sec^2\\theta",
+        "&",
+        "\\displaystyle\\int \\sec^2\\theta\\, d\\theta=\\tan\\theta",
+        "1",
+        "&",
+        "\\displaystyle\\int 1\\, d\\theta=\\theta",
+        "&",
+        "\\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta =",
+        "\\tan\\theta-\\theta+C",
+        "&",
+        "\\displaystyle\\int \\tan^2\\theta\\, d\\theta=\\tan\\theta-\\theta+C"
+      ]
+    },
+    {
+      "id": 39,
+      "original_latex": "\n        \\hspace*{-5em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Start with }\n        &\n        x=2\\sin\\theta\\quad \\text{from \\hyperref[a-1:3.1]{Step 3.1}}\n        \\\\[1.2ex]\n        \\text{Multiply both sides by } \\frac{1}{2}\n        &\n        \\colorbox{yellow}{$\\frac{1}{2}$}x\n        =\n        \\colorbox{yellow}{$\\frac{1}{2}$}2\\sin\\theta\n        \\\\[1.2ex]\n        \\text{$\\frac{1}{2}\\cdot 2=1$}\n        &\n        \\frac{x}{2}=\\sin\\theta\n        \\\\[1.2ex]\n        \\text{Apply } \\qdeflink{inv-sine}{\\sin^{-1}} \\text{ to both side of the equation}\n        &\n        \\theta=\\sin^{-1}\\!\\left(\\frac{x}{2}\\right)\n        \\end{array}\n        ",
+      "latex": "&\n x=2\\sin\\theta\n\\frac{1}{2}\n &\n \\frac{1}{2} x\n =\n \\frac{1}{2} 2\\sin\\theta\n&\n \\frac{x}{2}=\\sin\\theta\n\\sin^{-1} &\n \\theta=\\sin^{-1}\\!\\left(\\frac{x}{2}\\right)",
+      "normalized": "&\n x=2\\sin\\theta\n\\frac{1}{2}\n &\n \\frac{1}{2} x\n =\n \\frac{1}{2} 2\\sin\\theta\n&\n \\frac{x}{2}=\\sin\\theta\nasin &\n \\theta=asin\\!\\left(\\frac{x}{2}\\right)",
+      "equations": [
+        "&",
+        "x=2\\sin\\theta",
+        "\\frac{1}{2}",
+        "&",
+        "\\frac{1}{2} x =",
+        "\\frac{1}{2} 2\\sin\\theta",
+        "&",
+        "\\frac{x}{2}=\\sin\\theta",
+        "asin &",
+        "\\theta=asin\\!\\left(\\frac{x}{2}\\right)"
+      ]
+    },
+    {
+      "id": 40,
+      "original_latex": "\n        \\hspace*{-4em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Use } \\qdeflink{trig-ratios}{\\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}}}\n        &\n        \\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}}=\\frac{x}{2}\n        \\end{array}\n        ",
+      "latex": "\\sin\\theta=\\frac{}{} &\n \\sin\\theta=\\frac{}{}=\\frac{x}{2}",
+      "normalized": "\\sin\\theta=\\frac{}{} &\n \\sin\\theta=\\frac{}{}=\\frac{x}{2}",
+      "equations": [
+        "\\sin\\theta=\\frac{}{} &",
+        "\\sin\\theta=\\frac{}{}=\\frac{x}{2}"
+      ]
+    },
+    {
+      "id": 41,
+      "original_latex": "\n        \\hspace*{-4em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{From } \\sin\\theta=\\frac{x}{2}\n        &\n        \\text{opposite}=\\colorbox{yellow}{$x$},\\quad \\text{hypotenuse}=\\colorbox{yellow}{$2$}\n        \\end{array}\n        ",
+      "latex": "\\sin\\theta=\\frac{x}{2}\n &\n = x ,= 2",
+      "normalized": "\\sin\\theta=\\frac{x}{2}\n &\n = x ,= 2",
+      "equations": [
+        "\\sin\\theta=\\frac{x}{2}",
+        "& = x ,= 2"
+      ]
+    },
+    {
+      "id": 42,
+      "original_latex": "\n        \\hspace*{-4em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{By the \\qdeflink{pyth-thm}{Pythagorean Theorem},}\n        &\n        \\text{adjacent}=\\sqrt{\\text{hypotenuse}^2-\\text{opposite}^2}\n        \\\\[1.2ex]\n        \\text{Substitute the values}\n        &\n        \\text{adjacent}=\\sqrt{2^2-x^2}=\\colorbox{yellow}{$\\sqrt{4-x^2}$}\n        \\end{array}\n        ",
+      "latex": "&\n =\\sqrt{^2-^2}\n&\n =\\sqrt{2^2-x^2}= \\sqrt{4-x^2}",
+      "normalized": "&\n =\\sqrt{^2-^2}\n&\n =\\sqrt{2^2-x^2}= \\sqrt{4-x^2}",
+      "equations": [
+        "& =\\sqrt{^2-^2}",
+        "& =\\sqrt{2^2-x^2}= \\sqrt{4-x^2}"
+      ]
+    },
+    {
+      "id": 43,
+      "original_latex": "\n        \\hspace*{-4em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{Use } \\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}\n        &\n        \\tan\\theta=\\frac{\\colorbox{yellow}{$x$}}{\\colorbox{yellow}{$\\sqrt{4-x^2}$}}\n        \\end{array}\n        ",
+      "latex": "\\tan\\theta=\\frac{}{}\n &\n \\tan\\theta=\\frac{ x }{ \\sqrt{4-x^2} }",
+      "normalized": "\\tan\\theta=\\frac{}{}\n &\n \\tan\\theta=\\frac{ x }{ \\sqrt{4-x^2} }",
+      "equations": [
+        "\\tan\\theta=\\frac{}{}",
+        "&",
+        "\\tan\\theta=\\frac{ x }{ \\sqrt{4-x^2} }"
+      ]
+    },
+    {
+      "id": 44,
+      "original_latex": "\n        \\hspace*{-10em}\n        \\begin{array}{@{}r@{\\hspace{1.25em}}l@{}}\n        \\text{From \\hyperref[a-1:10.2]{Step 10.2},}\n        &\n        \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n        =\n        \\tan\\theta-\\theta+C\n        \\\\[1.2ex]\n        \\text{Substitute \\hyperref[a-1:11.2]{Step 11.2} and \\hyperref[a-1:11.6]{Step 11.6}}\n        &\n        \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n        =\n        \\colorbox{yellow}{$\\frac{x}{\\sqrt{4-x^2}}$}\n        -\n        \\colorbox{yellow}{$\\sin^{-1}\\!\\left(\\frac{x}{2}\\right)$}\n        + C\n        \\end{array}\n        ",
+      "latex": "&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n =\n \\tan\\theta-\\theta+C\n&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n =\n \\frac{x}{\\sqrt{4-x^2}} -\n \\sin^{-1}\\!\\left(\\frac{x}{2}\\right) + C",
+      "normalized": "&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n =\n \\tan\\theta-\\theta+C\n&\n \\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n =\n \\frac{x}{\\sqrt{4-x^2}} -\n asin\\!\\left(\\frac{x}{2}\\right) + C",
+      "equations": [
+        "&",
+        "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx =",
+        "\\tan\\theta-\\theta+C",
+        "&",
+        "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx =",
+        "\\frac{x}{\\sqrt{4-x^2}} -",
+        "asin\\!\\left(\\frac{x}{2}\\right) + C"
+      ]
+    },
+    {
+      "id": 45,
+      "original_latex": "\n        \\text{The correct option is } \\colorbox{yellow}{$\\text{b}$}.\n        ",
+      "latex": "$$ .",
+      "normalized": "$$ .",
+      "equations": [
+        "$$ ."
+      ]
+    },
+    {
+      "id": 46,
+      "original_latex": "\n    \\frac{d}{dx}\\left(\\frac{x^3}{3}\\right)=x^2,\n    ",
+      "latex": "\\frac{d}{dx}\\left(\\frac{x^3}{3}\\right)=x^2,",
+      "normalized": "\\frac{d}{dx}\\left(\\frac{x^3}{3}\\right)=x^2,",
+      "equations": [
+        "\\frac{d}{dx}\\left(\\frac{x^3}{3}\\right)=x^2,"
+      ]
+    },
+    {
+      "id": 47,
+      "original_latex": "\n    \\frac{x^2}{(4-x^2)^{3/2}}\n    ",
+      "latex": "\\frac{x^2}{(4-x^2)^{3/2}}",
+      "normalized": "\\frac{x^2}{(4-x^2)^{3/2}}",
+      "equations": [
+        "\\frac{x^2}{(4-x^2)^{3/2}}"
+      ]
+    },
+    {
+      "id": 48,
+      "original_latex": "\n    \\frac{x^2}{(4-x^2)^{3/2}}\n    ",
+      "latex": "\\frac{x^2}{(4-x^2)^{3/2}}",
+      "normalized": "\\frac{x^2}{(4-x^2)^{3/2}}",
+      "equations": [
+        "\\frac{x^2}{(4-x^2)^{3/2}}"
+      ]
+    },
+    {
+      "id": 49,
+      "original_latex": "\n    3x+7,\n    ",
+      "latex": "3x+7,",
+      "normalized": "3x+7,",
+      "equations": [
+        "3x+7,"
+      ]
+    },
+    {
+      "id": 50,
+      "original_latex": "\n    3x+7,\n    ",
+      "latex": "3x+7,",
+      "normalized": "3x+7,",
+      "equations": [
+        "3x+7,"
+      ]
+    },
+    {
+      "id": 51,
+      "original_latex": "\n    (ab)^n = a^n b^n.\n    ",
+      "latex": "(ab)^n = a^n b^n.",
+      "normalized": "(ab)^n = a^n b^n.",
+      "equations": [
+        "(ab)^n = a^n b^n."
+      ]
+    },
+    {
+      "id": 52,
+      "original_latex": "\n    (3x)^2=3^2x^2=9x^2.\n    ",
+      "latex": "(3x)^2=3^2x^2=9x^2.",
+      "normalized": "(3x)^2=3^2x^2=9x^2.",
+      "equations": [
+        "(3x)^2=3^2x^2=9x^2."
+      ]
+    },
+    {
+      "id": 53,
+      "original_latex": "\n    \\sqrt{4-x^2}=\\sqrt{2^2-x^2}\n    ",
+      "latex": "\\sqrt{4-x^2}=\\sqrt{2^2-x^2}",
+      "normalized": "\\sqrt{4-x^2}=\\sqrt{2^2-x^2}",
+      "equations": [
+        "\\sqrt{4-x^2}=\\sqrt{2^2-x^2}"
+      ]
+    },
+    {
+      "id": 54,
+      "original_latex": "\n    \\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad\n    \\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad\n    \\sqrt{x^2-a^2}: x=a\\sec\\theta.\n    ",
+      "latex": "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad\n \\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad\n \\sqrt{x^2-a^2}: x=a\\sec\\theta.",
+      "normalized": "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad\n \\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad\n \\sqrt{x^2-a^2}: x=a\\sec\\theta.",
+      "equations": [
+        "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad",
+        "\\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad",
+        "\\sqrt{x^2-a^2}: x=a\\sec\\theta."
+      ]
+    },
+    {
+      "id": 55,
+      "original_latex": "\n    a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m.\n    ",
+      "latex": "a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m.",
+      "normalized": "a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m.",
+      "equations": [
+        "a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m."
+      ]
+    },
+    {
+      "id": 56,
+      "original_latex": "\n    (4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3.\n    ",
+      "latex": "(4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3.",
+      "normalized": "(4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3.",
+      "equations": [
+        "(4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3."
+      ]
+    },
+    {
+      "id": 57,
+      "original_latex": "\n    (\\sin\\theta)^2=\\sin^2\\theta,\\qquad\n    (\\cos\\theta)^2=\\cos^2\\theta,\\qquad\n    (\\tan\\theta)^2=\\tan^2\\theta.\n    ",
+      "latex": "(\\sin\\theta)^2=\\sin^2\\theta,\\qquad\n (\\cos\\theta)^2=\\cos^2\\theta,\\qquad\n (\\tan\\theta)^2=\\tan^2\\theta.",
+      "normalized": "(\\sin\\theta)^2=\\sin^2\\theta,\\qquad\n (\\cos\\theta)^2=\\cos^2\\theta,\\qquad\n (\\tan\\theta)^2=\\tan^2\\theta.",
+      "equations": [
+        "(\\sin\\theta)^2=\\sin^2\\theta,\\qquad",
+        "(\\cos\\theta)^2=\\cos^2\\theta,\\qquad",
+        "(\\tan\\theta)^2=\\tan^2\\theta."
+      ]
+    },
+    {
+      "id": 58,
+      "original_latex": "\n    \\sin^2\\theta+\\cos^2\\theta=1\n    \\quad\\Longleftrightarrow\\quad\n    1-\\sin^2\\theta=\\cos^2\\theta.\n    ",
+      "latex": "\\sin^2\\theta+\\cos^2\\theta=1\n 1-\\sin^2\\theta=\\cos^2\\theta.",
+      "normalized": "\\sin^2\\theta+\\cos^2\\theta=1\n 1-\\sin^2\\theta=\\cos^2\\theta.",
+      "equations": [
+        "\\sin^2\\theta+\\cos^2\\theta=1",
+        "1-\\sin^2\\theta=\\cos^2\\theta."
+      ]
+    },
+    {
+      "id": 59,
+      "original_latex": "\n    4-4\\sin^2\\theta=4(1-\\sin^2\\theta)=4\\cos^2\\theta.\n    ",
+      "latex": "4-4\\sin^2\\theta=4(1-\\sin^2\\theta)=4\\cos^2\\theta.",
+      "normalized": "4-4\\sin^2\\theta=4(1-\\sin^2\\theta)=4\\cos^2\\theta.",
+      "equations": [
+        "4-4\\sin^2\\theta=4(1-\\sin^2\\theta)=4\\cos^2\\theta."
+      ]
+    },
+    {
+      "id": 60,
+      "original_latex": "\n    a^2+b^2=c^2.\n    ",
+      "latex": "a^2+b^2=c^2.",
+      "normalized": "a^2+b^2=c^2.",
+      "equations": [
+        "a^2+b^2=c^2."
+      ]
+    },
+    {
+      "id": 61,
+      "original_latex": "\n    \\text{adjacent}^2=2^2-x^2=4-x^2.\n    ",
+      "latex": "^2=2^2-x^2=4-x^2.",
+      "normalized": "^2=2^2-x^2=4-x^2.",
+      "equations": [
+        "^2=2^2-x^2=4-x^2."
+      ]
+    },
+    {
+      "id": 62,
+      "original_latex": "\n    y^2=x\n    \\quad\\Longrightarrow\\quad\n    y \\text{ is a square root of } x.\n    ",
+      "latex": "y^2=x\n \\Longrightarrowy x.",
+      "normalized": "y^2=x\n \\Longrightarrowy x.",
+      "equations": [
+        "y^2=x",
+        "\\Longrightarrowy x."
+      ]
+    },
+    {
+      "id": 63,
+      "original_latex": "\n    \\sqrt{x}=y\n    \\quad\\Longleftrightarrow\\quad\n    y^2=x \\text{ and } y\\ge 0.\n    ",
+      "latex": "\\sqrt{x}=y\n y^2=x y\\ge 0.",
+      "normalized": "\\sqrt{x}=y\n y^2=x y\\ge 0.",
+      "equations": [
+        "\\sqrt{x}=y",
+        "y^2=x y\\ge 0."
+      ]
+    },
+    {
+      "id": 64,
+      "original_latex": "\n    \\sqrt{9}=3\n    ",
+      "latex": "\\sqrt{9}=3",
+      "normalized": "\\sqrt{9}=3",
+      "equations": [
+        "\\sqrt{9}=3"
+      ]
+    },
+    {
+      "id": 65,
+      "original_latex": "\n    3^2=9.\n    ",
+      "latex": "3^2=9.",
+      "normalized": "3^2=9.",
+      "equations": [
+        "3^2=9."
+      ]
+    },
+    {
+      "id": 66,
+      "original_latex": "\n    \\sqrt{x^2}=|x|\n    ",
+      "latex": "\\sqrt{x^2}=|x|",
+      "normalized": "\\sqrt{x^2}=|x|",
+      "equations": [
+        "\\sqrt{x^2}=|x|"
+      ]
+    },
+    {
+      "id": 67,
+      "original_latex": "\n    \\defanchor{sqrt-rule}\\sqrt{a}\\sqrt{b}=\\sqrt{ab}\n    ",
+      "latex": "\\sqrt{a}\\sqrt{b}=\\sqrt{ab}",
+      "normalized": "\\sqrt{a}\\sqrt{b}=\\sqrt{ab}",
+      "equations": [
+        "\\sqrt{a}\\sqrt{b}=\\sqrt{ab}"
+      ]
+    },
+    {
+      "id": 68,
+      "original_latex": "\n    \\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}\n    ",
+      "latex": "\\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}",
+      "normalized": "\\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}",
+      "equations": [
+        "\\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}"
+      ]
+    },
+    {
+      "id": 69,
+      "original_latex": "\n    \\left(\\sqrt{a}\\right)^2=a\n    \\quad\\text{and}\\quad\n    a^\\frac{1}{2}=\\sqrt{a}\n    ",
+      "latex": "\\left(\\sqrt{a}\\right)^2=a\n a^\\frac{1}{2}=\\sqrt{a}",
+      "normalized": "\\left(\\sqrt{a}\\right)^2=a\n a^\\frac{1}{2}=\\sqrt{a}",
+      "equations": [
+        "\\left(\\sqrt{a}\\right)^2=a",
+        "a^\\frac{1}{2}=\\sqrt{a}"
+      ]
+    },
+    {
+      "id": 70,
+      "original_latex": "\n    \\frac{d}{d\\theta}\\bigl(c\\,f(\\theta)\\bigr)=c\\,f'(\\theta).\n    ",
+      "latex": "\\frac{d}{d\\theta}\\bigl(c\\,f(\\theta)\\bigr)=c\\,f'(\\theta).",
+      "normalized": "\\frac{d}{d\\theta}\\bigl(c\\,f(\\theta)\\bigr)=c\\,f'(\\theta).",
+      "equations": [
+        "\\frac{d}{d\\theta}\\bigl(c\\,f(\\theta)\\bigr)=c\\,f'(\\theta)."
+      ]
+    },
+    {
+      "id": 71,
+      "original_latex": "\n    \\frac{d}{d\\theta}(2\\sin\\theta)=2\\cos\\theta.\n    ",
+      "latex": "\\frac{d}{d\\theta}(2\\sin\\theta)=2\\cos\\theta.",
+      "normalized": "\\frac{d}{d\\theta}(2\\sin\\theta)=2\\cos\\theta.",
+      "equations": [
+        "\\frac{d}{d\\theta}(2\\sin\\theta)=2\\cos\\theta."
+      ]
+    },
+    {
+      "id": 72,
+      "original_latex": "\n    \\int (f(x)+g(x))\\,dx=\\int f(x)\\,dx + \\int g(x)\\,dx\n    ",
+      "latex": "\\int (f(x)+g(x))\\,dx=\\int f(x)\\,dx + \\int g(x)\\,dx",
+      "normalized": "\\int (f(x)+g(x))\\,dx=\\int f(x)\\,dx + \\int g(x)\\,dx",
+      "equations": [
+        "\\int (f(x)+g(x))\\,dx=\\int f(x)\\,dx + \\int g(x)\\,dx"
+      ]
+    },
+    {
+      "id": 73,
+      "original_latex": "\n    \\int (f(x)-g(x))\\,dx=\\int f(x)\\,dx - \\int g(x)\\,dx.\n    ",
+      "latex": "\\int (f(x)-g(x))\\,dx=\\int f(x)\\,dx - \\int g(x)\\,dx.",
+      "normalized": "\\int (f(x)-g(x))\\,dx=\\int f(x)\\,dx - \\int g(x)\\,dx.",
+      "equations": [
+        "\\int (f(x)-g(x))\\,dx=\\int f(x)\\,dx - \\int g(x)\\,dx."
+      ]
+    },
+    {
+      "id": 74,
+      "original_latex": "\n    \\int (\\sec^2\\theta-1)\\,d\\theta\n    =\n    \\int \\sec^2\\theta\\,d\\theta-\\int 1\\,d\\theta.\n    ",
+      "latex": "\\int (\\sec^2\\theta-1)\\,d\\theta\n =\n \\int \\sec^2\\theta\\,d\\theta-\\int 1\\,d\\theta.",
+      "normalized": "\\int (\\sec^2\\theta-1)\\,d\\theta\n =\n \\int \\sec^2\\theta\\,d\\theta-\\int 1\\,d\\theta.",
+      "equations": [
+        "\\int (\\sec^2\\theta-1)\\,d\\theta =",
+        "\\int \\sec^2\\theta\\,d\\theta-\\int 1\\,d\\theta."
+      ]
+    },
+    {
+      "id": 75,
+      "original_latex": "\n    |3|=3,\\qquad |-3|=3.\n    ",
+      "latex": "|3|=3,\\qquad |-3|=3.",
+      "normalized": "|3|=3,\\qquad |-3|=3.",
+      "equations": [
+        "|3|=3,\\qquad |-3|=3."
+      ]
+    },
+    {
+      "id": 76,
+      "original_latex": "\n    \\sqrt{u^2}=|u|.\n    ",
+      "latex": "\\sqrt{u^2}=|u|.",
+      "normalized": "\\sqrt{u^2}=|u|.",
+      "equations": [
+        "\\sqrt{u^2}=|u|."
+      ]
+    },
+    {
+      "id": 77,
+      "original_latex": "\n    |\\cos\\theta|=\\cos\\theta.\n    ",
+      "latex": "|\\cos\\theta|=\\cos\\theta.",
+      "normalized": "|\\cos\\theta|=\\cos\\theta.",
+      "equations": [
+        "|\\cos\\theta|=\\cos\\theta."
+      ]
+    },
+    {
+      "id": 78,
+      "original_latex": "\n    \\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}},\\qquad\n    \\cos\\theta=\\frac{\\text{adjacent}}{\\text{hypotenuse}},\\qquad\n    \\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}.\n    ",
+      "latex": "\\sin\\theta=\\frac{}{},\\qquad\n \\cos\\theta=\\frac{}{},\\qquad\n \\tan\\theta=\\frac{}{}.",
+      "normalized": "\\sin\\theta=\\frac{}{},\\qquad\n \\cos\\theta=\\frac{}{},\\qquad\n \\tan\\theta=\\frac{}{}.",
+      "equations": [
+        "\\sin\\theta=\\frac{}{},\\qquad",
+        "\\cos\\theta=\\frac{}{},\\qquad",
+        "\\tan\\theta=\\frac{}{}."
+      ]
+    },
+    {
+      "id": 79,
+      "original_latex": "\n    \\sqrt{2^2-x^2}=\\sqrt{4-x^2},\n    ",
+      "latex": "\\sqrt{2^2-x^2}=\\sqrt{4-x^2},",
+      "normalized": "\\sqrt{2^2-x^2}=\\sqrt{4-x^2},",
+      "equations": [
+        "\\sqrt{2^2-x^2}=\\sqrt{4-x^2},"
+      ]
+    },
+    {
+      "id": 80,
+      "original_latex": "\n    \\tan\\theta=\\frac{x}{\\sqrt{4-x^2}}.\n    ",
+      "latex": "\\tan\\theta=\\frac{x}{\\sqrt{4-x^2}}.",
+      "normalized": "\\tan\\theta=\\frac{x}{\\sqrt{4-x^2}}.",
+      "equations": [
+        "\\tan\\theta=\\frac{x}{\\sqrt{4-x^2}}."
+      ]
+    },
+    {
+      "id": 81,
+      "original_latex": "\n    \\theta=\\sin^{-1}\\!\\left(\\frac{x}{2}\\right).\n    ",
+      "latex": "\\theta=\\sin^{-1}\\!\\left(\\frac{x}{2}\\right).",
+      "normalized": "\\theta=asin\\!\\left(\\frac{x}{2}\\right).",
+      "equations": [
+        "\\theta=asin\\!\\left(\\frac{x}{2}\\right)."
+      ]
+    }
+  ],
+  "equations": [
+    "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\, dx.",
+    "\\frac{x^2}{(4-x^2)^\\frac{3}{2}},",
+    "(4-x^2)^{\\frac{3}{2}}.",
+    "(4-x^2)^{\\frac{3}{2}}",
+    "a^{\\frac{m}{n}}=\\sqrt[n]{a^m}=\\left(\\sqrt[n]{a}\\right)^m,\\qquad \\sqrt{a} =a^{\\frac{1}{2}}.",
+    "\\frac{3}{2}=\\frac{1}{2}\\cdot 3",
+    "&",
+    "(4-x^2)^{\\frac{3}{2}} = (4-x^2)^{\\frac{1}{2}\\cdot 3}",
+    "a^{bc}=(a^b)^c",
+    "&",
+    "(4-x^2)^{\\frac{1}{2}\\cdot 3} =",
+    "\\left((4-x^2)^{\\frac{1}{2}}\\right)^3",
+    "(4-x^2)^{\\frac{1}{2}} &",
+    "\\left((4-x^2)^{\\frac{1}{2}}\\right)^3 =",
+    "\\left(\\sqrt{4-x^2}\\right)^3",
+    "\\sqrt{4-x^2},",
+    "\\sqrt{a^2-x^2}.",
+    "\\sqrt{a^2-x^2},",
+    "x=a\\sin\\theta.",
+    "x=a\\sin\\theta",
+    "\\qquad &",
+    "\\sqrt{a^2-x^2} =",
+    "\\sqrt{a^2-(a\\sin\\theta)^2}",
+    "&",
+    "(a b )^2=a^2 b ^2",
+    "b=\\sin\\theta,",
+    "&",
+    "(a \\sin\\theta )^2=a^2( \\sin\\theta )^2",
+    "&",
+    "\\sqrt{a^2- (a\\sin\\theta)^2 } = \\sqrt{a^2- a^2(\\sin\\theta)^2 }",
+    "\\sqrt{a^2-x^2}, x &= a\\sin\\theta",
+    "\\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}",
+    "4=2\\cdot 2=",
+    "&",
+    "2^2",
+    "&",
+    "\\sqrt{4-x^2}",
+    "& =",
+    "&",
+    "\\sqrt{2^2-x^2}",
+    "&",
+    "&",
+    "\\sqrt{2^2-x^2}",
+    "& =",
+    "&",
+    "\\sqrt{a^2-x^2}",
+    "&",
+    "&",
+    "a",
+    "& =",
+    "&",
+    "2",
+    "&",
+    "&",
+    "x",
+    "& =",
+    "&",
+    "a \\sin\\theta = 2 \\sin\\theta",
+    "\\sqrt{a^2-x^2} &= \\sqrt{a^2-a^2(\\sin\\theta)^2}",
+    "\\sqrt{2^2-x^2} &= \\sqrt{2^2-2^2(\\sin\\theta)^2}",
+    "2^2=4",
+    "&",
+    "\\sqrt{ 2^2 - 2^2 (\\sin\\theta)^2} = \\sqrt{ 4 - 4 (\\sin\\theta)^2}",
+    "4=4\\cdot 1",
+    "&",
+    "4 -4(\\sin\\theta)^2 = 4(1) -4((\\sin\\theta)^2)",
+    "4",
+    "&",
+    "4 - 4 (\\sin\\theta)^2 = 4 (1-(\\sin\\theta)^2)",
+    "(\\sin\\theta)^2=\\sin^2\\theta&",
+    "4(1- (\\sin\\theta)^2 )",
+    "& =",
+    "&",
+    "4(1- \\sin^2\\theta )",
+    "&",
+    "1-\\sin^2\\theta",
+    "& =",
+    "&",
+    "\\cos^2\\theta",
+    "&",
+    "4( 1-\\sin^2\\theta )",
+    "& =",
+    "&",
+    "4( \\cos^2\\theta )",
+    "\\sqrt{4-x^2} &= \\sqrt{2^2-x^2} &= \\sqrt{2^2-2^2(\\sin\\theta)^2} &= \\sqrt{4(1-\\sin^2\\theta)} &= \\sqrt{4\\cos^2\\theta}",
+    "&",
+    "(4-x^2)^{\\frac{3}{2}}=\\left(\\sqrt{4-x^2}\\right)^3",
+    "\\sqrt{4-x^2}=\\sqrt{4\\cos^2\\theta}",
+    "&",
+    "\\left(\\sqrt{4-x^2}\\right)^3 =",
+    "\\left(\\sqrt{4\\cos^2\\theta}\\right)^3",
+    "&",
+    "\\sqrt{4\\,\\cos^2\\theta} =",
+    "\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
+    "&",
+    "\\sqrt4\\,\\sqrt{\\cos^2\\theta} =",
+    "2\\,\\sqrt{\\cos^2\\theta}",
+    "\\sqrt{u^2}=|u|",
+    "&",
+    "\\sqrt{\\cos^2\\theta}=|\\cos\\theta|",
+    "2",
+    "&",
+    "2 \\sqrt{\\cos^2\\theta} =",
+    "2 |\\cos\\theta|",
+    "&",
+    "\\left(\\sqrt{4\\cos^2\\theta}\\right)^{ 3 } =",
+    "(2|\\cos\\theta|)^{ 3 }",
+    "(ab)^3=a^3b^3",
+    "&",
+    "(2|\\cos\\theta|)^3 =",
+    "2^3 |\\cos\\theta|^3",
+    "2^3",
+    "&",
+    "\\left(\\sqrt{4\\cos^2\\theta}\\right)^3 =",
+    "8 |\\cos\\theta|^3",
+    "x=2\\sin\\theta0\\le \\theta\\le \\frac{\\pi}{2}",
+    "&",
+    "\\cos\\theta\\ge 0",
+    "|\\cos\\theta|=\\cos\\theta",
+    "&",
+    "8|\\cos\\theta|^3=8\\cos^3\\theta",
+    "\\sqrt{4\\cos^2\\theta} &= 2\\sqrt{\\cos^2\\theta}",
+    "2\\sqrt{\\cos^2\\theta} &= 2|\\cos\\theta|",
+    "\\left(\\sqrt{4\\cos^2\\theta}\\right)^3 &= 8|\\cos\\theta|^3",
+    "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
+    "&",
+    "x=2\\sin\\theta",
+    "&",
+    "x^2=(2\\sin\\theta)^2",
+    "a=2,\\; b=\\sin\\theta",
+    "&",
+    "(ab)^2=a^2b^2",
+    "&",
+    "(2\\sin\\theta)^{ 2 } =",
+    "2^{ 2 }(\\sin\\theta)^{ 2 }",
+    "2^2",
+    "&",
+    "2^2=4",
+    "&",
+    "(\\sin\\theta)^2=\\sin^2\\theta",
+    "&",
+    "2^2(\\sin\\theta)^2=4\\sin^2\\theta",
+    "&",
+    "x^2=4\\sin^2\\theta",
+    "&",
+    "x=2\\sin\\theta",
+    "\\theta",
+    "&",
+    "\\frac{dx}{d\\theta}=\\frac{d}{d\\theta}(2\\sin\\theta)",
+    "&",
+    "\\frac{dx}{d\\theta} =",
+    "2 \\frac{d}{d\\theta}(\\sin\\theta)",
+    "\\frac{d}{d\\theta}(\\sin\\theta)=\\cos\\theta",
+    "&",
+    "\\frac{dx}{d\\theta} =",
+    "2 \\cos\\theta",
+    "&",
+    "\\frac{dx}{d\\theta}=2\\cos\\theta",
+    "d\\theta",
+    "&",
+    "d\\theta \\left(\\frac{dx}{d\\theta}\\right) =",
+    "(2\\cos\\theta) d\\theta",
+    "&",
+    "dx=2\\cos\\theta\\, d\\theta",
+    "x^2 &= 4\\sin^2\\theta",
+    "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
+    "dx &= 2\\cos\\theta\\, d\\theta",
+    "&",
+    "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx",
+    "&",
+    "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx =",
+    "\\displaystyle\\int",
+    "\\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
+    "(2\\cos\\theta\\, d\\theta)",
+    "&",
+    "\\displaystyle\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta =",
+    "\\displaystyle\\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta",
+    "4\\cdot 2",
+    "&",
+    "\\displaystyle\\int \\frac{4\\cdot2\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta =",
+    "\\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+    "8",
+    "&",
+    "\\displaystyle\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta =",
+    "\\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+    "\\cos^3\\theta",
+    "&",
+    "\\cos^3\\theta=\\cos^2\\theta\\cos\\theta",
+    "&",
+    "\\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta =",
+    "\\displaystyle\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta",
+    "\\cos\\theta",
+    "&",
+    "\\displaystyle\\int \\frac{\\sin^2\\theta \\cos\\theta }{\\cos^2\\theta \\cos\\theta }\\, d\\theta =",
+    "\\displaystyle\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+    "&",
+    "\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}",
+    "&",
+    "\\tan^2\\theta=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}",
+    "&",
+    "\\displaystyle\\int \\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta =",
+    "\\displaystyle\\int \\tan^2\\theta\\, d\\theta",
+    "&",
+    "\\tan^2\\theta=\\sec^2\\theta-1",
+    "&",
+    "\\displaystyle\\int \\tan^2\\theta \\, d\\theta =",
+    "\\displaystyle\\int (\\sec^2\\theta-1) \\, d\\theta",
+    "&",
+    "\\displaystyle\\int (\\sec^2\\theta-1)\\, d\\theta =",
+    "\\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta",
+    "\\sec^2\\theta",
+    "&",
+    "\\displaystyle\\int \\sec^2\\theta\\, d\\theta=\\tan\\theta",
+    "1",
+    "&",
+    "\\displaystyle\\int 1\\, d\\theta=\\theta",
+    "&",
+    "\\displaystyle\\int \\sec^2\\theta\\, d\\theta-\\displaystyle\\int 1\\, d\\theta =",
+    "\\tan\\theta-\\theta+C",
+    "&",
+    "\\displaystyle\\int \\tan^2\\theta\\, d\\theta=\\tan\\theta-\\theta+C",
+    "&",
+    "x=2\\sin\\theta",
+    "\\frac{1}{2}",
+    "&",
+    "\\frac{1}{2} x =",
+    "\\frac{1}{2} 2\\sin\\theta",
+    "&",
+    "\\frac{x}{2}=\\sin\\theta",
+    "asin &",
+    "\\theta=asin\\!\\left(\\frac{x}{2}\\right)",
+    "\\sin\\theta=\\frac{}{} &",
+    "\\sin\\theta=\\frac{}{}=\\frac{x}{2}",
+    "\\sin\\theta=\\frac{x}{2}",
+    "& = x ,= 2",
+    "& =\\sqrt{^2-^2}",
+    "& =\\sqrt{2^2-x^2}= \\sqrt{4-x^2}",
+    "\\tan\\theta=\\frac{}{}",
+    "&",
+    "\\tan\\theta=\\frac{ x }{ \\sqrt{4-x^2} }",
+    "&",
+    "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx =",
+    "\\tan\\theta-\\theta+C",
+    "&",
+    "\\displaystyle\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx =",
+    "\\frac{x}{\\sqrt{4-x^2}} -",
+    "asin\\!\\left(\\frac{x}{2}\\right) + C",
+    "$$ .",
+    "\\frac{d}{dx}\\left(\\frac{x^3}{3}\\right)=x^2,",
+    "\\frac{x^2}{(4-x^2)^{3/2}}",
+    "\\frac{x^2}{(4-x^2)^{3/2}}",
+    "3x+7,",
+    "3x+7,",
+    "(ab)^n = a^n b^n.",
+    "(3x)^2=3^2x^2=9x^2.",
+    "\\sqrt{4-x^2}=\\sqrt{2^2-x^2}",
+    "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad",
+    "\\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad",
+    "\\sqrt{x^2-a^2}: x=a\\sec\\theta.",
+    "a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m.",
+    "(4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3.",
+    "(\\sin\\theta)^2=\\sin^2\\theta,\\qquad",
+    "(\\cos\\theta)^2=\\cos^2\\theta,\\qquad",
+    "(\\tan\\theta)^2=\\tan^2\\theta.",
+    "\\sin^2\\theta+\\cos^2\\theta=1",
+    "1-\\sin^2\\theta=\\cos^2\\theta.",
+    "4-4\\sin^2\\theta=4(1-\\sin^2\\theta)=4\\cos^2\\theta.",
+    "a^2+b^2=c^2.",
+    "^2=2^2-x^2=4-x^2.",
+    "y^2=x",
+    "\\Longrightarrowy x.",
+    "\\sqrt{x}=y",
+    "y^2=x y\\ge 0.",
+    "\\sqrt{9}=3",
+    "3^2=9.",
+    "\\sqrt{x^2}=|x|",
+    "\\sqrt{a}\\sqrt{b}=\\sqrt{ab}",
+    "\\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}",
+    "\\left(\\sqrt{a}\\right)^2=a",
+    "a^\\frac{1}{2}=\\sqrt{a}",
+    "\\frac{d}{d\\theta}\\bigl(c\\,f(\\theta)\\bigr)=c\\,f'(\\theta).",
+    "\\frac{d}{d\\theta}(2\\sin\\theta)=2\\cos\\theta.",
+    "\\int (f(x)+g(x))\\,dx=\\int f(x)\\,dx + \\int g(x)\\,dx",
+    "\\int (f(x)-g(x))\\,dx=\\int f(x)\\,dx - \\int g(x)\\,dx.",
+    "\\int (\\sec^2\\theta-1)\\,d\\theta =",
+    "\\int \\sec^2\\theta\\,d\\theta-\\int 1\\,d\\theta.",
+    "|3|=3,\\qquad |-3|=3.",
+    "\\sqrt{u^2}=|u|.",
+    "|\\cos\\theta|=\\cos\\theta.",
+    "\\sin\\theta=\\frac{}{},\\qquad",
+    "\\cos\\theta=\\frac{}{},\\qquad",
+    "\\tan\\theta=\\frac{}{}.",
+    "\\sqrt{2^2-x^2}=\\sqrt{4-x^2},",
+    "\\tan\\theta=\\frac{x}{\\sqrt{4-x^2}}.",
+    "\\theta=asin\\!\\left(\\frac{x}{2}\\right)."
+  ]
+}

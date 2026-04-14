@@ -1,0 +1,277 @@
+{
+  "total_steps": 30,
+  "valid_steps": 12,
+  "score": 0.4,
+  "steps": [
+    {
+      "from": "x",
+      "to": "2*sin(theta)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "2*sin(theta)",
+      "to": "x**2",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "x**2",
+      "to": "(2*sin(theta))**2",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "(2*sin(theta))**2",
+      "to": "4*sin(theta)**2",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "4*sin(theta)**2",
+      "to": "4 - x**2",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "4 - x**2",
+      "to": "4 - 4*sin(theta)**2",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "4 - 4*sin(theta)**2",
+      "to": "4*cos(theta)**2",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "4*cos(theta)**2",
+      "to": "(4 - x**2)**(3/2)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "(4 - x**2)**(3/2)",
+      "to": "(4*cos(theta)**2)**(3/2)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "(4*cos(theta)**2)**(3/2)",
+      "to": "8*cos(theta)**3",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "incorrect_trig_identity"
+      }
+    },
+    {
+      "from": "8*cos(theta)**3",
+      "to": "x**2/(4 - x**2)**(3/2)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "x**2/(4 - x**2)**(3/2)",
+      "to": "(4*sin(theta)**2)/(8*cos(theta)**3)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "(4*sin(theta)**2)/(8*cos(theta)**3)",
+      "to": "(4*sin(theta)**2)/(8*cos(theta)**3)",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "(4*sin(theta)**2)/(8*cos(theta)**3)",
+      "to": "sin(theta)**2/(2*cos(theta)**3)",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "sin(theta)**2/(2*cos(theta)**3)",
+      "to": "sin(theta)**2/(2*cos(theta)**3)",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "sin(theta)**2/(2*cos(theta)**3)",
+      "to": "(sin(theta)**2/cos(theta)**2) * (1/(2*cos(theta)))",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "(sin(theta)**2/cos(theta)**2) * (1/(2*cos(theta)))",
+      "to": "sin(theta)**2/cos(theta)**2",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "sin(theta)**2/cos(theta)**2",
+      "to": "tan(theta)**2",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "tan(theta)**2",
+      "to": "tan(theta)**2",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "tan(theta)**2",
+      "to": "1/cos(theta)**2 - 1",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "1/cos(theta)**2 - 1",
+      "to": "Integral(tan(theta)**2, theta)",
+      "result": {
+        "valid": false,
+        "classification": "integral",
+        "error": "type_mismatch"
+      }
+    },
+    {
+      "from": "Integral(tan(theta)**2, theta)",
+      "to": "Integral(1/cos(theta)**2 - 1, theta)",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "integral"
+      }
+    },
+    {
+      "from": "Integral(1/cos(theta)**2 - 1, theta)",
+      "to": "Integral(1/cos(theta)**2, theta) - Integral(1, theta)",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "integral"
+      }
+    },
+    {
+      "from": "Integral(1/cos(theta)**2, theta) - Integral(1, theta)",
+      "to": "tan(theta) - theta",
+      "result": {
+        "valid": true,
+        "method": "symbolic",
+        "classification": "trig_identity"
+      }
+    },
+    {
+      "from": "tan(theta) - theta",
+      "to": "tan(theta)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "tan(theta)",
+      "to": "x/sqrt(4 - x**2)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "x/sqrt(4 - x**2)",
+      "to": "theta",
+      "result": {
+        "valid": false,
+        "classification": "power_rule",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "theta",
+      "to": "asin(x/2)",
+      "result": {
+        "valid": false,
+        "classification": "algebraic",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "asin(x/2)",
+      "to": "tan(theta) - theta",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    },
+    {
+      "from": "tan(theta) - theta",
+      "to": "x/sqrt(4 - x**2) - asin(x/2)",
+      "result": {
+        "valid": false,
+        "classification": "trig_identity",
+        "error": "algebraic_mismatch"
+      }
+    }
+  ]
+}
