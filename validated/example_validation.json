@@ -1,0 +1,175 @@
+{
+  "source_file": "example.tex",
+  "summary": {
+    "total_expression_blocks": 7,
+    "validated_relations": 6,
+    "valid_relations": 6,
+    "invalid_relations": 0,
+    "score": 1.0
+  },
+  "final_substitutions": {
+    "x": "3",
+    "theta": "asin(x/2)"
+  },
+  "steps": [
+    {
+      "id": 1,
+      "equations": [
+        "x = 2*sin(theta)"
+      ],
+      "results": [
+        {
+          "type": "substitution_update",
+          "variable": "x",
+          "new_substitution": "2*sin(theta)",
+          "previous_substitution": null,
+          "active_substitutions": {
+            "x": "2*sin(theta)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "equations": [
+        "4 - x**2 = 4 - 4*sin(theta)**2 = 4*cos(theta)**2"
+      ],
+      "results": [
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "4 - x**2",
+          "rhs": "4 - 4*sin(theta)**2",
+          "lhs_after_substitution": "4 - 4*sin(theta)**2",
+          "rhs_after_substitution": "4 - 4*sin(theta)**2",
+          "active_substitutions": {
+            "x": "2*sin(theta)"
+          }
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "4 - 4*sin(theta)**2",
+          "rhs": "4*cos(theta)**2",
+          "lhs_after_substitution": "4 - 4*sin(theta)**2",
+          "rhs_after_substitution": "4*cos(theta)**2",
+          "active_substitutions": {
+            "x": "2*sin(theta)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "equations": [
+        "x**2 = (2*sin(theta))**2 = 4*sin(theta)**2"
+      ],
+      "results": [
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x**2",
+          "rhs": "(2*sin(theta))**2",
+          "lhs_after_substitution": "4*sin(theta)**2",
+          "rhs_after_substitution": "4*sin(theta)**2",
+          "active_substitutions": {
+            "x": "2*sin(theta)"
+          }
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "(2*sin(theta))**2",
+          "rhs": "4*sin(theta)**2",
+          "lhs_after_substitution": "4*sin(theta)**2",
+          "rhs_after_substitution": "4*sin(theta)**2",
+          "active_substitutions": {
+            "x": "2*sin(theta)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "equations": [
+        "theta = asin(x/2)"
+      ],
+      "results": [
+        {
+          "type": "substitution_update",
+          "variable": "theta",
+          "new_substitution": "asin(x/2)",
+          "previous_substitution": null,
+          "active_substitutions": {
+            "x": "2*sin(theta)",
+            "theta": "asin(x/2)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "equations": [
+        "tan(theta) = x/sqrt(4 - x**2)"
+      ],
+      "results": [
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "tan(theta)",
+          "rhs": "x/sqrt(4 - x**2)",
+          "lhs_after_substitution": "sin(theta)/sqrt(1 - sin(theta)**2)",
+          "rhs_after_substitution": "2*sin(theta)/sqrt(4 - 4*sin(theta)**2)",
+          "active_substitutions": {
+            "x": "2*sin(theta)",
+            "theta": "asin(x/2)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "equations": [
+        "x = 3"
+      ],
+      "results": [
+        {
+          "type": "substitution_update",
+          "variable": "x",
+          "new_substitution": "3",
+          "previous_substitution": "2*sin(theta)",
+          "active_substitutions": {
+            "x": "3",
+            "theta": "asin(x/2)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "equations": [
+        "x + 1 = 4"
+      ],
+      "results": [
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "x + 1",
+          "rhs": "4",
+          "lhs_after_substitution": "4",
+          "rhs_after_substitution": "4",
+          "active_substitutions": {
+            "x": "3",
+            "theta": "asin(x/2)"
+          }
+        }
+      ]
+    }
+  ]
+}
