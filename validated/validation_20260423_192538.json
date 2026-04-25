@@ -1,0 +1,514 @@
+{
+  "summary": {
+    "validated_relations": 55,
+    "valid_relations": 42,
+    "invalid_relations": 13,
+    "score": 0.7636363636363637
+  },
+  "steps": [
+    {
+      "id": 1,
+      "results": [
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx."
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "power_rule",
+          "lhs": "(4 - x**2)**(3/2)",
+          "rhs": "(4 - x**2)**(3/2)"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "power_rule",
+          "lhs": "(4 - x**2)**(3/2)",
+          "rhs": "((4 - x**2)**(1/2))**3"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "a",
+          "rhs": "2"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "x",
+          "rhs": "a*sin(theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "a*sin(theta)",
+          "rhs": "2*sin(theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x",
+          "rhs": "2*sin(theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x**2",
+          "rhs": "(2*sin(theta))**2"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "a",
+          "rhs": "2"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "b",
+          "rhs": "sin(theta)"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "4 - x**2",
+          "rhs": "4 - 4*sin(theta)**2"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "a",
+          "rhs": "4"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "b",
+          "rhs": "cos(theta)**2"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "(a*b)**(1/2)",
+          "rhs": "a**(1/2)*b**(1/2)"
+        },
+        {
+          "valid": true,
+          "method": "numerical",
+          "classification": "trig_identity",
+          "lhs": "(sqrt(4*cos(theta)**2))**3",
+          "rhs": "(2*Abs(cos(theta)))**3"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0"
+        },
+        {
+          "valid": false,
+          "classification": "invalid_identity"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "8*Abs(cos(theta))**3",
+          "rhs": "8*cos(theta)**3"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "(4 - x**2)**(3/2)",
+          "rhs": "8*cos(theta)**3"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Derivative(x",
+          "rhs": "theta), 2*cos(theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "dtheta*Derivative(x",
+          "rhs": "theta), dtheta*(2*cos(theta))"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "dx",
+          "rhs": "2*cos(dtheta*theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x**2",
+          "rhs": "4*sin(theta)**2"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "(4 - x**2)**(3/2)",
+          "rhs": "8*cos(theta)**3"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "dx",
+          "rhs": "2*cos(dtheta*theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(x**2/((4 - x**2)**(3/2))",
+          "rhs": "x), Integral((4*sin(theta)**2)/((8*cos(theta)**3)), x)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(((4*sin(theta)**2)/((8*cos(theta)**3)))*(2*cos(theta))",
+          "rhs": "theta), Integral((4*(2*(sin(theta)**2*cos(theta))))/((8*cos(theta)**3)), theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral((4*(2*(sin(theta)**2*cos(theta))))/((8*cos(theta)**3))",
+          "rhs": "theta), Integral((8*(sin(theta)**2*cos(theta)))/((8*cos(theta)**3)), theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral((8*(sin(theta)**2*cos(theta)))/((8*cos(theta)**3))",
+          "rhs": "theta), Integral((sin(theta)**2*cos(theta))/(cos(theta)**3), theta)"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral((sin(theta)**2*cos(theta))/(cos(theta)**3)",
+          "rhs": "theta), Integral((sin(theta)**2*cos(theta))/((cos(theta)*cos(theta)**2)), theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral((sin(theta)**2*cos(theta))/((cos(theta)*cos(theta)**2))",
+          "rhs": "theta), Integral(sin(theta)**2/(cos(theta)**2), theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "tan(theta)",
+          "rhs": "sin(theta)/cos(theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "tan(theta)**2",
+          "rhs": "sin(theta)**2/(cos(theta)**2)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(sin(theta)**2/(cos(theta)**2)",
+          "rhs": "theta), Integral(tan(theta)**2, theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "tan(theta)**2",
+          "rhs": "sec(theta)**2 - 1"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(tan(theta)**2",
+          "rhs": "theta), Integral(sec(theta)**2 - 1, theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(sec(theta)**2 - 1",
+          "rhs": "theta), Integral(sec(dtheta*theta)**2 - Integral(1, x), theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(sec(theta)**2",
+          "rhs": "theta), tan(theta)"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(1",
+          "rhs": "theta), theta"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(tan(theta)**2",
+          "rhs": "theta), C + (-theta + tan(theta))"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x",
+          "rhs": "2*sin(theta)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x/2",
+          "rhs": "(2*sin(theta))/2"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "x/2",
+          "rhs": "sin(theta)"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "theta",
+          "rhs": "a*(s*(i*n(x/2)))"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "sin(theta)",
+          "rhs": "x/2"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "x/2",
+          "rhs": "x"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "x",
+          "rhs": "2"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "^2 = 2^2-x^2"
+        },
+        {
+          "valid": true,
+          "classification": "identity"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "4 - x**2",
+          "rhs": "sqrt(4 - x**2)"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "\\tan\\theta = \\frac{}{}"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "\\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}"
+        },
+        {
+          "valid": null,
+          "classification": "invalid",
+          "error": "null_expression",
+          "lhs": "Integral(x**2/((4 - x**2)**(3/2))",
+          "rhs": "x), C + (-theta + tan(theta))"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "C + (-theta + tan(theta))",
+          "rhs": "C + (-a*s*(i*n(x/2)) + x/(sqrt(4 - x**2)))"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "$$ ."
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "sqrt(a**2 - x**2)/x",
+          "rhs": "a*sin(theta)"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "sqrt(a**2 + x**2)/x",
+          "rhs": "a*tan(theta)"
+        },
+        {
+          "valid": false,
+          "classification": "trig_identity",
+          "error": "algebraic_mismatch",
+          "lhs": "sqrt(-a**2 + x**2)/x",
+          "rhs": "a*sec(theta)"
+        },
+        {
+          "valid": true,
+          "method": "numerical",
+          "classification": "power_rule",
+          "lhs": "a**(m/n)",
+          "rhs": "(a**m)**(1/n)"
+        },
+        {
+          "valid": true,
+          "method": "numerical",
+          "classification": "power_rule",
+          "lhs": "(a**m)**(1/n)",
+          "rhs": "(a**(1/n))**m"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "(4 - x**2)**(3/2)",
+          "rhs": "((4 - x**2)**(1/2))**3"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "\\left((4-x^2)^{1/2}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3."
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "algebraic",
+          "lhs": "sin(theta)**2 + cos(theta)**2",
+          "rhs": "1"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "1 - sin(theta)**2",
+          "rhs": "cos(theta)**2"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "sqrt(a*b)",
+          "rhs": "(a*b)**(1/2)"
+        },
+        {
+          "valid": true,
+          "method": "symbolic",
+          "classification": "trig_identity",
+          "lhs": "(a*b)**(1/2)",
+          "rhs": "a**(1/2)*b**(1/2)"
+        },
+        {
+          "valid": null,
+          "error": "parse_error",
+          "original": "a^{1/2}b^{1/2} = \\sqrt a\\sqrt b."
+        },
+        {
+          "valid": false,
+          "classification": "substitution",
+          "error": "algebraic_mismatch",
+          "lhs": "theta",
+          "rhs": "a*(s*(i*n(x/2)))"
+        }
+      ]
+    }
+  ]
+}

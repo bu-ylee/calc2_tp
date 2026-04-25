@@ -9,68 +9,153 @@
       "normalized": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx.",
       "equations": [
         "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx."
+      ],
+      "parsed": [
+        {
+          "original": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx.",
+          "sympy": {
+            "error": "I expected one of these: <INVALID>\n\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx.\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^",
+            "original": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx."
+          }
+        }
       ]
     },
     {
       "id": 2,
       "original_latex": "\n        \\begin{aligned}\n        (4-x^2)^{\\tikz[remember picture,baseline=(expA.base)] \\node[fill=yellow,inner sep=1pt](expA){$\\frac{3}{2}$};}\n        &= (4-x^2)^{\\tikz[remember picture,baseline=(expB.base)] \\node[fill=yellow,inner sep=1pt](expB){$\\frac{1}{2}\\cdot 3$};}\n        \\quad \\text{Rewrite }\\frac{3}{2}=\\frac{1}{2}\\cdot 3\n        \\end{aligned}\n        ",
-      "latex": "(4-x^2)^{\\frac{3}{2}}\n &= (4-x^2)^{\\frac{1}{2}\\cdot 3}\n \\frac{3}{2}=\\frac{1}{2}\\cdot 3",
-      "normalized": "(4-x^2)^{\\frac{3}{2}}\n &= (4-x^2)^{\\frac{1}{2}\\cdot 3}\n \\frac{3}{2}=\\frac{1}{2}\\cdot 3",
+      "latex": "(4-x^2)^{\\frac{3}{2}}\n = (4-x^2)^{\\frac{1}{2}\\cdot 3}\n \\frac{3}{2}=\\frac{1}{2}\\cdot 3",
+      "normalized": "(4-x^2)^{\\frac{3}{2}}\n = (4-x^2)^{\\frac{1}{2}\\cdot 3}\n \\frac{3}{2}=\\frac{1}{2}\\cdot 3",
       "equations": [
-        "(4-x^2)^{\\frac{3}{2}} &= (4-x^2)^{\\frac{1}{2}\\cdot 3}",
+        "(4-x^2)^{\\frac{3}{2}} = (4-x^2)^{\\frac{1}{2}\\cdot 3}",
         "\\frac{3}{2}=\\frac{1}{2}\\cdot 3"
+      ],
+      "parsed": [
+        {
+          "original": "(4-x^2)^{\\frac{3}{2}} = (4-x^2)^{\\frac{1}{2}\\cdot 3}",
+          "sympy": "Eq((4 - x**2)**(3/2), (4 - x**2)**(3/2))"
+        },
+        {
+          "original": "\\frac{3}{2}=\\frac{1}{2}\\cdot 3",
+          "sympy": "True"
+        }
       ]
     },
     {
       "id": 3,
       "original_latex": "\n        \\begin{WithArrows}\n        (4-x^2)^{\\frac{1}{2}\\cdot 3}\n        &= \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n        \\Arrow{Use $a^{bc}=(a^b)^c$}\\\\[1ex]\n        &= \\left(\\sqrt{4-x^2}\\right)^3\n        \\end{WithArrows}\n        ",
-      "latex": "(4-x^2)^{\\frac{1}{2}\\cdot 3}\n &= \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n&= \\left(\\sqrt{4-x^2}\\right)^3",
-      "normalized": "(4-x^2)^{\\frac{1}{2}\\cdot 3}\n &= \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n&= \\left(\\sqrt{4-x^2}\\right)^3",
+      "latex": "(4-x^2)^{\\frac{1}{2}\\cdot 3}\n = \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n= \\left(\\sqrt{4-x^2}\\right)^3",
+      "normalized": "(4-x^2)^{\\frac{1}{2}\\cdot 3}\n = \\left((4-x^2)^{\\frac{1}{2}}\\right)^3\n= \\left(\\sqrt{4-x^2}\\right)^3",
       "equations": [
-        "(4-x^2)^{\\frac{1}{2}\\cdot 3} &= \\left((4-x^2)^{\\frac{1}{2}}\\right)^3 &= \\left(\\sqrt{4-x^2}\\right)^3"
+        "(4-x^2)^{\\frac{1}{2}\\cdot 3} = \\left((4-x^2)^{\\frac{1}{2}}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3"
+      ],
+      "parsed": [
+        {
+          "original": "(4-x^2)^{\\frac{1}{2}\\cdot 3} = \\left((4-x^2)^{\\frac{1}{2}}\\right)^3",
+          "sympy": "Eq((4 - x**2)**(3/2), ((4 - x**2)**(1/2))**3)"
+        },
+        {
+          "original": "\\left((4-x^2)^{\\frac{1}{2}}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3",
+          "sympy": "True"
+        }
       ]
     },
     {
       "id": 4,
       "original_latex": "\\begin{aligned}[t]\n        \\colorbox{yellow}{$4$}-x^2 &= \\colorbox{yellow}{$2^2$}-x^2\\\\\n        a &= \\colorbox{yellow}{$2$}\\\\\n        x &= a\\sin\\theta = \\colorbox{yellow}{$2\\sin\\theta$}\n        \\end{aligned}",
-      "latex": "4 -x^2 &= 2^2 -x^2\n a &= 2 \n x &= a\\sin\\theta = 2\\sin\\theta",
-      "normalized": "4 -x^2 &= 2^2 -x^2\n a &= 2 \n x &= a\\sin\\theta = 2\\sin\\theta",
+      "latex": "4 -x^2 = 2^2 -x^2\n a = 2 \n x = a\\sin\\theta = 2\\sin\\theta",
+      "normalized": "4 -x^2 = 2^2 -x^2\n a = 2 \n x = a\\sin\\theta = 2\\sin\\theta",
       "equations": [
-        "4 -x^2 &= 2^2 -x^2",
-        "a &= 2",
-        "x &= a\\sin\\theta = 2\\sin\\theta"
+        "4 -x^2 = 2^2 -x^2",
+        "a = 2",
+        "x = a\\sin\\theta = 2\\sin\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "4 -x^2 = 2^2 -x^2",
+          "sympy": "True"
+        },
+        {
+          "original": "a = 2",
+          "sympy": "Eq(a, 2)"
+        },
+        {
+          "original": "x = a\\sin\\theta",
+          "sympy": "Eq(x, a*sin(theta))"
+        },
+        {
+          "original": "a\\sin\\theta = 2\\sin\\theta",
+          "sympy": "Eq(a*sin(theta), 2*sin(theta))"
+        }
       ]
     },
     {
       "id": 5,
       "original_latex": "\\begin{aligned}[t]\n            x &= 2\\sin\\theta \\\\\n            x^2 &= (2\\sin\\theta)^2\n        \\end{aligned}",
-      "latex": "x &= 2\\sin\\theta \n x^2 &= (2\\sin\\theta)^2",
-      "normalized": "x &= 2\\sin\\theta \n x^2 &= (2\\sin\\theta)^2",
+      "latex": "x = 2\\sin\\theta \n x^2 = (2\\sin\\theta)^2",
+      "normalized": "x = 2\\sin\\theta \n x^2 = (2\\sin\\theta)^2",
       "equations": [
-        "x &= 2\\sin\\theta",
-        "x^2 &= (2\\sin\\theta)^2"
+        "x = 2\\sin\\theta",
+        "x^2 = (2\\sin\\theta)^2"
+      ],
+      "parsed": [
+        {
+          "original": "x = 2\\sin\\theta",
+          "sympy": "Eq(x, 2*sin(theta))"
+        },
+        {
+          "original": "x^2 = (2\\sin\\theta)^2",
+          "sympy": "Eq(x**2, (2*sin(theta))**2)"
+        }
       ]
     },
     {
       "id": 6,
       "original_latex": "\\begin{aligned}[t]\n        a &= \\colorbox{yellow}{$2$}\\\\\n        b &= \\colorbox{yellow}{$\\sin\\theta$}\\\\\n        (2\\sin\\theta)^{\\colorbox{yellow}{$2$}} &= 2^{\\colorbox{yellow}{$2$}}(\\sin\\theta)^{\\colorbox{yellow}{$2$}}\n        \\end{aligned}",
-      "latex": "a &= 2 \n b &= \\sin\\theta \n (2\\sin\\theta)^{ 2 } &= 2^{ 2 }(\\sin\\theta)^{ 2 }",
-      "normalized": "a &= 2 \n b &= \\sin\\theta \n (2\\sin\\theta)^{ 2 } &= 2^{ 2 }(\\sin\\theta)^{ 2 }",
+      "latex": "a = 2 \n b = \\sin\\theta \n (2\\sin\\theta)^{ 2 } = 2^{ 2 }(\\sin\\theta)^{ 2 }",
+      "normalized": "a = 2 \n b = \\sin\\theta \n (2\\sin\\theta)^{ 2 } = 2^{ 2 }(\\sin\\theta)^{ 2 }",
       "equations": [
-        "a &= 2",
-        "b &= \\sin\\theta",
-        "(2\\sin\\theta)^{ 2 } &= 2^{ 2 }(\\sin\\theta)^{ 2 }"
+        "a = 2",
+        "b = \\sin\\theta",
+        "(2\\sin\\theta)^{ 2 } = 2^{ 2 }(\\sin\\theta)^{ 2 }"
+      ],
+      "parsed": [
+        {
+          "original": "a = 2",
+          "sympy": "Eq(a, 2)"
+        },
+        {
+          "original": "b = \\sin\\theta",
+          "sympy": "Eq(b, sin(theta))"
+        },
+        {
+          "original": "(2\\sin\\theta)^{ 2 } = 2^{ 2 }(\\sin\\theta)^{ 2 }",
+          "sympy": "True"
+        }
       ]
     },
     {
       "id": 7,
       "original_latex": "\\begin{aligned}[t]\n            2^2 &= 4\\\\\n            (\\sin\\theta)^2 &= \\sin^2\\theta \\quad \\text{(\\deflink{notation}{notation}: shorthand)} \\\\\n            2^2(\\sin\\theta)^2 &= 4\\sin^2\\theta\n        \\end{aligned}",
-      "latex": "2^2 &= 4\n (\\sin\\theta)^2 &= \\sin^2\\theta \n 2^2(\\sin\\theta)^2 &= 4\\sin^2\\theta",
-      "normalized": "2^2 &= 4\n (\\sin\\theta)^2 &= \\sin^2\\theta \n 2^2(\\sin\\theta)^2 &= 4\\sin^2\\theta",
+      "latex": "2^2 = 4\n (\\sin\\theta)^2 = \\sin^2\\theta \n 2^2(\\sin\\theta)^2 = 4\\sin^2\\theta",
+      "normalized": "2^2 = 4\n (\\sin\\theta)^2 = \\sin^2\\theta \n 2^2(\\sin\\theta)^2 = 4\\sin^2\\theta",
       "equations": [
-        "2^2 &= 4",
-        "(\\sin\\theta)^2 &= \\sin^2\\theta",
-        "2^2(\\sin\\theta)^2 &= 4\\sin^2\\theta"
+        "2^2 = 4",
+        "(\\sin\\theta)^2 = \\sin^2\\theta",
+        "2^2(\\sin\\theta)^2 = 4\\sin^2\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "2^2 = 4",
+          "sympy": "True"
+        },
+        {
+          "original": "(\\sin\\theta)^2 = \\sin^2\\theta",
+          "sympy": "True"
+        },
+        {
+          "original": "2^2(\\sin\\theta)^2 = 4\\sin^2\\theta",
+          "sympy": "True"
+        }
       ]
     },
     {
@@ -80,163 +165,406 @@
       "normalized": "4- x^2 = 4- 4\\sin^2\\theta",
       "equations": [
         "4- x^2 = 4- 4\\sin^2\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "4- x^2 = 4- 4\\sin^2\\theta",
+          "sympy": "Eq(4 - x**2, 4 - 4*sin(theta)**2)"
+        }
       ]
     },
     {
       "id": 9,
       "original_latex": "\\begin{aligned}[t]\n            a &=\\colorbox{yellow}{$4$} \\\\\n            b &=\\colorbox{yellow}{$\\cos^2\\theta$} \\\\\n            \\sqrt{4\\cos^2\\theta} &=\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n            \\quad \\text{(\\deflink{sqrt-rule}{rule}: }(ab)^{1/2}=a^{1/2}b^{1/2}\\text{)}\n        \\end{aligned}",
-      "latex": "a &= 4 \n b &= \\cos^2\\theta \n \\sqrt{4\\cos^2\\theta} &=\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n (ab)^{1/2}=a^{1/2}b^{1/2}",
-      "normalized": "a &= 4 \n b &= \\cos^2\\theta \n \\sqrt{4\\cos^2\\theta} &=\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n (ab)^{1/2}=a^{1/2}b^{1/2}",
+      "latex": "a = 4 \n b = \\cos^2\\theta \n \\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n (ab)^{1/2}=a^{1/2}b^{1/2}",
+      "normalized": "a = 4 \n b = \\cos^2\\theta \n \\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n (ab)^{1/2}=a^{1/2}b^{1/2}",
       "equations": [
-        "a &= 4",
-        "b &= \\cos^2\\theta",
-        "\\sqrt{4\\cos^2\\theta} &=\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
+        "a = 4",
+        "b = \\cos^2\\theta",
+        "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
         "(ab)^{1/2}=a^{1/2}b^{1/2}"
+      ],
+      "parsed": [
+        {
+          "original": "a = 4",
+          "sympy": "Eq(a, 4)"
+        },
+        {
+          "original": "b = \\cos^2\\theta",
+          "sympy": "Eq(b, cos(theta)**2)"
+        },
+        {
+          "original": "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
+          "sympy": {
+            "error": "I expected one of these: '{' '['\n\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n~~~~~^",
+            "original": "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}"
+          }
+        },
+        {
+          "original": "(ab)^{1/2}=a^{1/2}b^{1/2}",
+          "sympy": "Eq((a*b)**(1/2), a**(1/2)*b**(1/2))"
+        }
       ]
     },
     {
       "id": 10,
       "original_latex": "\\begin{aligned}[t]\n            \\left(\\sqrt{4\\cos^2\\theta}\\right)\\colorbox{yellow}{$^3$} &= (2|\\cos\\theta|)\\colorbox{yellow}{$^3$}\\\\\n                    &= \\colorbox{yellow}{$2^3$}|\\cos\\theta|^3 \\\\\n                    &= \\colorbox{yellow}{$8$}|\\cos\\theta|^3\n        \\end{aligned}",
-      "latex": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 &= (2|\\cos\\theta|) ^3 \n &= 2^3 |\\cos\\theta|^3 \n &= 8 |\\cos\\theta|^3",
-      "normalized": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 &= (2|\\cos\\theta|) ^3 \n &= 2^3 |\\cos\\theta|^3 \n &= 8 |\\cos\\theta|^3",
+      "latex": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 = (2|\\cos\\theta|) ^3 \n = 2^3 |\\cos\\theta|^3 \n = 8 |\\cos\\theta|^3",
+      "normalized": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 = (2|\\cos\\theta|) ^3 \n = 2^3 |\\cos\\theta|^3 \n = 8 |\\cos\\theta|^3",
       "equations": [
-        "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 &= (2|\\cos\\theta|) ^3 &= 2^3 |\\cos\\theta|^3 &= 8 |\\cos\\theta|^3"
+        "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 = (2|\\cos\\theta|) ^3 = 2^3 |\\cos\\theta|^3 = 8 |\\cos\\theta|^3"
+      ],
+      "parsed": [
+        {
+          "original": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 = (2|\\cos\\theta|) ^3",
+          "sympy": "Eq((sqrt(4*cos(theta)**2))**3, (2*Abs(cos(theta)))**3)"
+        },
+        {
+          "original": "(2|\\cos\\theta|) ^3 = 2^3 |\\cos\\theta|^3",
+          "sympy": "True"
+        },
+        {
+          "original": "2^3 |\\cos\\theta|^3 = 8 |\\cos\\theta|^3",
+          "sympy": "True"
+        }
       ]
     },
     {
       "id": 11,
       "original_latex": "\\begin{aligned}[t]\n            0 \\le \\theta \\le \\frac{\\pi}{2} &\\Rightarrow \\cos\\theta \\ge 0\\\\\n            |\\cos\\theta| &= \\cos\\theta  since \\cos\\theta \\ge 0 \\\\\n            8|\\cos\\theta|^3 &= 8\\cos^3\\theta\\\\\n            (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta\n        \\end{aligned}",
-      "latex": "0 \\le \\theta \\le \\frac{\\pi}{2} &\\cos\\theta \\ge 0\n |\\cos\\theta| &= \\cos\\theta since \\cos\\theta \\ge 0 \n 8|\\cos\\theta|^3 &= 8\\cos^3\\theta\n (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
-      "normalized": "0 \\le \\theta \\le \\frac{\\pi}{2} &\\cos\\theta \\ge 0\n |\\cos\\theta| &= \\cos\\theta since \\cos\\theta \\ge 0 \n 8|\\cos\\theta|^3 &= 8\\cos^3\\theta\n (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
+      "latex": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0\n |\\cos\\theta| = \\cos\\theta since \\cos\\theta \\ge 0 \n 8|\\cos\\theta|^3 = 8\\cos^3\\theta\n (4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+      "normalized": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0\n |\\cos\\theta| = \\cos\\theta since \\cos\\theta \\ge 0 \n 8|\\cos\\theta|^3 = 8\\cos^3\\theta\n (4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
       "equations": [
-        "0 \\le \\theta \\le \\frac{\\pi}{2} &\\cos\\theta \\ge 0",
-        "|\\cos\\theta| &= \\cos\\theta since \\cos\\theta \\ge 0",
-        "8|\\cos\\theta|^3 &= 8\\cos^3\\theta",
-        "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta"
+        "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0",
+        "|\\cos\\theta| = \\cos\\theta since \\cos\\theta \\ge 0",
+        "8|\\cos\\theta|^3 = 8\\cos^3\\theta",
+        "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0",
+          "sympy": {
+            "error": "Can only compare inequalities with Expr",
+            "original": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0"
+          }
+        },
+        {
+          "original": "|\\cos\\theta| = \\cos\\theta since \\cos\\theta \\ge 0",
+          "sympy": "False"
+        },
+        {
+          "original": "8|\\cos\\theta|^3 = 8\\cos^3\\theta",
+          "sympy": "Eq(8*Abs(cos(theta))**3, 8*cos(theta)**3)"
+        },
+        {
+          "original": "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+          "sympy": "Eq((4 - x**2)**(3/2), 8*cos(theta)**3)"
+        }
       ]
     },
     {
       "id": 12,
       "original_latex": "\\begin{aligned}[t]\n            \\frac{dx}{d\\theta} &= 2\\cos\\theta\\\\\n            \\colorbox{yellow}{$d\\theta$}\\left(\\frac{dx}{d\\theta}\\right) &= (2\\cos\\theta)\\colorbox{yellow}{$d\\theta$} \\\\\n            dx &= 2\\cos\\theta\\, d\\theta\n        \\end{aligned}",
-      "latex": "\\frac{dx}{d\\theta} &= 2\\cos\\theta\n d\\theta \\left(\\frac{dx}{d\\theta}\\right) &= (2\\cos\\theta) d\\theta \n dx &= 2\\cos\\theta\\, d\\theta",
-      "normalized": "\\frac{dx}{d\\theta} &= 2\\cos\\theta\n d\\theta \\left(\\frac{dx}{d\\theta}\\right) &= (2\\cos\\theta) d\\theta \n dx &= 2\\cos\\theta\\, d\\theta",
+      "latex": "\\frac{dx}{d\\theta} = 2\\cos\\theta\n d\\theta \\left(\\frac{dx}{d\\theta}\\right) = (2\\cos\\theta) d\\theta \n dx = 2\\cos\\theta\\, d\\theta",
+      "normalized": "\\frac{dx}{d\\theta} = 2\\cos\\theta\n d\\theta \\left(\\frac{dx}{d\\theta}\\right) = (2\\cos\\theta) d\\theta \n dx = 2\\cos\\theta\\, d\\theta",
       "equations": [
-        "\\frac{dx}{d\\theta} &= 2\\cos\\theta",
-        "d\\theta \\left(\\frac{dx}{d\\theta}\\right) &= (2\\cos\\theta) d\\theta",
-        "dx &= 2\\cos\\theta\\, d\\theta"
+        "\\frac{dx}{d\\theta} = 2\\cos\\theta",
+        "d\\theta \\left(\\frac{dx}{d\\theta}\\right) = (2\\cos\\theta) d\\theta",
+        "dx = 2\\cos\\theta\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "\\frac{dx}{d\\theta} = 2\\cos\\theta",
+          "sympy": "Eq(Derivative(x, theta), 2*cos(theta))"
+        },
+        {
+          "original": "d\\theta \\left(\\frac{dx}{d\\theta}\\right) = (2\\cos\\theta) d\\theta",
+          "sympy": "Eq(dtheta*Derivative(x, theta), dtheta*(2*cos(theta)))"
+        },
+        {
+          "original": "dx = 2\\cos\\theta\\, d\\theta",
+          "sympy": "Eq(dx, 2*cos(dtheta*theta))"
+        }
       ]
     },
     {
       "id": 13,
       "original_latex": "\\begin{aligned}[t]\n            x^2 &= 4\\sin^2\\theta\\\\\n            (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta\\\\\n            dx &= 2\\cos\\theta\\, d\\theta\n        \\end{aligned}",
-      "latex": "x^2 &= 4\\sin^2\\theta\n (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta\n dx &= 2\\cos\\theta\\, d\\theta",
-      "normalized": "x^2 &= 4\\sin^2\\theta\n (4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta\n dx &= 2\\cos\\theta\\, d\\theta",
+      "latex": "x^2 = 4\\sin^2\\theta\n (4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta\n dx = 2\\cos\\theta\\, d\\theta",
+      "normalized": "x^2 = 4\\sin^2\\theta\n (4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta\n dx = 2\\cos\\theta\\, d\\theta",
       "equations": [
-        "x^2 &= 4\\sin^2\\theta",
-        "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
-        "dx &= 2\\cos\\theta\\, d\\theta"
+        "x^2 = 4\\sin^2\\theta",
+        "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+        "dx = 2\\cos\\theta\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "x^2 = 4\\sin^2\\theta",
+          "sympy": "Eq(x**2, 4*sin(theta)**2)"
+        },
+        {
+          "original": "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+          "sympy": "Eq((4 - x**2)**(3/2), 8*cos(theta)**3)"
+        },
+        {
+          "original": "dx = 2\\cos\\theta\\, d\\theta",
+          "sympy": "Eq(dx, 2*cos(dtheta*theta))"
+        }
       ]
     },
     {
       "id": 14,
       "original_latex": "\\begin{aligned}[t]\n            \\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n            &= \\int \\frac{\\colorbox{yellow}{$4\\sin^2\\theta$}}{\\colorbox{yellow}{$8\\cos^3\\theta$}}\\,\n            \\colorbox{yellow}{$(2\\cos\\theta\\, d\\theta)$}\n        \\end{aligned}",
-      "latex": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n &= \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,\n (2\\cos\\theta\\, d\\theta)",
-      "normalized": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n &= \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,\n (2\\cos\\theta\\, d\\theta)",
+      "latex": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n = \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,\n (2\\cos\\theta\\, d\\theta)",
+      "normalized": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n = \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,\n (2\\cos\\theta\\, d\\theta)",
       "equations": [
-        "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx &= \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
+        "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
         "(2\\cos\\theta\\, d\\theta)"
+      ],
+      "parsed": [
+        {
+          "original": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
+          "sympy": "Eq(Integral(x**2/((4 - x**2)**(3/2)), x), Integral((4*sin(theta)**2)/((8*cos(theta)**3)), x))"
+        },
+        {
+          "original": "(2\\cos\\theta\\, d\\theta)",
+          "sympy": "2*cos(dtheta*theta)"
+        }
       ]
     },
     {
       "id": 15,
       "original_latex": "\\begin{aligned}[t]\n        \\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\,\\colorbox{yellow}{$2\\cos\\theta$}\\, d\\theta\n        &= \\int \\frac{4\\cdot\\colorbox{yellow}{$2$}\\sin^2\\theta\\colorbox{yellow}{$\\cos\\theta$}}{8\\cos^3\\theta}\\, d\\theta\\\\\n        &= \\int \\frac{\\colorbox{yellow}{$8$}\\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta\n        \\end{aligned}",
-      "latex": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\n &= \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta\n &= \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
-      "normalized": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\n &= \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta\n &= \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+      "latex": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\n = \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta\n = \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+      "normalized": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta\n = \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta\n = \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
       "equations": [
-        "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta &= \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta &= \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta"
+        "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta = \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta = \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta = \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta",
+          "sympy": "Eq(Integral(((4*sin(theta)**2)/((8*cos(theta)**3)))*(2*cos(theta)), theta), Integral((4*(2*(sin(theta)**2*cos(theta))))/((8*cos(theta)**3)), theta))"
+        },
+        {
+          "original": "\\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta = \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+          "sympy": "Eq(Integral((4*(2*(sin(theta)**2*cos(theta))))/((8*cos(theta)**3)), theta), Integral((8*(sin(theta)**2*cos(theta)))/((8*cos(theta)**3)), theta))"
+        }
       ]
     },
     {
       "id": 16,
       "original_latex": "\\begin{aligned}[t]\n        \\int \\frac{\\colorbox{yellow}{$8$}\\sin^2\\theta\\cos\\theta}{\\colorbox{yellow}{$8$}\\cos^3\\theta}\\, d\\theta\n        &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta\n        \\end{aligned}",
-      "latex": "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta\n &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
-      "normalized": "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta\n &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+      "latex": "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta\n = \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+      "normalized": "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta\n = \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
       "equations": [
-        "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta"
+        "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+          "sympy": "Eq(Integral((8*(sin(theta)**2*cos(theta)))/((8*cos(theta)**3)), theta), Integral((sin(theta)**2*cos(theta))/(cos(theta)**3), theta))"
+        }
       ]
     },
     {
       "id": 17,
       "original_latex": "\\begin{aligned}[t]\n        \\cos^3\\theta &= \\cos^2\\theta\\cos\\theta\\\\\n        \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\colorbox{yellow}{$\\cos^3\\theta$}}\\, d\\theta\n        &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\colorbox{yellow}{$\\cos^2\\theta\\cos\\theta$}}\\, d\\theta\\\\\n        &= \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta\n        \\end{aligned}",
-      "latex": "\\cos^3\\theta &= \\cos^2\\theta\\cos\\theta\n \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta\n &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta\n &= \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
-      "normalized": "\\cos^3\\theta &= \\cos^2\\theta\\cos\\theta\n \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta\n &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta\n &= \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+      "latex": "\\cos^3\\theta = \\cos^2\\theta\\cos\\theta\n \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta\n = \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta\n = \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+      "normalized": "\\cos^3\\theta = \\cos^2\\theta\\cos\\theta\n \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta\n = \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta\n = \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
       "equations": [
-        "\\cos^3\\theta &= \\cos^2\\theta\\cos\\theta",
-        "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta &= \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta"
+        "\\cos^3\\theta = \\cos^2\\theta\\cos\\theta",
+        "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "\\cos^3\\theta = \\cos^2\\theta\\cos\\theta",
+          "sympy": "True"
+        },
+        {
+          "original": "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta",
+          "sympy": "Eq(Integral((sin(theta)**2*cos(theta))/(cos(theta)**3), theta), Integral((sin(theta)**2*cos(theta))/((cos(theta)*cos(theta)**2)), theta))"
+        },
+        {
+          "original": "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+          "sympy": "Eq(Integral((sin(theta)**2*cos(theta))/((cos(theta)*cos(theta)**2)), theta), Integral(sin(theta)**2/(cos(theta)**2), theta))"
+        }
       ]
     },
     {
       "id": 18,
       "original_latex": "\\begin{aligned}[t]\n        \\tan\\theta &= \\frac{\\sin\\theta}{\\cos\\theta}\\\\\n        \\tan^2\\theta &= \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\\\\n        \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta \n        &= \\int \\tan^2\\theta\\, d\\theta\n        \\end{aligned}",
-      "latex": "\\tan\\theta &= \\frac{\\sin\\theta}{\\cos\\theta}\n \\tan^2\\theta &= \\frac{\\sin^2\\theta}{\\cos^2\\theta}\n \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta \n &= \\int \\tan^2\\theta\\, d\\theta",
-      "normalized": "\\tan\\theta &= \\frac{\\sin\\theta}{\\cos\\theta}\n \\tan^2\\theta &= \\frac{\\sin^2\\theta}{\\cos^2\\theta}\n \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta \n &= \\int \\tan^2\\theta\\, d\\theta",
+      "latex": "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}\n \\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta}\n \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta \n = \\int \\tan^2\\theta\\, d\\theta",
+      "normalized": "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}\n \\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta}\n \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta \n = \\int \\tan^2\\theta\\, d\\theta",
       "equations": [
-        "\\tan\\theta &= \\frac{\\sin\\theta}{\\cos\\theta}",
-        "\\tan^2\\theta &= \\frac{\\sin^2\\theta}{\\cos^2\\theta}",
-        "\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta &= \\int \\tan^2\\theta\\, d\\theta"
+        "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}",
+        "\\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta}",
+        "\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta = \\int \\tan^2\\theta\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}",
+          "sympy": "Eq(tan(theta), sin(theta)/cos(theta))"
+        },
+        {
+          "original": "\\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta}",
+          "sympy": "Eq(tan(theta)**2, sin(theta)**2/(cos(theta)**2))"
+        },
+        {
+          "original": "\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta = \\int \\tan^2\\theta\\, d\\theta",
+          "sympy": "Eq(Integral(sin(theta)**2/(cos(theta)**2), theta), Integral(tan(theta)**2, theta))"
+        }
       ]
     },
     {
       "id": 19,
       "original_latex": "\\begin{aligned}[t]\n        \\tan^2\\theta &= \\sec^2\\theta - 1\\\\\n        \\int \\tan^2\\theta\\, d\\theta\n        &= \\int (\\sec^2\\theta-1)\\, d\\theta\\\\\n        &= \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta\n        \\end{aligned}",
-      "latex": "\\tan^2\\theta &= \\sec^2\\theta - 1\n \\int \\tan^2\\theta\\, d\\theta\n &= \\int (\\sec^2\\theta-1)\\, d\\theta\n &= \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
-      "normalized": "\\tan^2\\theta &= \\sec^2\\theta - 1\n \\int \\tan^2\\theta\\, d\\theta\n &= \\int (\\sec^2\\theta-1)\\, d\\theta\n &= \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
+      "latex": "\\tan^2\\theta = \\sec^2\\theta - 1\n \\int \\tan^2\\theta\\, d\\theta\n = \\int (\\sec^2\\theta-1)\\, d\\theta\n = \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
+      "normalized": "\\tan^2\\theta = \\sec^2\\theta - 1\n \\int \\tan^2\\theta\\, d\\theta\n = \\int (\\sec^2\\theta-1)\\, d\\theta\n = \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
       "equations": [
-        "\\tan^2\\theta &= \\sec^2\\theta - 1",
-        "\\int \\tan^2\\theta\\, d\\theta &= \\int (\\sec^2\\theta-1)\\, d\\theta &= \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta"
+        "\\tan^2\\theta = \\sec^2\\theta - 1",
+        "\\int \\tan^2\\theta\\, d\\theta = \\int (\\sec^2\\theta-1)\\, d\\theta = \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta"
+      ],
+      "parsed": [
+        {
+          "original": "\\tan^2\\theta = \\sec^2\\theta - 1",
+          "sympy": "Eq(tan(theta)**2, sec(theta)**2 - 1)"
+        },
+        {
+          "original": "\\int \\tan^2\\theta\\, d\\theta = \\int (\\sec^2\\theta-1)\\, d\\theta",
+          "sympy": "Eq(Integral(tan(theta)**2, theta), Integral(sec(theta)**2 - 1, theta))"
+        },
+        {
+          "original": "\\int (\\sec^2\\theta-1)\\, d\\theta = \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
+          "sympy": "Eq(Integral(sec(theta)**2 - 1, theta), Integral(sec(dtheta*theta)**2 - Integral(1, x), theta))"
+        }
       ]
     },
     {
       "id": 20,
       "original_latex": "\\begin{aligned}[t]\n        \\int \\sec^2\\theta\\, d\\theta &= \\tan\\theta\\\\\n        \\int 1\\, d\\theta &= \\theta\\\\\n        \\int \\tan^2\\theta\\, d\\theta &= \\tan\\theta-\\theta + C\n        \\end{aligned}",
-      "latex": "\\int \\sec^2\\theta\\, d\\theta &= \\tan\\theta\n \\int 1\\, d\\theta &= \\theta\n \\int \\tan^2\\theta\\, d\\theta &= \\tan\\theta-\\theta + C",
-      "normalized": "\\int \\sec^2\\theta\\, d\\theta &= \\tan\\theta\n \\int 1\\, d\\theta &= \\theta\n \\int \\tan^2\\theta\\, d\\theta &= \\tan\\theta-\\theta + C",
+      "latex": "\\int \\sec^2\\theta\\, d\\theta = \\tan\\theta\n \\int 1\\, d\\theta = \\theta\n \\int \\tan^2\\theta\\, d\\theta = \\tan\\theta-\\theta + C",
+      "normalized": "\\int \\sec^2\\theta\\, d\\theta = \\tan\\theta\n \\int 1\\, d\\theta = \\theta\n \\int \\tan^2\\theta\\, d\\theta = \\tan\\theta-\\theta + C",
       "equations": [
-        "\\int \\sec^2\\theta\\, d\\theta &= \\tan\\theta",
-        "\\int 1\\, d\\theta &= \\theta",
-        "\\int \\tan^2\\theta\\, d\\theta &= \\tan\\theta-\\theta + C"
+        "\\int \\sec^2\\theta\\, d\\theta = \\tan\\theta",
+        "\\int 1\\, d\\theta = \\theta",
+        "\\int \\tan^2\\theta\\, d\\theta = \\tan\\theta-\\theta + C"
+      ],
+      "parsed": [
+        {
+          "original": "\\int \\sec^2\\theta\\, d\\theta = \\tan\\theta",
+          "sympy": "Eq(Integral(sec(theta)**2, theta), tan(theta))"
+        },
+        {
+          "original": "\\int 1\\, d\\theta = \\theta",
+          "sympy": "Eq(Integral(1, theta), theta)"
+        },
+        {
+          "original": "\\int \\tan^2\\theta\\, d\\theta = \\tan\\theta-\\theta + C",
+          "sympy": "Eq(Integral(tan(theta)**2, theta), C + (-theta + tan(theta)))"
+        }
       ]
     },
     {
       "id": 21,
       "original_latex": "\\begin{aligned}[t]\n        x &= 2\\sin\\theta\\\\\n        \\colorbox{yellow}{$\\frac{1}{2}$}x &= \\colorbox{yellow}{$\\frac{1}{2}$}2\\sin\\theta \\\\\n        \\frac{x}{2} &= \\sin\\theta \\\\\n        \\theta &= \\deflink{inv-sine}{\\sin^{-1}}\\!\\left(\\frac{x}{2}\\right)\n        \\end{aligned}",
-      "latex": "x &= 2\\sin\\theta\n \\frac{1}{2} x &= \\frac{1}{2} 2\\sin\\theta \n \\frac{x}{2} &= \\sin\\theta \n \\theta &= \\sin^{-1} \\!\\left(\\frac{x}{2}\\right)",
-      "normalized": "x &= 2\\sin\\theta\n \\frac{1}{2} x &= \\frac{1}{2} 2\\sin\\theta \n \\frac{x}{2} &= \\sin\\theta \n \\theta &= asin \\!\\left(\\frac{x}{2}\\right)",
+      "latex": "x = 2\\sin\\theta\n \\frac{1}{2} x = \\frac{1}{2} 2\\sin\\theta \n \\frac{x}{2} = \\sin\\theta \n \\theta = \\sin^{-1} \\!\\left(\\frac{x}{2}\\right)",
+      "normalized": "x = 2\\sin\\theta\n \\frac{1}{2} x = \\frac{1}{2} 2\\sin\\theta \n \\frac{x}{2} = \\sin\\theta \n \\theta = asin \\!\\left(\\frac{x}{2}\\right)",
       "equations": [
-        "x &= 2\\sin\\theta",
-        "\\frac{1}{2} x &= \\frac{1}{2} 2\\sin\\theta",
-        "\\frac{x}{2} &= \\sin\\theta",
-        "\\theta &= asin \\!\\left(\\frac{x}{2}\\right)"
+        "x = 2\\sin\\theta",
+        "\\frac{1}{2} x = \\frac{1}{2} 2\\sin\\theta",
+        "\\frac{x}{2} = \\sin\\theta",
+        "\\theta = asin \\!\\left(\\frac{x}{2}\\right)"
+      ],
+      "parsed": [
+        {
+          "original": "x = 2\\sin\\theta",
+          "sympy": "Eq(x, 2*sin(theta))"
+        },
+        {
+          "original": "\\frac{1}{2} x = \\frac{1}{2} 2\\sin\\theta",
+          "sympy": "Eq(x/2, (2*sin(theta))/2)"
+        },
+        {
+          "original": "\\frac{x}{2} = \\sin\\theta",
+          "sympy": "Eq(x/2, sin(theta))"
+        },
+        {
+          "original": "\\theta = asin \\!\\left(\\frac{x}{2}\\right)",
+          "sympy": "Eq(theta, a*(s*(i*n(x/2))))"
+        }
       ]
     },
     {
       "id": 22,
       "original_latex": "\\begin{aligned}[t]\n        \\sin\\theta &= \\frac{x}{2}\\\\\n        \\text{opposite} &= \\colorbox{yellow}{$x$},\\quad \\text{hypotenuse}=2\\\\\n        \\text{adjacent}^2 &= 2^2-x^2 = 4-x^2\\\\\n        \\text{adjacent} &= \\colorbox{yellow}{$\\sqrt{4-x^2}$}\\\\\n        \\tan\\theta &= \\frac{\\text{opposite}}{\\text{adjacent}}\n        = \\frac{x}{\\sqrt{4-x^2}}\n        \\end{aligned}",
-      "latex": "\\sin\\theta &= \\frac{x}{2}\n &= x ,=2\n ^2 &= 2^2-x^2 = 4-x^2\n &= \\sqrt{4-x^2} \n \\tan\\theta &= \\frac{}{}\n = \\frac{x}{\\sqrt{4-x^2}}",
-      "normalized": "\\sin\\theta &= \\frac{x}{2}\n &= x ,=2\n ^2 &= 2^2-x^2 = 4-x^2\n &= \\sqrt{4-x^2} \n \\tan\\theta &= \\frac{}{}\n = \\frac{x}{\\sqrt{4-x^2}}",
+      "latex": "\\sin\\theta = \\frac{x}{2}\n = x ,=2\n ^2 = 2^2-x^2 = 4-x^2\n = \\sqrt{4-x^2} \n \\tan\\theta = \\frac{}{}\n = \\frac{x}{\\sqrt{4-x^2}}",
+      "normalized": "\\sin\\theta = \\frac{x}{2}\n = x ,=2\n ^2 = 2^2-x^2 = 4-x^2\n = \\sqrt{4-x^2} \n \\tan\\theta = \\frac{}{}\n = \\frac{x}{\\sqrt{4-x^2}}",
       "equations": [
-        "\\sin\\theta &= \\frac{x}{2} &= x ,=2",
-        "^2 &= 2^2-x^2 = 4-x^2 &= \\sqrt{4-x^2}",
-        "\\tan\\theta &= \\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}"
+        "\\sin\\theta = \\frac{x}{2} = x ,=2",
+        "^2 = 2^2-x^2 = 4-x^2 = \\sqrt{4-x^2}",
+        "\\tan\\theta = \\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}"
+      ],
+      "parsed": [
+        {
+          "original": "\\sin\\theta = \\frac{x}{2}",
+          "sympy": "Eq(sin(theta), x/2)"
+        },
+        {
+          "original": "\\frac{x}{2} = x ,",
+          "sympy": "Eq(x/2, x)"
+        },
+        {
+          "original": "x , = 2",
+          "sympy": "Eq(x, 2)"
+        },
+        {
+          "original": "^2 = 2^2-x^2",
+          "sympy": {
+            "error": "I don't understand this\n^2\n^",
+            "original": "^2 = 2^2-x^2"
+          }
+        },
+        {
+          "original": "2^2-x^2 = 4-x^2",
+          "sympy": "True"
+        },
+        {
+          "original": "4-x^2 = \\sqrt{4-x^2}",
+          "sympy": "Eq(4 - x**2, sqrt(4 - x**2))"
+        },
+        {
+          "original": "\\tan\\theta = \\frac{}{}",
+          "sympy": {
+            "error": "I don't understand this\n\\frac{}{}\n~~~~~~^",
+            "original": "\\tan\\theta = \\frac{}{}"
+          }
+        },
+        {
+          "original": "\\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}",
+          "sympy": {
+            "error": "I don't understand this\n\\frac{}{}\n~~~~~~^",
+            "original": "\\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}"
+          }
+        }
       ]
     },
     {
       "id": 23,
       "original_latex": "\\begin{aligned}[t]\n        \\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n        &= \\tan\\theta-\\theta + C\\\\\n        &= \\colorbox{yellow}{$\\frac{x}{\\sqrt{4-x^2}}$}\n        - \\colorbox{yellow}{$\\sin^{-1}\\!\\left(\\frac{x}{2}\\right)$}\n        + C\n        \\end{aligned}",
-      "latex": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n &= \\tan\\theta-\\theta + C\n &= \\frac{x}{\\sqrt{4-x^2}} - \\sin^{-1}\\!\\left(\\frac{x}{2}\\right) + C",
-      "normalized": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n &= \\tan\\theta-\\theta + C\n &= \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C",
+      "latex": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n = \\tan\\theta-\\theta + C\n = \\frac{x}{\\sqrt{4-x^2}} - \\sin^{-1}\\!\\left(\\frac{x}{2}\\right) + C",
+      "normalized": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx\n = \\tan\\theta-\\theta + C\n = \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C",
       "equations": [
-        "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx &= \\tan\\theta-\\theta + C &= \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C"
+        "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\tan\\theta-\\theta + C = \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C"
+      ],
+      "parsed": [
+        {
+          "original": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\tan\\theta-\\theta + C",
+          "sympy": "Eq(Integral(x**2/((4 - x**2)**(3/2)), x), C + (-theta + tan(theta)))"
+        },
+        {
+          "original": "\\tan\\theta-\\theta + C = \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C",
+          "sympy": "Eq(C + (-theta + tan(theta)), C + (-a*s*(i*n(x/2)) + x/(sqrt(4 - x**2))))"
+        }
       ]
     },
     {
@@ -246,6 +574,15 @@
       "normalized": "$$ .",
       "equations": [
         "$$ ."
+      ],
+      "parsed": [
+        {
+          "original": "$$ .",
+          "sympy": {
+            "error": "I don't understand this\n$$ .\n^",
+            "original": "$$ ."
+          }
+        }
       ]
     },
     {
@@ -257,6 +594,20 @@
         "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad",
         "\\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad",
         "\\sqrt{x^2-a^2}: x=a\\sec\\theta."
+      ],
+      "parsed": [
+        {
+          "original": "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad",
+          "sympy": "Eq(sqrt(a**2 - x**2)/x, a*sin(theta))"
+        },
+        {
+          "original": "\\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad",
+          "sympy": "Eq(sqrt(a**2 + x**2)/x, a*tan(theta))"
+        },
+        {
+          "original": "\\sqrt{x^2-a^2}: x=a\\sec\\theta.",
+          "sympy": "Eq(sqrt(-a**2 + x**2)/x, a*sec(theta))"
+        }
       ]
     },
     {
@@ -266,6 +617,16 @@
       "normalized": "a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m.",
       "equations": [
         "a^{m/n}=\\sqrt[n]{a^m}=\\left(a^{1/n}\\right)^m."
+      ],
+      "parsed": [
+        {
+          "original": "a^{m/n} = \\sqrt[n]{a^m}",
+          "sympy": "Eq(a**(m/n), (a**m)**(1/n))"
+        },
+        {
+          "original": "\\sqrt[n]{a^m} = \\left(a^{1/n}\\right)^m.",
+          "sympy": "Eq((a**m)**(1/n), (a**(1/n))**m)"
+        }
       ]
     },
     {
@@ -275,6 +636,19 @@
       "normalized": "(4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3.",
       "equations": [
         "(4-x^2)^{3/2}=\\left((4-x^2)^{1/2}\\right)^3=\\left(\\sqrt{4-x^2}\\right)^3."
+      ],
+      "parsed": [
+        {
+          "original": "(4-x^2)^{3/2} = \\left((4-x^2)^{1/2}\\right)^3",
+          "sympy": "Eq((4 - x**2)**(3/2), ((4 - x**2)**(1/2))**3)"
+        },
+        {
+          "original": "\\left((4-x^2)^{1/2}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3.",
+          "sympy": {
+            "error": "I expected one of these: <INVALID>\n\\left(\\sqrt{4-x^2}\\right)^3.\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~^",
+            "original": "\\left((4-x^2)^{1/2}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3."
+          }
+        }
       ]
     },
     {
@@ -285,6 +659,16 @@
       "equations": [
         "\\sin^2\\theta+\\cos^2\\theta=1",
         "1-\\sin^2\\theta=\\cos^2\\theta."
+      ],
+      "parsed": [
+        {
+          "original": "\\sin^2\\theta+\\cos^2\\theta=1",
+          "sympy": "Eq(sin(theta)**2 + cos(theta)**2, 1)"
+        },
+        {
+          "original": "1-\\sin^2\\theta=\\cos^2\\theta.",
+          "sympy": "Eq(1 - sin(theta)**2, cos(theta)**2)"
+        }
       ]
     },
     {
@@ -294,6 +678,23 @@
       "normalized": "\\sqrt{ab}=(ab)^{1/2}=a^{1/2}b^{1/2}=\\sqrt a\\sqrt b.",
       "equations": [
         "\\sqrt{ab}=(ab)^{1/2}=a^{1/2}b^{1/2}=\\sqrt a\\sqrt b."
+      ],
+      "parsed": [
+        {
+          "original": "\\sqrt{ab} = (ab)^{1/2}",
+          "sympy": "Eq(sqrt(a*b), (a*b)**(1/2))"
+        },
+        {
+          "original": "(ab)^{1/2} = a^{1/2}b^{1/2}",
+          "sympy": "Eq((a*b)**(1/2), a**(1/2)*b**(1/2))"
+        },
+        {
+          "original": "a^{1/2}b^{1/2} = \\sqrt a\\sqrt b.",
+          "sympy": {
+            "error": "I expected one of these: '{' '['\n\\sqrt a\\sqrt b.\n~~~~~~^",
+            "original": "a^{1/2}b^{1/2} = \\sqrt a\\sqrt b."
+          }
+        }
       ]
     },
     {
@@ -303,63 +704,69 @@
       "normalized": "\\theta=asin\\!\\left(\\frac{x}{2}\\right).",
       "equations": [
         "\\theta=asin\\!\\left(\\frac{x}{2}\\right)."
+      ],
+      "parsed": [
+        {
+          "original": "\\theta=asin\\!\\left(\\frac{x}{2}\\right).",
+          "sympy": "Eq(theta, a*(s*(i*n(x/2))))"
+        }
       ]
     }
   ],
   "equations": [
     "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx.",
-    "(4-x^2)^{\\frac{3}{2}} &= (4-x^2)^{\\frac{1}{2}\\cdot 3}",
+    "(4-x^2)^{\\frac{3}{2}} = (4-x^2)^{\\frac{1}{2}\\cdot 3}",
     "\\frac{3}{2}=\\frac{1}{2}\\cdot 3",
-    "(4-x^2)^{\\frac{1}{2}\\cdot 3} &= \\left((4-x^2)^{\\frac{1}{2}}\\right)^3 &= \\left(\\sqrt{4-x^2}\\right)^3",
-    "4 -x^2 &= 2^2 -x^2",
-    "a &= 2",
-    "x &= a\\sin\\theta = 2\\sin\\theta",
-    "x &= 2\\sin\\theta",
-    "x^2 &= (2\\sin\\theta)^2",
-    "a &= 2",
-    "b &= \\sin\\theta",
-    "(2\\sin\\theta)^{ 2 } &= 2^{ 2 }(\\sin\\theta)^{ 2 }",
-    "2^2 &= 4",
-    "(\\sin\\theta)^2 &= \\sin^2\\theta",
-    "2^2(\\sin\\theta)^2 &= 4\\sin^2\\theta",
+    "(4-x^2)^{\\frac{1}{2}\\cdot 3} = \\left((4-x^2)^{\\frac{1}{2}}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3",
+    "4 -x^2 = 2^2 -x^2",
+    "a = 2",
+    "x = a\\sin\\theta = 2\\sin\\theta",
+    "x = 2\\sin\\theta",
+    "x^2 = (2\\sin\\theta)^2",
+    "a = 2",
+    "b = \\sin\\theta",
+    "(2\\sin\\theta)^{ 2 } = 2^{ 2 }(\\sin\\theta)^{ 2 }",
+    "2^2 = 4",
+    "(\\sin\\theta)^2 = \\sin^2\\theta",
+    "2^2(\\sin\\theta)^2 = 4\\sin^2\\theta",
     "4- x^2 = 4- 4\\sin^2\\theta",
-    "a &= 4",
-    "b &= \\cos^2\\theta",
-    "\\sqrt{4\\cos^2\\theta} &=\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
+    "a = 4",
+    "b = \\cos^2\\theta",
+    "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
     "(ab)^{1/2}=a^{1/2}b^{1/2}",
-    "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 &= (2|\\cos\\theta|) ^3 &= 2^3 |\\cos\\theta|^3 &= 8 |\\cos\\theta|^3",
-    "0 \\le \\theta \\le \\frac{\\pi}{2} &\\cos\\theta \\ge 0",
-    "|\\cos\\theta| &= \\cos\\theta since \\cos\\theta \\ge 0",
-    "8|\\cos\\theta|^3 &= 8\\cos^3\\theta",
-    "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
-    "\\frac{dx}{d\\theta} &= 2\\cos\\theta",
-    "d\\theta \\left(\\frac{dx}{d\\theta}\\right) &= (2\\cos\\theta) d\\theta",
-    "dx &= 2\\cos\\theta\\, d\\theta",
-    "x^2 &= 4\\sin^2\\theta",
-    "(4-x^2)^{\\frac{3}{2}} &= 8\\cos^3\\theta",
-    "dx &= 2\\cos\\theta\\, d\\theta",
-    "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx &= \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
+    "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 = (2|\\cos\\theta|) ^3 = 2^3 |\\cos\\theta|^3 = 8 |\\cos\\theta|^3",
+    "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0",
+    "|\\cos\\theta| = \\cos\\theta since \\cos\\theta \\ge 0",
+    "8|\\cos\\theta|^3 = 8\\cos^3\\theta",
+    "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+    "\\frac{dx}{d\\theta} = 2\\cos\\theta",
+    "d\\theta \\left(\\frac{dx}{d\\theta}\\right) = (2\\cos\\theta) d\\theta",
+    "dx = 2\\cos\\theta\\, d\\theta",
+    "x^2 = 4\\sin^2\\theta",
+    "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+    "dx = 2\\cos\\theta\\, d\\theta",
+    "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
     "(2\\cos\\theta\\, d\\theta)",
-    "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta &= \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta &= \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
-    "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
-    "\\cos^3\\theta &= \\cos^2\\theta\\cos\\theta",
-    "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta &= \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta &= \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
-    "\\tan\\theta &= \\frac{\\sin\\theta}{\\cos\\theta}",
-    "\\tan^2\\theta &= \\frac{\\sin^2\\theta}{\\cos^2\\theta}",
-    "\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta &= \\int \\tan^2\\theta\\, d\\theta",
-    "\\tan^2\\theta &= \\sec^2\\theta - 1",
-    "\\int \\tan^2\\theta\\, d\\theta &= \\int (\\sec^2\\theta-1)\\, d\\theta &= \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
-    "\\int \\sec^2\\theta\\, d\\theta &= \\tan\\theta",
-    "\\int 1\\, d\\theta &= \\theta",
-    "\\int \\tan^2\\theta\\, d\\theta &= \\tan\\theta-\\theta + C",
-    "x &= 2\\sin\\theta",
-    "\\frac{1}{2} x &= \\frac{1}{2} 2\\sin\\theta",
-    "\\frac{x}{2} &= \\sin\\theta",
-    "\\theta &= asin \\!\\left(\\frac{x}{2}\\right)",
-    "\\sin\\theta &= \\frac{x}{2} &= x ,=2",
-    "^2 &= 2^2-x^2 = 4-x^2 &= \\sqrt{4-x^2}",
-    "\\tan\\theta &= \\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}",
-    "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx &= \\tan\\theta-\\theta + C &= \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C",
+    "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta = \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta = \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+    "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+    "\\cos^3\\theta = \\cos^2\\theta\\cos\\theta",
+    "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+    "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}",
+    "\\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta}",
+    "\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta = \\int \\tan^2\\theta\\, d\\theta",
+    "\\tan^2\\theta = \\sec^2\\theta - 1",
+    "\\int \\tan^2\\theta\\, d\\theta = \\int (\\sec^2\\theta-1)\\, d\\theta = \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
+    "\\int \\sec^2\\theta\\, d\\theta = \\tan\\theta",
+    "\\int 1\\, d\\theta = \\theta",
+    "\\int \\tan^2\\theta\\, d\\theta = \\tan\\theta-\\theta + C",
+    "x = 2\\sin\\theta",
+    "\\frac{1}{2} x = \\frac{1}{2} 2\\sin\\theta",
+    "\\frac{x}{2} = \\sin\\theta",
+    "\\theta = asin \\!\\left(\\frac{x}{2}\\right)",
+    "\\sin\\theta = \\frac{x}{2} = x ,=2",
+    "^2 = 2^2-x^2 = 4-x^2 = \\sqrt{4-x^2}",
+    "\\tan\\theta = \\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}",
+    "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\tan\\theta-\\theta + C = \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C",
     "$$ .",
     "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad",
     "\\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad",
@@ -370,5 +777,354 @@
     "1-\\sin^2\\theta=\\cos^2\\theta.",
     "\\sqrt{ab}=(ab)^{1/2}=a^{1/2}b^{1/2}=\\sqrt a\\sqrt b.",
     "\\theta=asin\\!\\left(\\frac{x}{2}\\right)."
+  ],
+  "parsed_equations": [
+    {
+      "original": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx.",
+      "sympy": {
+        "error": "I expected one of these: <INVALID>\n\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx.\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^",
+        "original": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx."
+      }
+    },
+    {
+      "original": "(4-x^2)^{\\frac{3}{2}} = (4-x^2)^{\\frac{1}{2}\\cdot 3}",
+      "sympy": "Eq((4 - x**2)**(3/2), (4 - x**2)**(3/2))"
+    },
+    {
+      "original": "\\frac{3}{2}=\\frac{1}{2}\\cdot 3",
+      "sympy": "True"
+    },
+    {
+      "original": "(4-x^2)^{\\frac{1}{2}\\cdot 3} = \\left((4-x^2)^{\\frac{1}{2}}\\right)^3",
+      "sympy": "Eq((4 - x**2)**(3/2), ((4 - x**2)**(1/2))**3)"
+    },
+    {
+      "original": "\\left((4-x^2)^{\\frac{1}{2}}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3",
+      "sympy": "True"
+    },
+    {
+      "original": "4 -x^2 = 2^2 -x^2",
+      "sympy": "True"
+    },
+    {
+      "original": "a = 2",
+      "sympy": "Eq(a, 2)"
+    },
+    {
+      "original": "x = a\\sin\\theta",
+      "sympy": "Eq(x, a*sin(theta))"
+    },
+    {
+      "original": "a\\sin\\theta = 2\\sin\\theta",
+      "sympy": "Eq(a*sin(theta), 2*sin(theta))"
+    },
+    {
+      "original": "x = 2\\sin\\theta",
+      "sympy": "Eq(x, 2*sin(theta))"
+    },
+    {
+      "original": "x^2 = (2\\sin\\theta)^2",
+      "sympy": "Eq(x**2, (2*sin(theta))**2)"
+    },
+    {
+      "original": "a = 2",
+      "sympy": "Eq(a, 2)"
+    },
+    {
+      "original": "b = \\sin\\theta",
+      "sympy": "Eq(b, sin(theta))"
+    },
+    {
+      "original": "(2\\sin\\theta)^{ 2 } = 2^{ 2 }(\\sin\\theta)^{ 2 }",
+      "sympy": "True"
+    },
+    {
+      "original": "2^2 = 4",
+      "sympy": "True"
+    },
+    {
+      "original": "(\\sin\\theta)^2 = \\sin^2\\theta",
+      "sympy": "True"
+    },
+    {
+      "original": "2^2(\\sin\\theta)^2 = 4\\sin^2\\theta",
+      "sympy": "True"
+    },
+    {
+      "original": "4- x^2 = 4- 4\\sin^2\\theta",
+      "sympy": "Eq(4 - x**2, 4 - 4*sin(theta)**2)"
+    },
+    {
+      "original": "a = 4",
+      "sympy": "Eq(a, 4)"
+    },
+    {
+      "original": "b = \\cos^2\\theta",
+      "sympy": "Eq(b, cos(theta)**2)"
+    },
+    {
+      "original": "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}",
+      "sympy": {
+        "error": "I expected one of these: '{' '['\n\\sqrt4\\,\\sqrt{\\cos^2\\theta}\n~~~~~^",
+        "original": "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}"
+      }
+    },
+    {
+      "original": "(ab)^{1/2}=a^{1/2}b^{1/2}",
+      "sympy": "Eq((a*b)**(1/2), a**(1/2)*b**(1/2))"
+    },
+    {
+      "original": "\\left(\\sqrt{4\\cos^2\\theta}\\right) ^3 = (2|\\cos\\theta|) ^3",
+      "sympy": "Eq((sqrt(4*cos(theta)**2))**3, (2*Abs(cos(theta)))**3)"
+    },
+    {
+      "original": "(2|\\cos\\theta|) ^3 = 2^3 |\\cos\\theta|^3",
+      "sympy": "True"
+    },
+    {
+      "original": "2^3 |\\cos\\theta|^3 = 8 |\\cos\\theta|^3",
+      "sympy": "True"
+    },
+    {
+      "original": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0",
+      "sympy": {
+        "error": "Can only compare inequalities with Expr",
+        "original": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0"
+      }
+    },
+    {
+      "original": "|\\cos\\theta| = \\cos\\theta since \\cos\\theta \\ge 0",
+      "sympy": "False"
+    },
+    {
+      "original": "8|\\cos\\theta|^3 = 8\\cos^3\\theta",
+      "sympy": "Eq(8*Abs(cos(theta))**3, 8*cos(theta)**3)"
+    },
+    {
+      "original": "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+      "sympy": "Eq((4 - x**2)**(3/2), 8*cos(theta)**3)"
+    },
+    {
+      "original": "\\frac{dx}{d\\theta} = 2\\cos\\theta",
+      "sympy": "Eq(Derivative(x, theta), 2*cos(theta))"
+    },
+    {
+      "original": "d\\theta \\left(\\frac{dx}{d\\theta}\\right) = (2\\cos\\theta) d\\theta",
+      "sympy": "Eq(dtheta*Derivative(x, theta), dtheta*(2*cos(theta)))"
+    },
+    {
+      "original": "dx = 2\\cos\\theta\\, d\\theta",
+      "sympy": "Eq(dx, 2*cos(dtheta*theta))"
+    },
+    {
+      "original": "x^2 = 4\\sin^2\\theta",
+      "sympy": "Eq(x**2, 4*sin(theta)**2)"
+    },
+    {
+      "original": "(4-x^2)^{\\frac{3}{2}} = 8\\cos^3\\theta",
+      "sympy": "Eq((4 - x**2)**(3/2), 8*cos(theta)**3)"
+    },
+    {
+      "original": "dx = 2\\cos\\theta\\, d\\theta",
+      "sympy": "Eq(dx, 2*cos(dtheta*theta))"
+    },
+    {
+      "original": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\int \\frac{ 4\\sin^2\\theta }{ 8\\cos^3\\theta }\\,",
+      "sympy": "Eq(Integral(x**2/((4 - x**2)**(3/2)), x), Integral((4*sin(theta)**2)/((8*cos(theta)**3)), x))"
+    },
+    {
+      "original": "(2\\cos\\theta\\, d\\theta)",
+      "sympy": "2*cos(dtheta*theta)"
+    },
+    {
+      "original": "\\int \\frac{4\\sin^2\\theta}{8\\cos^3\\theta}\\, 2\\cos\\theta \\, d\\theta = \\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta",
+      "sympy": "Eq(Integral(((4*sin(theta)**2)/((8*cos(theta)**3)))*(2*cos(theta)), theta), Integral((4*(2*(sin(theta)**2*cos(theta))))/((8*cos(theta)**3)), theta))"
+    },
+    {
+      "original": "\\int \\frac{4\\cdot 2 \\sin^2\\theta \\cos\\theta }{8\\cos^3\\theta}\\, d\\theta = \\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{8\\cos^3\\theta}\\, d\\theta",
+      "sympy": "Eq(Integral((4*(2*(sin(theta)**2*cos(theta))))/((8*cos(theta)**3)), theta), Integral((8*(sin(theta)**2*cos(theta)))/((8*cos(theta)**3)), theta))"
+    },
+    {
+      "original": "\\int \\frac{ 8 \\sin^2\\theta\\cos\\theta}{ 8 \\cos^3\\theta}\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{\\cos^3\\theta}\\, d\\theta",
+      "sympy": "Eq(Integral((8*(sin(theta)**2*cos(theta)))/((8*cos(theta)**3)), theta), Integral((sin(theta)**2*cos(theta))/(cos(theta)**3), theta))"
+    },
+    {
+      "original": "\\cos^3\\theta = \\cos^2\\theta\\cos\\theta",
+      "sympy": "True"
+    },
+    {
+      "original": "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^3\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta",
+      "sympy": "Eq(Integral((sin(theta)**2*cos(theta))/(cos(theta)**3), theta), Integral((sin(theta)**2*cos(theta))/((cos(theta)*cos(theta)**2)), theta))"
+    },
+    {
+      "original": "\\int \\frac{\\sin^2\\theta\\cos\\theta}{ \\cos^2\\theta\\cos\\theta }\\, d\\theta = \\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta",
+      "sympy": "Eq(Integral((sin(theta)**2*cos(theta))/((cos(theta)*cos(theta)**2)), theta), Integral(sin(theta)**2/(cos(theta)**2), theta))"
+    },
+    {
+      "original": "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}",
+      "sympy": "Eq(tan(theta), sin(theta)/cos(theta))"
+    },
+    {
+      "original": "\\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta}",
+      "sympy": "Eq(tan(theta)**2, sin(theta)**2/(cos(theta)**2))"
+    },
+    {
+      "original": "\\int \\frac{\\sin^2\\theta}{\\cos^2\\theta}\\, d\\theta = \\int \\tan^2\\theta\\, d\\theta",
+      "sympy": "Eq(Integral(sin(theta)**2/(cos(theta)**2), theta), Integral(tan(theta)**2, theta))"
+    },
+    {
+      "original": "\\tan^2\\theta = \\sec^2\\theta - 1",
+      "sympy": "Eq(tan(theta)**2, sec(theta)**2 - 1)"
+    },
+    {
+      "original": "\\int \\tan^2\\theta\\, d\\theta = \\int (\\sec^2\\theta-1)\\, d\\theta",
+      "sympy": "Eq(Integral(tan(theta)**2, theta), Integral(sec(theta)**2 - 1, theta))"
+    },
+    {
+      "original": "\\int (\\sec^2\\theta-1)\\, d\\theta = \\int \\sec^2\\theta\\, d\\theta - \\int 1\\, d\\theta",
+      "sympy": "Eq(Integral(sec(theta)**2 - 1, theta), Integral(sec(dtheta*theta)**2 - Integral(1, x), theta))"
+    },
+    {
+      "original": "\\int \\sec^2\\theta\\, d\\theta = \\tan\\theta",
+      "sympy": "Eq(Integral(sec(theta)**2, theta), tan(theta))"
+    },
+    {
+      "original": "\\int 1\\, d\\theta = \\theta",
+      "sympy": "Eq(Integral(1, theta), theta)"
+    },
+    {
+      "original": "\\int \\tan^2\\theta\\, d\\theta = \\tan\\theta-\\theta + C",
+      "sympy": "Eq(Integral(tan(theta)**2, theta), C + (-theta + tan(theta)))"
+    },
+    {
+      "original": "x = 2\\sin\\theta",
+      "sympy": "Eq(x, 2*sin(theta))"
+    },
+    {
+      "original": "\\frac{1}{2} x = \\frac{1}{2} 2\\sin\\theta",
+      "sympy": "Eq(x/2, (2*sin(theta))/2)"
+    },
+    {
+      "original": "\\frac{x}{2} = \\sin\\theta",
+      "sympy": "Eq(x/2, sin(theta))"
+    },
+    {
+      "original": "\\theta = asin \\!\\left(\\frac{x}{2}\\right)",
+      "sympy": "Eq(theta, a*(s*(i*n(x/2))))"
+    },
+    {
+      "original": "\\sin\\theta = \\frac{x}{2}",
+      "sympy": "Eq(sin(theta), x/2)"
+    },
+    {
+      "original": "\\frac{x}{2} = x ,",
+      "sympy": "Eq(x/2, x)"
+    },
+    {
+      "original": "x , = 2",
+      "sympy": "Eq(x, 2)"
+    },
+    {
+      "original": "^2 = 2^2-x^2",
+      "sympy": {
+        "error": "I don't understand this\n^2\n^",
+        "original": "^2 = 2^2-x^2"
+      }
+    },
+    {
+      "original": "2^2-x^2 = 4-x^2",
+      "sympy": "True"
+    },
+    {
+      "original": "4-x^2 = \\sqrt{4-x^2}",
+      "sympy": "Eq(4 - x**2, sqrt(4 - x**2))"
+    },
+    {
+      "original": "\\tan\\theta = \\frac{}{}",
+      "sympy": {
+        "error": "I don't understand this\n\\frac{}{}\n~~~~~~^",
+        "original": "\\tan\\theta = \\frac{}{}"
+      }
+    },
+    {
+      "original": "\\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}",
+      "sympy": {
+        "error": "I don't understand this\n\\frac{}{}\n~~~~~~^",
+        "original": "\\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}"
+      }
+    },
+    {
+      "original": "\\int \\frac{x^2}{(4-x^2)^{\\frac{3}{2}}}\\,dx = \\tan\\theta-\\theta + C",
+      "sympy": "Eq(Integral(x**2/((4 - x**2)**(3/2)), x), C + (-theta + tan(theta)))"
+    },
+    {
+      "original": "\\tan\\theta-\\theta + C = \\frac{x}{\\sqrt{4-x^2}} - asin\\!\\left(\\frac{x}{2}\\right) + C",
+      "sympy": "Eq(C + (-theta + tan(theta)), C + (-a*s*(i*n(x/2)) + x/(sqrt(4 - x**2))))"
+    },
+    {
+      "original": "$$ .",
+      "sympy": {
+        "error": "I don't understand this\n$$ .\n^",
+        "original": "$$ ."
+      }
+    },
+    {
+      "original": "\\sqrt{a^2-x^2}: x=a\\sin\\theta,\\qquad",
+      "sympy": "Eq(sqrt(a**2 - x**2)/x, a*sin(theta))"
+    },
+    {
+      "original": "\\sqrt{a^2+x^2}: x=a\\tan\\theta,\\qquad",
+      "sympy": "Eq(sqrt(a**2 + x**2)/x, a*tan(theta))"
+    },
+    {
+      "original": "\\sqrt{x^2-a^2}: x=a\\sec\\theta.",
+      "sympy": "Eq(sqrt(-a**2 + x**2)/x, a*sec(theta))"
+    },
+    {
+      "original": "a^{m/n} = \\sqrt[n]{a^m}",
+      "sympy": "Eq(a**(m/n), (a**m)**(1/n))"
+    },
+    {
+      "original": "\\sqrt[n]{a^m} = \\left(a^{1/n}\\right)^m.",
+      "sympy": "Eq((a**m)**(1/n), (a**(1/n))**m)"
+    },
+    {
+      "original": "(4-x^2)^{3/2} = \\left((4-x^2)^{1/2}\\right)^3",
+      "sympy": "Eq((4 - x**2)**(3/2), ((4 - x**2)**(1/2))**3)"
+    },
+    {
+      "original": "\\left((4-x^2)^{1/2}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3.",
+      "sympy": {
+        "error": "I expected one of these: <INVALID>\n\\left(\\sqrt{4-x^2}\\right)^3.\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~^",
+        "original": "\\left((4-x^2)^{1/2}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3."
+      }
+    },
+    {
+      "original": "\\sin^2\\theta+\\cos^2\\theta=1",
+      "sympy": "Eq(sin(theta)**2 + cos(theta)**2, 1)"
+    },
+    {
+      "original": "1-\\sin^2\\theta=\\cos^2\\theta.",
+      "sympy": "Eq(1 - sin(theta)**2, cos(theta)**2)"
+    },
+    {
+      "original": "\\sqrt{ab} = (ab)^{1/2}",
+      "sympy": "Eq(sqrt(a*b), (a*b)**(1/2))"
+    },
+    {
+      "original": "(ab)^{1/2} = a^{1/2}b^{1/2}",
+      "sympy": "Eq((a*b)**(1/2), a**(1/2)*b**(1/2))"
+    },
+    {
+      "original": "a^{1/2}b^{1/2} = \\sqrt a\\sqrt b.",
+      "sympy": {
+        "error": "I expected one of these: '{' '['\n\\sqrt a\\sqrt b.\n~~~~~~^",
+        "original": "a^{1/2}b^{1/2} = \\sqrt a\\sqrt b."
+      }
+    },
+    {
+      "original": "\\theta=asin\\!\\left(\\frac{x}{2}\\right).",
+      "sympy": "Eq(theta, a*(s*(i*n(x/2))))"
+    }
   ]
 }

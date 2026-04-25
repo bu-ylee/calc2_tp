@@ -1,0 +1,494 @@
+{
+  "results": [
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "\\int \\frac{x^2}{(4-x^2)^{3/2}}\\, dx."
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "type": "substitution",
+      "lhs": "a",
+      "rhs": "2",
+      "substitutions": {
+        "a": "2"
+      }
+    },
+    {
+      "type": "substitution",
+      "lhs": "x",
+      "rhs": "a*sin(theta)",
+      "substitutions": {
+        "a": "2",
+        "x": "a*sin(theta)"
+      }
+    },
+    {
+      "lhs": "2*sin(theta)",
+      "rhs": "2*sin(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "type": "substitution",
+      "lhs": "x",
+      "rhs": "2*sin(theta)",
+      "substitutions": {
+        "a": "2",
+        "x": "2*sin(theta)"
+      }
+    },
+    {
+      "lhs": "4*sin(theta)**2",
+      "rhs": "4*sin(theta)**2",
+      "valid": true,
+      "error": null
+    },
+    {
+      "type": "substitution",
+      "lhs": "a",
+      "rhs": "2",
+      "substitutions": {
+        "a": "2",
+        "x": "2*sin(theta)"
+      }
+    },
+    {
+      "type": "substitution",
+      "lhs": "b",
+      "rhs": "sin(theta)",
+      "substitutions": {
+        "a": "2",
+        "x": "2*sin(theta)",
+        "b": "sin(theta)"
+      }
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "lhs": "4 - 4*sin(theta)**2",
+      "rhs": "4 - 4*sin(theta)**2",
+      "valid": true,
+      "error": null
+    },
+    {
+      "type": "substitution",
+      "lhs": "a",
+      "rhs": "4",
+      "substitutions": {
+        "a": "4",
+        "x": "2*sin(theta)",
+        "b": "sin(theta)"
+      }
+    },
+    {
+      "type": "substitution",
+      "lhs": "b",
+      "rhs": "cos(theta)**2",
+      "substitutions": {
+        "a": "4",
+        "x": "2*sin(theta)",
+        "b": "cos(theta)**2"
+      }
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "\\sqrt{4\\cos^2\\theta} =\\sqrt4\\,\\sqrt{\\cos^2\\theta}"
+    },
+    {
+      "lhs": "2*sqrt(cos(theta)**2)",
+      "rhs": "2*sqrt(cos(theta)**2)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "8*(cos(theta)**2)**(3/2)",
+      "rhs": "8*Abs(cos(theta))**3",
+      "valid": true,
+      "error": null
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "0 \\le \\theta \\le \\frac{\\pi}{2} \\cos\\theta \\ge 0"
+    },
+    {
+      "expression": "False",
+      "valid": false
+    },
+    {
+      "lhs": "8*Abs(cos(theta))**3",
+      "rhs": "8*cos(theta)**3",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "(4 - 4*sin(theta)**2)**(3/2)",
+      "rhs": "8*cos(theta)**3",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "Derivative(2*sin(theta), theta)",
+      "rhs": "2*cos(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "dtheta*Derivative(2*sin(theta), theta)",
+      "rhs": "2*dtheta*cos(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "type": "substitution",
+      "lhs": "dx",
+      "rhs": "2*cos(dtheta*theta)",
+      "substitutions": {
+        "a": "4",
+        "x": "2*sin(theta)",
+        "b": "cos(theta)**2",
+        "dx": "2*cos(dtheta*theta)"
+      }
+    },
+    {
+      "lhs": "4*sin(theta)**2",
+      "rhs": "4*sin(theta)**2",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "(4 - 4*sin(theta)**2)**(3/2)",
+      "rhs": "8*cos(theta)**3",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "type": "substitution",
+      "lhs": "dx",
+      "rhs": "2*cos(dtheta*theta)",
+      "substitutions": {
+        "a": "4",
+        "x": "2*sin(theta)",
+        "b": "cos(theta)**2",
+        "dx": "2*cos(dtheta*theta)"
+      }
+    },
+    {
+      "lhs": "Integral(x**2/(4 - x**2)**(3/2), (x, 2*sin(theta)))",
+      "rhs": "Integral(sin(theta)**2/(2*cos(theta)**3), (x, 2*sin(theta)))",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "expression": "2*cos(dtheta*theta)",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "lhs": "tan(theta)",
+      "rhs": "sin(theta)/cos(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "tan(theta)**2",
+      "rhs": "sin(theta)**2/cos(theta)**2",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "Integral(sin(theta)**2/cos(theta)**2, theta)",
+      "rhs": "Integral(tan(theta)**2, theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "tan(theta)**2",
+      "rhs": "sec(theta)**2 - 1",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "Integral(tan(theta)**2, theta)",
+      "rhs": "Integral(sec(theta)**2 - 1, theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "Integral(sec(theta)**2 - 1, theta)",
+      "rhs": "Integral(sec(dtheta*theta)**2 - Integral(1, (x, 2*sin(theta))), theta)",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "Integral(sec(theta)**2, theta)",
+      "rhs": "tan(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "Integral(1, theta)",
+      "rhs": "theta",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "Integral(tan(theta)**2, theta)",
+      "rhs": "C - theta + tan(theta)",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "type": "substitution",
+      "lhs": "x",
+      "rhs": "2*sin(theta)",
+      "substitutions": {
+        "a": "4",
+        "x": "2*sin(theta)",
+        "b": "cos(theta)**2",
+        "dx": "2*cos(dtheta*theta)"
+      }
+    },
+    {
+      "lhs": "sin(theta)",
+      "rhs": "sin(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "sin(theta)",
+      "rhs": "sin(theta)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "type": "substitution",
+      "lhs": "theta",
+      "rhs": "a*i*s*n(x/2)",
+      "substitutions": {
+        "a": "4",
+        "x": "2*sin(theta)",
+        "b": "cos(theta)**2",
+        "dx": "2*cos(dtheta*theta)",
+        "theta": "a*i*s*n(x/2)"
+      }
+    },
+    {
+      "lhs": "sin(a*i*s*n(x/2))",
+      "rhs": "sin(theta)",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "sin(theta)",
+      "rhs": "2*sin(theta)",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "type": "substitution",
+      "lhs": "x",
+      "rhs": "2",
+      "substitutions": {
+        "a": "4",
+        "x": "2",
+        "b": "cos(theta)**2",
+        "dx": "2*cos(dtheta*theta)",
+        "theta": "a*i*s*n(x/2)"
+      }
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "^2 = 2^2-x^2"
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "lhs": "0",
+      "rhs": "0",
+      "valid": true,
+      "error": null
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "\\tan\\theta = \\frac{}{}"
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "\\frac{}{} = \\frac{x}{\\sqrt{4-x^2}}"
+    },
+    {
+      "lhs": "Integral(x**2/(4 - x**2)**(3/2), (x, 2))",
+      "rhs": "C - a*i*s*n(x/2) + tan(a*i*s*n(x/2))",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "C - a*i*s*n(x/2) + tan(a*i*s*n(x/2))",
+      "rhs": "C - 4*i*s*n(1) + zoo",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "$$ ."
+    },
+    {
+      "lhs": "sqrt(3)",
+      "rhs": "4*sin(a*i*s*n(x/2))",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "sqrt(5)",
+      "rhs": "4*tan(a*i*s*n(x/2))",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "sqrt(3)*I",
+      "rhs": "4*sec(a*i*s*n(x/2))",
+      "valid": false,
+      "error": "mismatch"
+    },
+    {
+      "lhs": "4**(m/n)",
+      "rhs": "(4**m)**(1/n)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "(4**m)**(1/n)",
+      "rhs": "(4**(1/n))**m",
+      "valid": true,
+      "error": null
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "\\left((4-x^2)^{1/2}\\right)^3 = \\left(\\sqrt{4-x^2}\\right)^3."
+    },
+    {
+      "lhs": "sin(a*i*s*n(x/2))**2 + cos(a*i*s*n(x/2))**2",
+      "rhs": "1",
+      "valid": true,
+      "error": null
+    },
+    {
+      "lhs": "1 - sin(a*i*s*n(x/2))**2",
+      "rhs": "cos(a*i*s*n(x/2))**2",
+      "valid": true,
+      "error": null
+    },
+    {
+      "expression": "True",
+      "valid": true
+    },
+    {
+      "lhs": "2*sqrt(cos(theta)**2)",
+      "rhs": "2*sqrt(cos(theta)**2)",
+      "valid": true,
+      "error": null
+    },
+    {
+      "valid": null,
+      "error": "parse_error",
+      "original": "a^{1/2}b^{1/2} = \\sqrt a\\sqrt b."
+    },
+    {
+      "type": "substitution",
+      "lhs": "theta",
+      "rhs": "a*i*s*n(x/2)",
+      "substitutions": {
+        "a": "4",
+        "x": "2",
+        "b": "cos(theta)**2",
+        "dx": "2*cos(dtheta*theta)",
+        "theta": "a*i*s*n(x/2)"
+      }
+    }
+  ],
+  "final_substitutions": {
+    "a": "4",
+    "x": "2",
+    "b": "cos(theta)**2",
+    "dx": "2*cos(dtheta*theta)",
+    "theta": "a*i*s*n(x/2)"
+  }
+}

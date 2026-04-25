@@ -8,7 +8,8 @@ import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
-
+from sympy.parsing.latex import parse_latex
+from sympy.core.relational import Relational
 
 MATH_ENVS = {
     "equation",
@@ -466,6 +467,8 @@ def cleanup_math(text: str) -> str:
     cleaned = re.sub(r"\n{2,}", "\n", cleaned)
     cleaned = re.sub(r"[ \t]+", " ", cleaned)
 
+    cleaned = re.sub(r"&", "", cleaned)
+
     return cleaned.strip()
 
 
@@ -475,6 +478,29 @@ def normalize_for_sympy(expr: str) -> str:
     expr = expr.replace(r"\tan^{-1}", "atan")
     return expr
 
+# --- Parser Helper Functions ---
+def split_chain_equation(eq: str) -> list[str]:
+    """Split a=b=c into [a=b, b=c]"""
+    parts = [p.strip() for p in re.split(r'(?<![<>])=', eq)]
+    if len(parts) <= 2:
+        return [eq]
+
+    return [f"{parts[i]} = {parts[i+1]}" for i in range(len(parts) - 1)]
+
+
+def safe_parse_latex(expr: str):
+    """Convert LaTeX → SymPy safely"""
+    try:
+        if "=" in expr:
+            left, right = expr.split("=", 1)
+            return str(Relational(parse_latex(left), parse_latex(right)))
+        else:
+            return str(parse_latex(expr))
+    except Exception as e:
+        return {
+            "error": str(e),
+            "original": expr
+        }
 
 # --- JSON output ---
 
@@ -509,6 +535,7 @@ def emit_json(nodes: list[MathNode], source_path: Path, output_path: Path) -> No
     data = []
 
     all_equations = []
+    all_parsed = []
 
     for idx, node in enumerate(nodes, start=1):
         cleaned = cleanup_math(node.content)
@@ -518,21 +545,37 @@ def emit_json(nodes: list[MathNode], source_path: Path, output_path: Path) -> No
         normalized = normalize_for_sympy(cleaned)
         equations = split_equations(normalized)
 
+        parsed_equations = []
+
+        for eq in equations:
+            # split chained equations
+            sub_eqs = split_chain_equation(eq)
+
+            for sub in sub_eqs:
+                parsed = safe_parse_latex(sub)
+                parsed_equations.append({
+                    "original": sub,
+                    "sympy": parsed
+                })
+
         data.append({
             "id": idx,
             "original_latex": node.content,
             "latex": cleaned,
             "normalized": normalized,
-            "equations": equations
+            "equations": equations,
+            "parsed": parsed_equations
         })
 
         all_equations.extend(equations)
-
+        all_parsed.extend(parsed_equations)
+    
     output = {
         "source_file": source_path.name,
         "total_expressions": len(data),
         "expressions": data,
-        "equations": all_equations
+        "equations": all_equations,
+        "parsed_equations": all_parsed
     }
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
